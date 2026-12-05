@@ -150,13 +150,12 @@ const PrivacyPage = () => (
         </p>
         <p>
           <b>Voice &amp; speech recognition</b> — voice-driven scrolling
-          (Android 13 and newer) sends your microphone audio to your
-          phone&apos;s built-in speech recognition service. The App prefers
-          on-device recognition, which processes audio entirely on your phone.
-          If your phone has no offline speech model for the script&apos;s
-          language, the system speech service (for example Speech Services by
-          Google) handles the request under its own privacy policy. The App
-          itself never sends or stores your audio.
+          (Android 13 and newer) uses your phone&apos;s on-device speech
+          recognition only, so your audio is processed entirely on your phone
+          and never sent to us or to any server by the App. If your phone has
+          no offline speech model for the script&apos;s language, Android may
+          offer to download one; until then, voice-driven scrolling is
+          unavailable and auto-scroll still works.
           <br />
           <b>Videos</b> — recordings stay in the App&apos;s private storage;
           when you choose &quot;Save to Gallery&quot;, a copy is added to your
