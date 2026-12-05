@@ -13,7 +13,7 @@ const PrivacyPage = () => (
       <title>Privacy Policy — Teleprompter: Camera Overlay</title>
       <meta
         name="description"
-        content="Privacy policy for the Teleprompter: Camera Overlay iOS app. Your scripts, voice and videos never leave your iPhone. The only third party is Google AdMob for optional ads."
+        content="Privacy policy for the Teleprompter: Camera Overlay app for iPhone and Android. Your scripts and videos never leave your phone. The only third party is Google AdMob for optional ads."
       />
       <link rel="canonical" href={URL} />
       <meta name="robots" content="noindex, follow" />
@@ -24,15 +24,16 @@ const PrivacyPage = () => (
         <Link href="/apps/teleprompter-camera-overlay">Teleprompter: Camera Overlay</Link>
       </Eyebrow>
       <Title>Privacy Policy</Title>
-      <Lead>Last updated: July 31, 2026</Lead>
+      <Lead>Last updated: December 5, 2026</Lead>
 
       <Section>
         <p>
-          This Privacy Policy describes how the iOS application
+          This Privacy Policy describes how the iOS and Android application
           <b> Teleprompter: Camera Overlay</b> (&quot;the App&quot;), developed by
           Vilva Athiban P B (&quot;we&quot;, &quot;us&quot;), handles your
-          information. The short version: <b>your content stays on your
-          iPhone.</b> We do not operate servers, we do not have user accounts,
+          information. Sections 1–6 describe the iPhone version; section 7
+          describes what differs on Android. The short version: <b>your content stays on your
+          phone.</b> We do not operate servers, we do not have user accounts,
           and we cannot see your scripts, your voice, or your videos.
         </p>
       </Section>
@@ -141,7 +142,47 @@ const PrivacyPage = () => (
       </Section>
 
       <Section>
-        <h2>7. Changes &amp; contact</h2>
+        <h2>7. Android version</h2>
+        <p>
+          The Android app (Google Play package
+          <b> com.vilvaathiban.promptcam</b>) works the same way, with these
+          differences:
+        </p>
+        <p>
+          <b>Voice &amp; speech recognition</b> — voice-driven scrolling
+          (Android 13 and newer) sends your microphone audio to your
+          phone&apos;s built-in speech recognition service. The App prefers
+          on-device recognition, which processes audio entirely on your phone.
+          If your phone has no offline speech model for the script&apos;s
+          language, the system speech service (for example Speech Services by
+          Google) handles the request under its own privacy policy. The App
+          itself never sends or stores your audio.
+          <br />
+          <b>Videos</b> — recordings stay in the App&apos;s private storage;
+          when you choose &quot;Save to Gallery&quot;, a copy is added to your
+          Movies/Teleprompter folder.
+          <br />
+          <b>Advertising</b> — ads are served by Google AdMob as described in
+          section 2. Android&apos;s advertising ID may be used; you can reset
+          or delete it at any time in your phone&apos;s Settings → Privacy →
+          Ads. In the European Economic Area, the UK and Switzerland,
+          Google&apos;s consent dialog lets you choose whether ads may be
+          personalized, and &quot;Manage ad consent&quot; in the App&apos;s
+          Settings lets you change that choice.
+          <br />
+          <b>In-app purchases</b> — the optional &quot;Remove Ads&quot;
+          purchase is processed entirely by Google Play. We do not receive
+          your name or payment details.
+          <br />
+          <b>Permissions</b> — Camera (to record videos) and Microphone (to
+          record audio and enable voice-driven scrolling). Saving to your
+          gallery needs no permission, and the App cannot read your existing
+          photos or videos.
+        </p>
+      </Section>
+
+      <Section>
+        <h2>8. Changes &amp; contact</h2>
         <p>
           We may update this policy as the App evolves; the current version is
           always available at this address. Questions? Contact us via the
