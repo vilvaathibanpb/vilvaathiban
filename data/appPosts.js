@@ -14448,4 +14448,445 @@ export const appPosts = [
       },
     ],
   },
+  {
+    slug: "how-to-turn-one-recorded-video-into-a-month-of-short-clips-without-re-recording-teleprompter-iphone",
+    title:
+      "How to Turn One Recorded Video Into a Month of Short Clips Without Re-Recording (Clip Map Script Template + One-Take Teleprompter Workflow on iPhone)",
+    description:
+      "Write a clip map script, record it once on iPhone with a free teleprompter, then cut 6-8 self-contained clips for Reels, Shorts and TikTok without re-recording.",
+    datePublished: "2026-12-05",
+    readingMinutes: 6,
+    content: [
+      {
+        blocks: [
+          {
+            type: "p",
+            text: "A month of short clips does not need a month of recording sessions. It needs one script written so that it can be cut, one recording made in one take, and twenty minutes in any editor. The trick is in the writing: if every segment carries its own hook and its own closing line, every segment survives on its own as a clip, and the pauses between them become your cut points. This is the follow-up promised at the end of the [New Year goals video post](/blog/how-to-record-a-new-year-goals-video-you-will-want-to-rewatch-in-december-script-template-teleprompter-iphone), and the sibling of [repurposing one script across platforms](/blog/repurposing-one-script-across-platforms-reels-shorts-tiktok-linkedin-teleprompter), which adapts a script per platform; this one cuts a single recording into many clips.",
+          },
+        ],
+      },
+      {
+        heading: "Why one take beats eight separate recordings",
+        blocks: [
+          {
+            type: "p",
+            text: "Recording eight clips separately means eight warm-ups, eight framing checks and eight chances for the light to change. One continuous take keeps your energy, eye line and framing identical across every clip, which is what makes a set look like a series. The cost is that you must plan the cut points before you press record. With the free [Teleprompter: Camera Overlay](/apps/teleprompter-camera-overlay) on iPhone, the script floats over the camera preview next to the front lens and voice-driven scrolling follows your pace, so you can pause at each boundary and the text waits with you.",
+          },
+        ],
+      },
+      {
+        heading: "Step 1: write the clip map",
+        blocks: [
+          {
+            type: "p",
+            text: "A clip map is a script written as six to eight self-contained segments of 30 to 60 seconds each. Each opens with its own hook, makes one point, and ends with its own closing line, so nothing in it depends on the segment before. Between segments there is a pause line, which you do not read aloud. Paste this into a new script in the app and replace the brackets:",
+          },
+          {
+            type: "code",
+            language: "text",
+            code: "[CLIP MAP: one topic, 6-8 segments, each stands alone]\n\n[SEGMENT 1, 30-60 s]\nHook: [one sentence that would make a stranger stop scrolling].\nPoint: [the one thing this clip teaches, in two or three sentences].\nClose: [a line that ends the clip cleanly: a takeaway, a question, or a tease for the next one].\n\n--- PAUSE. Look away. Reset. ---\n\n[SEGMENT 2, 30-60 s]\nHook: [a different hook; do not say \"next\" or \"also\"].\nPoint: [...]\nClose: [...]\n\n--- PAUSE. Look away. Reset. ---\n\n[SEGMENT 3 ... SEGMENT 8, same shape]\n\n[OPTIONAL WRAP, 20 s, only for the long version]\nRestate the topic in one line and say where the full video lives.",
+          },
+          {
+            type: "p",
+            text: "Two rules keep the segments cuttable. No segment may refer to another: no \"as I said earlier\", no \"the next one is my favourite\". And every hook must be a fresh sentence, not a transition; a viewer who meets segment five first should have no idea it was recorded fifth. If you are unsure how long your segments run, the [ideal script length for a 60-second video](/blog/ideal-script-length-for-a-60-second-video) post has the pace arithmetic.",
+          },
+        ],
+      },
+      {
+        heading: "Step 2: set up once, record once",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**Framing and light:** set the phone up as for any [talking head setup](/blog/talking-head-video-setup-guide-iphone) and leave it there for the whole take, so every clip matches.",
+              "**Script in the app:** paste the clip map with a blank line around each pause line, and set the text size so the pause lines are easy to spot at arm's length.",
+              "**Voice-driven scrolling on:** the app follows your pace using Apple's on-device speech recognition, detects the script's language automatically, and finds your place again if you stumble. Nothing is uploaded; it works entirely offline.",
+              "**Record the whole map in one take, portrait 4K.** At each pause line, stop talking, look away from the lens for a beat, reset your posture, then look back and deliver the next hook. The text only moves when you speak, so the silence costs nothing, and the script never appears in the saved video.",
+              "**If you fluff a segment, do not stop the take.** Pause, let the scrolling find your place, and restate that segment from its hook. You now have two versions in the same take; the edit keeps the better one.",
+            ],
+          },
+          {
+            type: "p",
+            text: "If the room is noisy or you prefer a fixed tempo, classic auto-scroll with the speed slider works too, but you will have to stop the scroll by hand at each boundary. Mirror mode is only for a teleprompter rig and is not needed here.",
+          },
+        ],
+      },
+      {
+        heading: "Step 3: make the cut points obvious to your future self",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**Pause longer than feels natural.** Two full seconds of silence at each boundary gives room to cut on either side.",
+              "**Look away, then back.** A glance off-lens is the easiest marker to spot when scrubbing a long take, and it never ends up inside a clip because the clip starts when you look back.",
+              "**Reset posture.** Start the next hook from a still position; movement that carries across a boundary makes the cut jump.",
+              "**Restate the hook, never the ending.** A second go at a segment restarts from its hook. Restarting mid-segment leaves no clean start for that clip.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Step 4: a naming and filing routine",
+        blocks: [
+          {
+            type: "p",
+            text: "Scripts are unlimited and the takes library keeps your recordings together, so the routine is simple. Give each clip map script a code in its first line, something like \"CM-2026-12-A: five mistakes with sourdough\", and record the take against that script. Keep a clip sheet outside the app (a note or a spreadsheet) with one row per segment: the code, segment number, the hook's first words, start and end timestamps in the take, and the date the clip went out. Put the code and segment number in each exported file name so any clip traces back to its take.",
+          },
+        ],
+      },
+      {
+        heading: "Step 5: cut, caption, schedule",
+        blocks: [
+          {
+            type: "p",
+            text: "Any editor will do. Scrub to each pause, trim so the clip starts on the hook and ends on the closing line, and export every clip at the same portrait size. Add captions, since much short video is watched muted, keep the style neutral, and export without any platform's watermark. Then spread them out: six to eight clips at two a week is a month of posts from one afternoon. It is the [batch-recording](/blog/batch-recording-a-week-of-content-in-one-sitting-teleprompter) idea at a smaller scale.",
+          },
+        ],
+      },
+      {
+        heading: "The same clip map for a live stream segment schedule",
+        blocks: [
+          {
+            type: "p",
+            text: "If you want a teleprompter for live streaming rather than recorded clips, the clip map still earns its place. A live show built from six self-contained segments survives late joiners, because every segment re-hooks whoever just arrived, and gives you a running order to read from the overlay. The pause lines become the moments where you read chat. The [webinars and live streams post](/blog/teleprompter-for-webinars-and-live-streams) covers the rest of the live setup.",
+          },
+        ],
+      },
+      {
+        heading: "When NOT to do this",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**News or anything time-sensitive.** A clip that goes out three weeks after recording is wrong by then. Record reactive content once and post it the same day.",
+              "**A long narrative arc.** A story whose segments only make sense in order cannot be clipped out of it. Record it as one video and write any short versions as trailers, not excerpts.",
+              "**When your energy drops across the take.** Eight segments is six or seven minutes of talking. If segment six sounds tired, stop, and record six to eight as a second take with the same framing; a flat hook sinks a clip.",
+              "**When the segments are not really separable.** If you keep writing \"and that brings us to\", the topic wants to be one longer video, not a clip map.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "FAQ",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**Is the teleprompter app free on iPhone?** Yes. Teleprompter: Camera Overlay is free with an occasional ad, and a small one-time purchase removes the ads. No subscription, no watermark, unlimited scripts and a takes library, everything offline. It is iOS-only.",
+              "**Where do I cut the clips?** In whatever editor you already use. The app's job is the script and the recording; trimming and captions happen afterwards.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Next in the series: how to re-record only the segment you fluffed and match the rest of the take.",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "convertir-un-audio-whatsapp-en-mp3-sur-iphone-gratuit-hors-ligne-sauvegarder-un-message-vocal-en-mp3",
+    title: "Convertir un audio WhatsApp en MP3 sur iPhone (gratuit, hors ligne) : comment sauvegarder un message vocal en MP3 ou WAV",
+    description:
+      "Convertir un audio WhatsApp en MP3 sur iPhone, gratuit et hors ligne : sauvegarder un message vocal .opus en MP3 ou WAV, en lot, sans rien envoyer en ligne.",
+    datePublished: "2026-12-05",
+    readingMinutes: 6,
+    content: [
+      {
+        blocks: [
+          {
+            type: "p",
+            text: "Vous avez reçu un message vocal WhatsApp que vous voulez garder : les vœux d'un proche, les consignes d'un médecin, la promesse d'un propriétaire. Vous l'enregistrez, vous essayez de l'ouvrir sur un ordinateur, et rien ne se passe : le fichier s'appelle quelque chose comme PTT-20260908-WA0012.opus et presque aucun lecteur ne veut le lire. Ce guide explique comment convertir un audio WhatsApp en MP3 sur iPhone, gratuitement, sans connexion et sans envoyer l'enregistrement sur un site tiers.",
+          },
+          {
+            type: "p",
+            text: "Version courte : partagez le message vocal vers [Opus to MP3 Converter](/apps/voice-note-audio-converter), choisissez MP3 ou WAV, touchez Convertir, puis partagez le résultat. L'application est gratuite, fonctionne hors ligne et convertit un fichier ou une centaine d'un coup. Le site propose déjà un [guide en anglais](/blog/convert-whatsapp-voice-note-to-mp3-iphone) ; celui-ci est la version française.",
+          },
+        ],
+      },
+      {
+        heading: "Pourquoi WhatsApp envoie des fichiers .opus",
+        blocks: [
+          {
+            type: "p",
+            text: "WhatsApp enregistre les messages vocaux avec le codec **Opus**, qui sonne très bien à de petits débits : exactement ce qu'une messagerie recherche pour que les vocaux partent vite. Le revers, c'est la compatibilité. iOS n'a pas de type de fichier intégré pour .opus, Fichiers l'affiche comme un document générique, Musique l'ignore, et beaucoup d'éditeurs audio, d'autoradios et d'outils de transcription le refusent.",
+          },
+          {
+            type: "p",
+            text: "Dans le nom du fichier, **PTT** signifie push-to-talk (un vocal enregistré en maintenant le micro), suivi de la date et d'un compteur ; un fichier **AUD** est un audio joint. Les deux se convertissent de la même manière.",
+          },
+        ],
+      },
+      {
+        heading: "Méthode 1 : partager le message vocal directement vers l'application",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "Ouvrez la discussion et **maintenez le doigt sur le message vocal**.",
+              "Touchez **Partager** (sur certaines versions : Transférer, puis l'icône de partage).",
+              "Dans la feuille de partage, choisissez **Copy to Opus to MP3 Converter** (iOS peut afficher « Copier vers Opus to MP3 Converter »). Le fichier s'ouvre dans l'application.",
+              "Choisissez **MP3** ou **WAV**, puis touchez **Convertir**. Un vocal ordinaire prend quelques secondes.",
+              "Touchez **Partager** à côté du résultat pour l'envoyer dans Fichiers, Mail, AirDrop ou n'importe quelle autre application.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Le message vocal d'origine reste intact dans WhatsApp : la conversion ne touche jamais à la source.",
+          },
+        ],
+      },
+      {
+        heading: "Méthode 2 : passer par l'application Fichiers",
+        blocks: [
+          {
+            type: "p",
+            text: "Si l'application n'apparaît pas dans la feuille de partage, ou pour mettre d'abord les fichiers de côté :",
+          },
+          {
+            type: "list",
+            items: [
+              "Dans WhatsApp, maintenez le doigt sur le vocal, touchez Partager, puis **Enregistrer dans Fichiers**, dans Sur mon iPhone ou iCloud Drive.",
+              "Ouvrez [Opus to MP3 Converter](/apps/voice-note-audio-converter) et touchez le bouton de sélection des fichiers. Le sélecteur d'iOS donne accès à Fichiers, iCloud Drive ou tout autre fournisseur de fichiers.",
+              "Sélectionnez le ou les fichiers .opus, choisissez MP3 ou WAV, touchez Convertir, puis Partager.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Le sélecteur affiche tous les types de fichiers, pas seulement l'audio : comme iOS ne connaît pas le type .opus, un sélecteur limité à l'audio griserait précisément les fichiers que vous cherchez. Pour récupérer tous les vocaux d'une discussion, utilisez **Exporter la discussion → Avec les médias** depuis la fiche du contact ou du groupe : le .zip contient chaque vocal en fichier .opus séparé, à décompresser dans Fichiers et à convertir en lot.",
+          },
+        ],
+      },
+      {
+        heading: "MP3 ou WAV : lequel choisir",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**MP3 (128 kbit/s)** se lit partout et reste petit : pour partager, archiver, envoyer par e-mail ou copier sur une clé USB. Pour de la voix, 128 kbit/s est bien au-dessus du débit du vocal d'origine : vous ne perdez rien d'audible.",
+              "**WAV (PCM 16 bits)** est sans perte : à choisir si le fichier va passer dans un éditeur audio ou un outil de transcription, ou servir de pièce dans un dossier formel. En contrepartie, il est beaucoup plus volumineux.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Règle simple : MP3 si quelqu'un va **écouter** le fichier, WAV si un logiciel va le **traiter**. En cas de doute, convertissez dans les deux formats.",
+          },
+        ],
+      },
+      {
+        heading: "Convertir plusieurs messages vocaux d'un coup",
+        blocks: [
+          {
+            type: "p",
+            text: "L'application fonctionne en **mode lot** : un fichier ou une centaine, c'est la même manipulation. Sélectionnez plusieurs fichiers, choisissez le format, touchez Convertir une seule fois ; chaque résultat obtient son propre bouton Partager et les originaux restent intacts. C'est la méthode à retenir avant de supprimer une discussion, un cas détaillé (en anglais) dans [sauvegarder les vocaux WhatsApp avant de supprimer une discussion](/blog/save-whatsapp-voice-notes-before-deleting-a-chat-iphone-archive-to-files-icloud-as-mp3-wav).",
+          },
+        ],
+      },
+      {
+        heading: "Où ranger les fichiers convertis",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**Fichiers / iCloud Drive** : un dossier par discussion et par période. Les fichiers convertis sont créés dans le cache de l'application et transmis à la feuille de partage : enregistrez-les si vous voulez les garder.",
+              "**Mail ou AirDrop** : un MP3 de quelques minutes passe en pièce jointe ; un WAV de la même durée peut dépasser la limite de taille de certaines messageries. AirDrop reste le plus simple vers un Mac.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Confidentialité : traitement 100 % local",
+        blocks: [
+          {
+            type: "p",
+            text: "Les convertisseurs en ligne téléversent l'enregistrement sur un serveur que vous ne contrôlez pas, et un message vocal est souvent la chose la plus privée d'un téléphone. Ici, le décodage de l'Opus et l'encodage du MP3 se font sur l'iPhone : **rien n'est envoyé, aucun compte n'est demandé**, et l'application fonctionne en mode avion, le moyen le plus simple de le vérifier soi-même. Pour être complet : l'étiquette de confidentialité de l'App Store mentionne des données liées à vous (position, identifiants, données d'utilisation) au titre du SDK publicitaire de la bannière ; vos fichiers audio, eux, ne quittent pas le téléphone.",
+          },
+        ],
+      },
+      {
+        heading: "Prix et compatibilité : iPhone uniquement",
+        blocks: [
+          {
+            type: "p",
+            text: "Opus to MP3 Converter est disponible sur l'[App Store](https://apps.apple.com/us/app/opus-to-mp3-converter/id6810373840), **gratuit avec une petite bannière publicitaire, achat unique pour la retirer, sans abonnement**, sans filigrane et sans limite. La fiche indique « Only for iPhone » : pas de version iPad ni Mac. Elle demande iOS 15.1 ou une version ultérieure, pèse environ 37,1 Mo, est classée 4+ dans la catégorie Utilitaires et est disponible en anglais et 14 autres langues. À la date de ce guide, la fiche affiche la version 1.0.3. En entrée, elle accepte aussi .ogg, .m4a, .aac, .wav, .flac, .amr, .3gp et d'autres formats, donc les vocaux Telegram et Signal se convertissent de la même façon.",
+          },
+        ],
+      },
+      {
+        heading: "Les limites honnêtes",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**La qualité ne dépasse jamais celle de l'original.** Convertir change le contenant, pas le contenu : un vocal enregistré dans le vent garde le vent.",
+              "**Le MP3 à 128 kbit/s suffit pour la voix.** Choisir WAV pour un vocal qui sera simplement écouté multiplie la taille du fichier sans rien apporter à l'oreille.",
+              "**Un message supprimé dans WhatsApp doit d'abord avoir été sauvegardé.** L'application lit les fichiers que WhatsApp vous remet ; un vocal supprimé de la discussion, ou jamais téléchargé, ne peut pas être converti.",
+              "**Ce n'est ni un enregistreur ni un outil de montage.** Pour couper ou augmenter le volume, convertissez en WAV et ouvrez le résultat dans un éditeur. Pour le texte plutôt que l'audio, l'application sœur [Voice Note to Text](/apps/voice-note-to-text) transcrit sur l'appareil.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Questions fréquentes",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**Comment sauvegarder un message vocal WhatsApp en MP3 ?** Maintenez le doigt sur le vocal, touchez Partager, choisissez Opus to MP3 Converter (ou enregistrez le fichier dans Fichiers et sélectionnez-le dans l'application), choisissez MP3, touchez Convertir, puis Partager.",
+              "**Est-ce vraiment gratuit ?** Oui, avec une petite bannière publicitaire ; un achat unique la retire. Pas d'abonnement, pas de filigrane, pas de limite de fichiers.",
+              "**Faut-il une connexion internet ?** Non. La conversion se fait sur l'iPhone et l'application fonctionne en mode avion. Aucun fichier n'est téléversé.",
+              "**Peut-on convertir en WAV plutôt qu'en MP3 ?** Oui, le choix se fait avant de toucher Convertir. Le WAV est sans perte, pour le montage et la transcription ; le MP3 convient à tout le reste.",
+              "**Et sur Android ?** La version Android est une application distincte, disponible sur Google Play depuis la page [Opus to MP3 Converter](/apps/voice-note-audio-converter) ; le guide (en anglais) sur [convertir un vocal WhatsApp en MP3 sur Android](/blog/whatsapp-voice-note-wont-play-car-pc-email-convert-opus-to-mp3-android) détaille les étapes.",
+            ],
+          },
+          { type: "p", text: DISCLAIMER },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "whatsapp-voice-note-to-wav-on-android-when-to-choose-wav-over-mp3-and-how-to-convert-offline",
+    title:
+      "WhatsApp Voice Note to WAV on Android: When to Choose WAV Over MP3 (Editing, Transcription, Evidence) and How to Convert Offline",
+    description:
+      "WAV WhatsApp voice notes on Android: when lossless WAV beats MP3 (editing, transcription, evidence), when it is a waste, and how to convert .opus to WAV offline.",
+    datePublished: "2026-12-05",
+    readingMinutes: 6,
+    content: [
+      {
+        blocks: [
+          {
+            type: "p",
+            text:
+              "Most people who convert a WhatsApp voice note on Android want an MP3, and for most of them that is right. This post is for the other group: the audio has to go into an editor, a transcription tool, an HR or legal file, or a device that only understands plain uncompressed audio. Those situations tend to ask for **WAV**. People searching for \"wav whatsapp\" usually want to know when WAV is actually worth it, and how to get one out of a .opus voice note without uploading it anywhere.",
+          },
+          {
+            type: "p",
+            text:
+              "Short version: long-press the voice note, Share, pick [Opus to MP3 Converter: Voice](/apps/voice-note-audio-converter), choose **WAV** instead of MP3, tap Convert, then Share. It runs entirely on the phone, works in airplane mode, and is free with no watermark and no file limit. The rest of this guide is about the decision, because WAV is often the wrong choice.",
+          },
+        ],
+      },
+      {
+        heading: "What WAV is, and what it is not",
+        blocks: [
+          {
+            type: "p",
+            text:
+              "A WhatsApp voice note is Opus audio, compressed hard. The converter decodes it on the device and writes the result either as an MP3 at 128 kbps, which compresses it again, or as a lossless 16-bit WAV, which stores the decoded samples as they are. WAV is an exact copy of what the note contained. It is not a better recording: the quality was fixed when the sender held the microphone button, and a note recorded in a windy car park becomes a lossless copy of the wind.",
+          },
+        ],
+      },
+      {
+        heading: "When WAV beats MP3 on Android",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**Editing.** If the note is going into an editor to be trimmed, cleaned up or mixed, start from WAV; starting from MP3 stacks a third generation of compression on top when the editor exports.",
+              "**Transcription and captioning.** Many services accept both, but uncompressed audio is the input they are generally designed around, and on a quiet or mumbled note the cleaner input can be the difference between a usable transcript and a guessed one. If you only need the words, the on-device [Voice Note to Text](/apps/voice-note-to-text) app skips the upload entirely.",
+              "**Evidence and formal records.** When a voice message is going to HR, an insurer or a lawyer, provide the original .opus file *and* a WAV copy. The WAV opens without anyone asking IT for help; the untouched original shows nothing was altered. The converter never modifies the source.",
+              "**Hardware and software that only take plain PCM.** Some older audio equipment, assistive listening setups, CD-burning workflows and strict upload forms accept 16-bit WAV and nothing compressed.",
+              "**Long-term archiving.** Uncompressed PCM in a WAV container is the format most likely to still open in twenty years.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "When WAV is a waste, with the arithmetic",
+        blocks: [
+          {
+            type: "p",
+            text:
+              "WAV files are much larger than MP3s, and for a voice note the extra size buys nothing audible. Uncompressed 16-bit audio at 48,000 samples per second, mono, is 48,000 × 16 = 768,000 bits per second, or 96,000 bytes per second, roughly 5.8 MB per minute. MP3 at 128 kbps is 16,000 bytes per second, roughly 1 MB per minute. At that setting the WAV is about six times the size; stereo would double it again. The exact figure depends on the sample rate and channels written for a given source, so treat this as the order of magnitude.",
+          },
+          {
+            type: "p",
+            text:
+              "So: do not use WAV for a voice note someone will only listen to, nor for your own archive of ordinary chat audio; MP3 at 128 kbps is already above the bitrate of the original Opus, so for speech the difference is inaudible. Choose WAV when something will *process* the audio, MP3 when someone will *hear* it.",
+          },
+        ],
+      },
+      {
+        heading: "How to convert a WhatsApp voice note to WAV on Android (offline)",
+        blocks: [
+          {
+            type: "p",
+            text:
+              "[Opus to MP3 Converter: Voice](/apps/voice-note-audio-converter) is a free Android app that converts .opus voice notes to MP3 or WAV on the phone. The steps use Android's share sheet, so you never have to find the file in a folder:",
+          },
+          {
+            type: "list",
+            items: [
+              "In WhatsApp, long-press the voice note, tap Share (on some versions it is behind the three-dot menu) and choose the converter from the Android share sheet. If you already saved the file, open the app and pick it from your file manager, such as Files by Google.",
+              "Choose **WAV** as the output format. MP3 is the default for a reason; switch it deliberately.",
+              "Tap Convert. A typical voice note takes a few seconds.",
+              "Tap Share next to the result and send the WAV to Gmail, Drive, Files or a transcription app, or save it to Downloads.",
+            ],
+          },
+          {
+            type: "p",
+            text:
+              "The original voice note is left untouched and still plays in the chat. Input is not limited to WhatsApp: .ogg, .m4a, .aac, .flac, .amr, .3gp and more are accepted too. If the note simply refuses to play in a car or on a PC, the earlier post on [why WhatsApp voice notes will not play and the MP3 fix](/blog/whatsapp-voice-note-wont-play-car-pc-email-convert-opus-to-mp3-android) is the shorter route.",
+          },
+        ],
+      },
+      {
+        heading: "Converting a batch to WAV",
+        blocks: [
+          {
+            type: "p",
+            text:
+              "Pick one file or a hundred: select them all, choose WAV once, tap Convert once. Each result gets its own Share button and the originals are left as they were. For a whole chat's worth of notes, the post on [what a PTT .opus file is and where Android keeps them](/blog/what-is-a-ptt-opus-file-whatsapp-voice-note-android-open-convert-mp3) walks through WhatsApp's media folder. Because WAVs are large, MP3 for the lot plus WAV for the few that matter is the sensible split.",
+          },
+        ],
+      },
+      {
+        heading: "Where the WAV files go",
+        blocks: [
+          {
+            type: "p",
+            text:
+              "The converter hands each file to the Android share sheet. Saving to the **Downloads** folder puts it where Files by Google and a USB connection will find it. Converted files are made for sharing rather than kept as a library, so save a WAV you want to keep somewhere deliberate, named with the chat, sender and date.",
+          },
+        ],
+      },
+      {
+        heading: "Sending a WAV back over WhatsApp",
+        blocks: [
+          {
+            type: "p",
+            text:
+              "You can share a WAV to a WhatsApp chat from the converter's Share button. WhatsApp typically sends it as a document attachment rather than a playable voice bubble, so the recipient downloads it and opens it in a player. That is fine for handing a lossless copy to a colleague; for something someone just wants to hear, send an MP3 or forward the original note, and remember that a long WAV is a large document on both ends.",
+          },
+        ],
+      },
+      {
+        heading: "Privacy: the audio never leaves the phone",
+        blocks: [
+          {
+            type: "p",
+            text:
+              "The evidence and HR cases above are exactly the ones where you do not want an online converter in the loop. Conversion runs entirely on the device: no upload, no account, no sign-up and no analytics, and the app works in airplane mode, the simplest way to check for yourself. Turn on Do Not Disturb to convert a sensitive batch without interruptions. For completeness, the Play listing says the app contains ads and may collect or share device or other IDs, with data encrypted in transit; the audio files themselves are not sent anywhere.",
+          },
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**Can WhatsApp send a WAV file?** You can attach one; WhatsApp typically delivers it as a document rather than a playable voice note. For listening, send an MP3 or forward the original.",
+              "**Is WAV better quality than MP3 for a voice note?** It is lossless, but it cannot be better than the original Opus recording. For listening, 128 kbps MP3 sounds the same.",
+              "**How do I open an .opus file on Android without converting?** Most current Android music players and file managers play .opus directly; convert only when the file has to go somewhere that refuses it.",
+              "**Does converting to WAV work offline?** Yes. Decoding and writing happen on the phone, and the app works in airplane mode. No upload, no account, no sign-up.",
+              "**Is the Android app free, and is there an iPhone version?** Free on Google Play, with ads, no watermark and no limits. The iPhone version is a separate app, covered in [WhatsApp voice note to WAV on iPhone](/blog/convert-whatsapp-voice-note-to-wav-iphone-lossless-for-editing-transcription-evidence).",
+            ],
+          },
+          { type: "p", text: DISCLAIMER },
+        ],
+      },
+    ],
+  },
 ];
