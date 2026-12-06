@@ -24,11 +24,11 @@ const PrivacyPage = () => (
         <Link href="/apps/night-cam/support">Night Cam: Stars & Aurora</Link>
       </Eyebrow>
       <Title>Privacy Policy</Title>
-      <Lead>Effective date: October 2, 2026</Lead>
+      <Lead>Effective date: December 6, 2026</Lead>
 
       <Section>
         <p>
-          This Privacy Policy describes how the iOS application <b>Night Cam: Stars & Aurora</b> (&quot;the
+          This Privacy Policy describes how the iOS and Android application <b>Night Cam: Stars & Aurora</b> (&quot;the
           App&quot;), developed by Vilva Athiban P B (&quot;we&quot;, &quot;us&quot;), handles your
           information. The short version: <b>we do not collect any data.</b> There is no account, no analytics,
           no ads, no tracking and no third-party SDKs, and the App does not talk to any server of ours.
@@ -79,14 +79,29 @@ const PrivacyPage = () => (
       </Section>
 
       <Section>
-        <h2>5. Children</h2>
+        <h2>5. Android version</h2>
+        <p>
+          The Android app (Google Play package <b>com.vilva.nightcam</b>) works the same way, with these
+          differences. Photos and videos are saved only to your phone&apos;s gallery (Pictures/Night Cam and
+          Movies/Night Cam); the App needs no storage permission and cannot read your existing pictures. To
+          show the name of your town, the App uses Android&apos;s built-in geocoder, which on most phones is
+          provided by Google under Google&apos;s privacy policy. Aurora alerts are scheduled on your phone by
+          Android&apos;s WorkManager and shown as local notifications. Pro and Night Pass are processed by
+          Google Play; we receive no name, email address or payment details. Your free-capture count, your
+          settings and the end time of a Night Pass are stored in the App&apos;s private storage and may be
+          included in Android&apos;s own device backup, so they survive a reinstall.
+        </p>
+      </Section>
+
+      <Section>
+        <h2>6. Children</h2>
         <p>
           The App collects no information from anyone, including children.
         </p>
       </Section>
 
       <Section>
-        <h2>6. Changes</h2>
+        <h2>7. Changes</h2>
         <p>
           If a future version changes how the App handles data, this page will be updated and the date at the
           top revised before that version is released.
@@ -94,7 +109,7 @@ const PrivacyPage = () => (
       </Section>
 
       <Section>
-        <h2>7. Contact</h2>
+        <h2>8. Contact</h2>
         <p>
           Questions about this policy: <a href="mailto:vilvaathiban@gmail.com">vilvaathiban@gmail.com</a>.
         </p>
