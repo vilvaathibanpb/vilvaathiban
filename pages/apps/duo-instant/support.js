@@ -71,8 +71,10 @@ const SupportPage = () => (
           and take the shot. On iPhone Duo, close the phone and the print rolls out on the outer screen; on other
           iPhones it ejects by itself. The print develops over about 40 seconds, and shaking the phone speeds it
           up. Write a caption on it, then save the framed print to Photos, share it or delete it. Your prints are
-          pinned to the prints wall. Foldie is a one-time $4.99 purchase with no subscription, no ads, no
-          in-app purchases and no account, and it works in 20 languages.
+          pinned to the prints wall. Foldie is free with an occasional ad (never during your first three photos). The one-time
+          &quot;Foldie Ad-Free&quot; purchase removes the ads and the small watermark on shared prints; tap Ad-free at
+          the top of the camera, or Restore purchase on that screen if you bought it before. People who bought Foldie
+          when it was a paid app are ad-free automatically. No subscription, no account, 20 languages.
         </p>
       </Section>
 

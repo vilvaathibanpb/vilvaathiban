@@ -1,14 +1,7 @@
-// Foldie (iOS, not on the App Store yet). English-only landing page.
-// No App Store id yet, so `iosPlanned` marks it as an iPhone app and the page
-// shows "Coming soon to the App Store" instead of a link that would 404.
-//
-// TODO(app-store): once the listing exists, replace APP_STORE_URL with the real
-// https://apps.apple.com/us/app/duo-instant/id<ID> URL, add `appStoreId: "<ID>"`,
-// set `live: true` here, and in data/catalog.js swap `iosSoon: true` for `ios`.
-// Also add the app to data/appBlogRoster.json, like the other live iOS apps.
-// No screenshots yet: `screenshots: []` hides the gallery, and the demo video
-// falls back to /apps/duo-instant-logo.png.
-export const APP_STORE_URL = "https://apps.apple.com/app/duo-instant"; // TODO: placeholder, app id not known yet
+// Foldie (iOS, live on the App Store since Nov 2026). English-only landing page.
+// Free with ads since 1.1 (Dec 2026); a one-time "Foldie Ad-Free" purchase removes ads and the share watermark.
+// No screenshots yet: `screenshots: []` hides the gallery.
+export const APP_STORE_URL = "https://apps.apple.com/us/app/foldie-instant-fold-camera/id6831020529";
 
 export default {
   slug: "duo-instant",
@@ -23,32 +16,31 @@ export default {
     "iPhone Duo foldable camera",
   ],
   appStoreUrl: APP_STORE_URL,
-  iosPlanned: true,
-  live: false,
+  appStoreId: "6831020529",
+  live: true,
   enOnly: true,
   androidPlanned: false,
   pills: ["onDevice", "offline"],
   operatingSystem: "iOS 17 or later",
   datePublished: "2026-11-05",
-  price: { amount: "4.99", label: "$4.99 one-time purchase" },
-  paidPill: "$4.99 one-time",
+  price: { amount: "0", label: "Free · optional ad-free upgrade" },
   color: "#C2410C",
   category: "PhotographyApplication",
   head: {
     title: "Instant Film Camera for iPhone and iPhone Duo — Foldie",
     description:
-      "An instant-film camera for iPhone. Take a shot and the print rolls out and develops over about 40 seconds. Built for iPhone Duo: close the phone and the print develops on the outer screen. $4.99 once, no ads, no account.",
+      "An instant-film camera for iPhone. Take a shot and the print rolls out and develops over about 40 seconds. Built for iPhone Duo: close the phone and the print develops on the outer screen. Free, with an optional one-time upgrade that removes ads.",
     keywords:
-      "instant camera app, instant film camera app, instant film iphone, instant print camera app, retro instant camera iphone, iphone duo camera app, iphone duo app, foldable iphone camera, instant photo frame app, film camera app no subscription",
+      "instant camera app, instant film camera app, instant film iphone, instant print camera app, retro instant camera iphone, iphone duo camera app, iphone duo app, foldable iphone camera, instant photo frame app, instagram carousel polaroid, film camera app no subscription",
     ogTitle: "Shoot, close the phone, watch the print develop: Foldie",
     ogDescription:
-      "An instant-film camera for iPhone, built for iPhone Duo. Prints develop over about 40 seconds; shake to speed them up. $4.99 once, no subscription.",
+      "An instant-film camera for iPhone, built for iPhone Duo. Prints develop over about 40 seconds; shake to speed them up. Free, no subscription.",
   },
   h1: "An instant-film camera for iPhone, built for iPhone Duo",
   answer:
-    "Foldie turns your iPhone into an instant-film camera. Take a shot and the print comes out and develops over about 40 seconds, like real instant film; shake the phone to develop it faster. On iPhone Duo, shoot with the phone open, then close it and the print rolls out on the outer screen and develops there. On any other iPhone, the print ejects by itself after the shot. Pick Color, B&W or Faded film, write a caption on the print, then save it to Photos or share it. $4.99 once: no subscription, no ads, no in-app purchases, no account.",
+    "Foldie turns your iPhone into an instant-film camera. Take a shot and the print comes out and develops over about 40 seconds, like real instant film; shake the phone to develop it faster. On iPhone Duo, shoot with the phone open, then close it and the print rolls out on the outer screen and develops there. On any other iPhone, the print ejects by itself after the shot. Pick Color, B&W or Faded film, write a caption on the print, then save it to Photos or share it as an Instagram post, story or photo-dump carousel. Free with occasional ads; a one-time purchase removes them. No subscription, no account.",
   quickFacts: [
-    ["Price", "$4.99 once. No subscription, no ads, no in-app purchases"],
+    ["Price", "Free with occasional ads. One-time Ad-Free upgrade, no subscription"],
     ["Film looks", "Color, B&W, Faded"],
     ["Developing", "About 40 seconds; shake the phone to speed it up"],
     ["Requires", "iPhone, iOS 17 or later. Duo features need iPhone Duo with iOS 27.1"],
@@ -72,6 +64,7 @@ export default {
     { icon: "📱", title: "Made for iPhone Duo", text: "Shoot open, close the phone and the print develops on the outer screen. Unfold and the camera pops up out of the fold." },
     { icon: "🎞️", title: "Three film looks", text: "Color, B&W and Faded, plus a flash with its charge sound and the front or back camera." },
     { icon: "✍️", title: "Handwritten captions", text: "Write on each print, then save the framed print to Photos, share it, or delete it." },
+    { icon: "🧩", title: "Instagram-ready sharing", text: "Share a print as a 4:5 post or a 9:16 story, or pick up to 10 prints for a carousel or a photo-dump story." },
     { icon: "📌", title: "Prints wall", text: "Your prints pinned to a cork board. Print any photo from your library too." },
     { icon: "🔊", title: "Real sounds and haptics", text: "Mechanical sounds and haptics on every shot. Mute for silent shooting; the haptics stay." },
   ],
@@ -79,7 +72,7 @@ export default {
   intents: [
     {
       h: "Is there an instant camera app for iPhone without a subscription?",
-      p: "Foldie costs $4.99 once. There is no subscription, no ads, no in-app purchases and no account. Film packs are a mechanic of the camera, not something you buy: reloading is free.",
+      p: "Foldie is free. It shows an occasional ad (never during your first three photos), and a one-time Ad-Free purchase removes the ads and the small watermark on shared prints. There is no subscription and no account. Film packs are a mechanic of the camera, not something you buy: reloading is free.",
     },
     {
       h: "What does Foldie do on iPhone Duo?",
@@ -103,13 +96,13 @@ export default {
       ["Cost per shot", "None", "Film for every shot", "None"],
       ["Physical print", "✗", "✓", "✗"],
       ["Handwritten caption on the print", "✓", "With a pen", "Varies"],
-      ["Price", "$4.99 once", "Camera plus film", "Often a subscription"],
+      ["Price", "Free, ad-free upgrade once", "Camera plus film", "Often a subscription"],
     ],
   },
   faqs: [
     {
       q: "How much does Foldie cost?",
-      a: "$4.99, once. There is no subscription, no ads and no in-app purchases. Film packs hold 10 shots and reloading is free.",
+      a: "Nothing: Foldie is free with occasional ads. A one-time Ad-Free purchase removes the ads and the watermark on shared prints. No subscription. Film packs hold 10 shots and reloading is free.",
     },
     {
       q: "Do I need an iPhone Duo?",
@@ -121,7 +114,7 @@ export default {
     },
     {
       q: "Where are my photos stored?",
-      a: "Only on your iPhone, in the app's own storage. The app makes no network requests at all. A print goes to your Photos library only when you tap Save.",
+      a: "Only on your iPhone, in the app's own storage. They are never uploaded. A print goes to your Photos library only when you tap Save, and leaves the phone only when you share it.",
     },
     {
       q: "Can I shoot silently?",

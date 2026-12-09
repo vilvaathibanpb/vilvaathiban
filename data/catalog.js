@@ -76,11 +76,10 @@ export const APPS = [
     slug: "duo-instant",
     tagline: "An instant-film camera for iPhone: the print comes out and develops in about 40 seconds.",
     summary:
-      "Built for iPhone Duo: shoot open, close the phone and the print develops on the outer screen. Color, B&W and Faded film, handwritten captions, a prints wall. No ads, no account.",
+      "Built for iPhone Duo: shoot open, close the phone and the print develops on the outer screen. Color, B&W and Faded film, handwritten captions, a prints wall, Instagram-ready posts, stories and carousels.",
     image: "/apps/duo-instant-logo.png",
-    badge: "iOS $4.99",
-    // TODO: not on the App Store yet; replace with ios: ios("duo-instant", "<APP_ID>") once the id is known.
-    iosSoon: true,
+    badge: "Free",
+    ios: "https://apps.apple.com/us/app/foldie-instant-fold-camera/id6831020529",
   },
   {
     name: "Good Behavior Police Call",
