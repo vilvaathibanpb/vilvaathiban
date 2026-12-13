@@ -11221,6 +11221,196 @@ node --import=tsx your-file.ts`,
       },
     ],
   },
+  {
+    slug: "nodejs-security-release-december-9-2026-is-out-26-15-0-24-24-0-22-24-0-cves-what-to-upgrade",
+    title:
+      "Node.js December 9, 2026 Security Release Is Out: 26.15.0, 24.24.0 and 22.24.0 Fix 17 CVEs (4 High). What to Upgrade in the Next Hour",
+    description:
+      "Node.js 26.15.0 LTS, 24.24.0 and 22.24.0 fix 17 CVEs, 4 high: HTTP/2 respondWithFD, TLS renegotiation, bracketed IPv6, PEM prompt DoS. Triage list and upgrade.",
+    datePublished: "2026-12-13",
+    readingMinutes: 8,
+    content: [
+      {
+        blocks: [
+          {
+            type: "p",
+            text: "Four weeks after the [November 11 security release](/blog/nodejs-security-release-november-11-2026-is-out-26-13-1-24-22-3-22-23-5-sixteen-cves-what-to-upgrade), the Node.js project shipped another on Wednesday, December 9, 2026: **Node.js 26.15.0**, **24.24.0** and **22.24.0**. Counting the entries in the announcement, they address **17 CVEs: 4 high, 12 medium and 1 low**. Several medium ones are incomplete fixes for November's CVEs, so a server patched a month ago is on the list again. Below: what to check in the next hour, the four high-severity issues in plain words, the rest as a list, and the version per line.",
+          },
+        ],
+      },
+      {
+        heading: "The next hour: five questions to triage",
+        blocks: [
+          {
+            type: "p",
+            text: "Every service on 26.x, 24.x or 22.x needs the upgrade. The order depends on which of these you answer yes to:",
+          },
+          {
+            type: "list",
+            items: [
+              "**Do you serve files over `node:http2` with `stream.respondWithFD()`?** An unauthenticated client can crash the process (CVE-2026-143941, high). Patch first.",
+              "**Do you run a TLS server with `requestCert`, a `ca` and `rejectUnauthorized: false`, and check `socket.authorized` yourself?** A client can renegotiate to an untrusted certificate and stay authorized (CVE-2026-143942, high).",
+              "**Do your clients call `https.request()` or `tls.connect()` with a bracketed IPv6 hostname such as `[::1]`?** It was matched against DNS names, not IP SANs (CVE-2026-143943, high).",
+              "**Do you parse public keys or certificates supplied by users?** `crypto.createPublicKey()` and friends could block the event loop on a crafted PEM (CVE-2026-143948, high).",
+              "**Do you host several hostnames with `server.addContext()` and client certificates, or run with `--permission`?** Most medium CVEs are there.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "What shipped on December 9, 2026",
+        blocks: [
+          {
+            type: "p",
+            text: "The announcement, \"Wednesday, December 9, 2026 Security Releases\" on the [Node.js blog](https://nodejs.org/en/blog), states that the highest severity fixed on each line is HIGH and repeats that End-of-Life versions are always affected when a security release occurs. All three were cut by @aduh95 and marked \"This is a security release.\"",
+          },
+          {
+            type: "list",
+            items: [
+              "**Node.js 26.15.0 'Lithium' (LTS)**: all 17 CVEs ([downloads](https://nodejs.org/dist/v26.15.0/), [docs](https://nodejs.org/docs/v26.15.0/api/)). It follows [26.14.0](/blog/nodejs-26-14-0-lts-whats-new-fs-mkstemp-subprocess-timedout-test-runner-mockreturnvalue-crc32c-faster-abortsignal); if you looked up \"node 26.14.0\" last week, 26.15.0 is the new answer.",
+              "**Node.js 24.24.0 'Krypton' (LTS)**: 16 CVEs ([downloads](https://nodejs.org/dist/v24.24.0/)). Missing: CVE-2026-143946, the Permission Model race, 26.x only.",
+              "**Node.js 22.24.0 'Jod'**, the maintenance line: 15 CVEs ([downloads](https://nodejs.org/dist/v22.24.0/)). Not listed: CVE-2026-143946 and CVE-2026-143949 (`blockList`, 26.x and 24.x). Its commits also backport November's CVE-2026-123868 fix.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Dependency updates \"to address public vulnerabilities\" land on all lines: **llhttp** 9.5.0, **openssl** 3.5.10, **undici** (8.14.1 on 26.x, 7.30.4 on 24.x, 6.29.2 on 22.x) and **zstd** 1.6.0. 26.15.0 also bumps libffi to 3.8.2, simdjson to 5.3.0 and nbytes to 0.1.5, plus two non-CVE changes: `src: make permissions multi-threaded` and `http: re-check pending data before flushing on reused sockets`.",
+          },
+        ],
+      },
+      {
+        heading: "High 1: HTTP/2 use-after-free in respondWithFD() (CVE-2026-143941)",
+        blocks: [
+          {
+            type: "p",
+            text: "When an HTTP/2 stream serves a file through `stream.respondWithFD()`, the in-flight read on the libuv thread pool refers to its `FileHandle` through a raw pointer. If the client resets the stream with RST_STREAM while that read is pending, the `FileHandle` is garbage collected and the completed read dereferences freed memory: segmentation fault. It works over TLS and cleartext HTTP/2 with default settings, from an unauthenticated client, on all three lines. Fixed by \"keep FileHandle alive during in-flight reads\" (Paolo Insogna).",
+          },
+          {
+            type: "code",
+            language: "js",
+            code: "const http2 = require(\"http2\");\nconst fs = require(\"fs\");\n\nconst server = http2.createSecureServer({ key, cert });\nserver.on(\"stream\", (stream) => {\n  const fd = fs.openSync(\"./report.pdf\", \"r\");\n  // Before 26.15.0 / 24.24.0 / 22.24.0: a client RST_STREAM\n  // while this read is in flight could crash the process.\n  stream.respondWithFD(fd, { \"content-type\": \"application/pdf\" });\n});\nserver.listen(8443);",
+          },
+        ],
+      },
+      {
+        heading: "High 2: TLS renegotiation keeps authorized: true (CVE-2026-143942)",
+        blocks: [
+          {
+            type: "p",
+            text: "`onServerSocketSecure()` runs on every server handshake, including TLS 1.2 renegotiation, and sets `socket.authorized` to true when the client certificate is valid, but never resets it to false when a later certificate fails. On a server with `requestCert`, a `ca` and `rejectUnauthorized: false` that checks `authorized` plus the certificate identity, a client that connects with any trusted-CA certificate can renegotiate with a certificate for another identity from an untrusted CA and still be reported as authorized: user impersonation. Fixed by \"reset authorized when renegotiating\" (Tim Perry); all three lines.",
+          },
+        ],
+      },
+      {
+        heading: "High 3: bracketed IPv6 literal skips IP SAN matching (CVE-2026-143943)",
+        blocks: [
+          {
+            type: "p",
+            text: "An incomplete fix for CVE-2026-106072. `tls.checkServerIdentity()` decides whether a host is an IP with `net.isIP()`, but a bracketed literal such as `[::1]`, which is what `new URL().hostname` returns, is never recognised as an IP. It is matched against the certificate's DNS names instead of its IP SANs, so a certificate with a DNS name of `[::1]` and no IP SAN is accepted while the correct one is refused. An attacker with such a certificate, typically from a private or internal CA, can impersonate the IPv6 server to any client that passes the bracketed hostname to `https.request()` or `tls.connect()`:",
+          },
+          {
+            type: "code",
+            language: "js",
+            code: "const https = require(\"https\");\n\nconst target = new URL(\"https://[::1]:8443/health\");\n// target.hostname is \"[::1]\" (brackets included).\n// Before the fix, Node matched that string against the\n// certificate's DNS names rather than its IP address SANs.\nhttps\n  .request({ hostname: target.hostname, port: 8443, path: \"/health\" }, onResponse)\n  .end();",
+          },
+        ],
+      },
+      {
+        heading: "High 4: a PEM public key that makes OpenSSL prompt for a pass phrase (CVE-2026-143948)",
+        blocks: [
+          {
+            type: "p",
+            text: "When parsing `PUBLIC KEY`, `RSA PUBLIC KEY` and `CERTIFICATE` PEM data, Node passed no password callback to OpenSSL. A PEM public key with `Proc-Type: 4,ENCRYPTED` and `DEK-Info` headers made OpenSSL fall back to `PEM_def_callback()`, which prints a pass phrase prompt and synchronously reads from the terminal or stdin. Anything that hands untrusted key material to `crypto.createPublicKey()`, `crypto.verify()`, `Verify#verify()`, `crypto.publicEncrypt()`, `crypto.publicDecrypt()` or `crypto.encapsulate()` hangs whenever stdin is an idle pipe (the `child_process.spawn()` default) or a terminal is attached. `try/catch` does not help; the read never returns, and one small request hangs the process. Fixed by \"avoid prompts when parsing public PEM\" (Filip Skokan); all lines.",
+          },
+          {
+            type: "code",
+            language: "js",
+            code: "const crypto = require(\"crypto\");\n\n// pemFromRequest arrives from a user, a webhook or an upload.\n// Before 26.15.0 / 24.24.0 / 22.24.0, a PEM with\n// \"Proc-Type: 4,ENCRYPTED\" + \"DEK-Info\" headers blocked here,\n// and the catch block was never reached.\ntry {\n  const key = crypto.createPublicKey(pemFromRequest);\n  crypto.verify(\"sha256\", payload, key, signature);\n} catch (err) {\n  // invalid key: reject the request\n}",
+          },
+        ],
+      },
+      {
+        heading: "The 12 medium and 1 low CVEs",
+        blocks: [
+          {
+            type: "p",
+            text: "Lines affected per the announcement:",
+          },
+          {
+            type: "list",
+            items: [
+              "**CVE-2026-143884** (incomplete fix for CVE-2026-123865): after a GOAWAY, nghttp2 can end a session without Node noticing; sessions and sockets leak until memory or file descriptors run out. All lines.",
+              "**CVE-2026-143936** (incomplete fix for CVE-2026-123868): `maxSessionMemory` bypassed again; undrained DATA chunks were not charged. Announced for 26.x and 24.x; 22.24.0 lists the same fix.",
+              "**CVE-2026-144275** (incomplete fix for CVE-2026-123871): proxy credentials still reached `ERR_PROXY_INVALID_CONFIG` messages for unparsable proxy URLs. All lines.",
+              "**CVE-2026-143937**: a TLS-PSK session ticket resumes on another server socket sharing the `SecureContext` with a different `pskCallback` and no `sessionIdContext`. All lines.",
+              "**CVE-2026-143938** (incomplete fix for CVE-2026-123867): `server.addContext(host, { ca: [] })` kept the default client CA instead of trusting nobody. All lines.",
+              "**CVE-2026-143940**: an SNI context that sets only `crl` was skipped, so a revoked certificate was accepted. All lines.",
+              "**CVE-2026-143946**: Permission Model race; `fs.readFile()`/`fs.writeFile()` with a `Buffer` path checked one copy and opened another. 26.x only.",
+              "**CVE-2026-144276** (incomplete fix for CVE-2026-58040): `http.request({ protocol: 'https:', agent, checkServerIdentity })` could skip the per-request check on a reused socket. All lines.",
+              "**CVE-2026-144277** (incomplete fix for CVE-2026-48934): a session from a failed identity check under `rejectUnauthorized: false` could later be resumed under `rejectUnauthorized: true` unverified. All lines.",
+              "**CVE-2026-143947**: the external session cache (`'newSession'`/`'resumeSession'`) had no hostname binding, so one SNI tenant's session could resume on another. SEMVER-MINOR. All lines.",
+              "**CVE-2026-143949**: a `net.Server` created with `blockList` loses it when transferred to a Worker. 26.x and 24.x.",
+              "**CVE-2026-144283**: `socket.destroy()` in a `'secureConnection'` listener did not stop requests in the same read from reaching the handler. All lines.",
+              "**CVE-2026-123873 (low)**: with `--permission`, `v8.setHeapSnapshotNearHeapLimit()` could write a heap snapshot outside `--allow-fs-write`. All lines.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Which version to install, line by line",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**On Node 26** (Active LTS, Lithium): upgrade to **26.15.0**, the latest LTS version of Node.js in 2026.",
+              "**On Node 24** (LTS, Krypton): upgrade to **24.24.0**.",
+              "**On Node 22** (Jod, the maintenance line): upgrade to **22.24.0**.",
+              "**On Node 20 or older**: the release schedule page lists v20 'Iron' as EOL (last updated March 24, 2026), as are v25, v23 and v18. Release lines past their EOL do not receive these fixes; the only remedy is a major upgrade, and the [Node 26 LTS post](/blog/nodejs-26-lts-october-2026-which-node-version-to-use-new-release-schedule) explains which line to pick.",
+              "**On Node 27**: still an alpha, now **27.0.0-alpha.0.3.0**, also published December 9 with the same security commits. An alpha is not a production line; the [Node 27 alpha post](/blog/nodejs-27-alpha-is-out-27-0-0-alpha-0-1-1-whats-in-it-how-to-try-it-and-why-you-should-stay-on-node-26-lts) explains why Node 26 LTS is the recommendation.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Upgrade commands",
+        blocks: [
+          {
+            type: "code",
+            language: "bash",
+            code: "# nvm\nnvm install 26.15.0 && nvm alias default 26.15.0\n\n# fnm\nfnm install 26.15.0 && fnm default 26.15.0\n\n# volta\nvolta install node@26.15.0\n\n# Dockerfile: pin the patch version\nFROM node:26.15.0-alpine\n\n# on 24.x or 22.x: 24.24.0 / 22.24.0 instead",
+          },
+          {
+            type: "p",
+            text: "Confirm the Docker tag exists before you push, then verify what is really running in every environment:",
+          },
+          {
+            type: "code",
+            language: "bash",
+            code: "node -v\n# v26.15.0, v24.24.0 or v22.24.0 -> patched\n# any other 26.x / 24.x / 22.x  -> upgrade\n# v20.x or older                 -> EOL, no fix is coming\n\n# bundled dependency versions shipped with the runtime\nnode -p \"process.versions.openssl\"   # 3.5.10 after the upgrade\nnode -p \"process.versions.undici\"\n\n# a separately installed undici in node_modules is NOT the\n# bundled one; check it on its own\nnpm ls undici",
+          },
+          {
+            type: "p",
+            text: "`npm audit` reports on `node_modules`, not the runtime, so a clean audit says nothing about these CVEs. No code changes are required; all fixes are inside Node.",
+          },
+        ],
+      },
+      {
+        heading: "FAQ",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**Is Node 26 LTS, and is 26.15.0 the latest stable version of Node.js in 2026?** Yes on both: the release schedule lists v26 'Lithium' as LTS and nodejs.org shows v26.15.0 as the latest LTS.",
+              "**How many CVEs does this release fix?** 17 across the three lines: 4 high, 12 medium, 1 low. 26.15.0 lists all 17, 24.24.0 lists 16, 22.24.0 lists 15.",
+              "**When is Node 26 EOL?** The schedule page says LTS \"typically guarantees that critical bugs will be fixed for a total of 30 months\" and that v26 was first released May 5, 2026; it prints no exact EOL date, so check the GitHub schedule it links to.",
+              "**I upgraded to 26.13.1 in November. Am I covered?** No. Four medium CVEs are incomplete fixes for November's CVE-2026-123865, 123868, 123871 and 123867; the four high ones are new. Upgrade again.",
+              "**Does Node 27 get a release?** Only as 27.0.0-alpha.0.3.0. Per the schedule, from Node.js 27 the cycle becomes annual and each major moves to LTS after six months of Alpha and six months of Current. Stay on 26 for production; the authoritative source is the announcement and the [Node.js security policy](https://nodejs.org/en/security/).",
+            ],
+          },
+        ],
+      },
+    ],
+  },
   ...appPosts,
   ...mcpGuides,
 ];

@@ -14889,4 +14889,433 @@ export const appPosts = [
       },
     ],
   },
+  {
+    slug: "how-to-re-record-only-the-segment-you-fluffed-and-match-the-rest-of-the-take-pickup-shots-teleprompter-iphone",
+    title:
+      "How to Re-Record Only the Segment You Fluffed and Match the Rest of the Take (Pickup Shots With a Teleprompter on iPhone)",
+    description:
+      "Fluffed one line in a long take? Record a pickup shot on iPhone that matches framing, light, voice and eye line: a 7-point checklist and a free teleprompter.",
+    datePublished: "2026-12-13",
+    readingMinutes: 6,
+    content: [
+      {
+        blocks: [
+          {
+            type: "p",
+            text: "You recorded six minutes, five of them good, and one sentence in the middle came out wrong. Re-recording the whole take throws away five good minutes; re-recording just that sentence usually produces a clip that looks glued in. The difference between a pickup shot that disappears and one that jumps is not editing skill, it is matching: same spot, same light, same text position in front of your eyes, same energy. This is the follow-up promised in the [clip map post](/blog/how-to-turn-one-recorded-video-into-a-month-of-short-clips-without-re-recording-teleprompter-iphone), using the same free [Teleprompter: Camera Overlay](/apps/teleprompter-camera-overlay) on iPhone.",
+          },
+        ],
+      },
+      {
+        heading: "Why a pickup looks cut in",
+        blocks: [
+          {
+            type: "p",
+            text: "A viewer cannot name what changed, but they notice the cut. It is almost always one of these:",
+          },
+          {
+            type: "list",
+            items: [
+              "**Framing drift.** You moved the phone, sat closer, or the mount sagged. Your head is a different size in the frame and the cut shows as a jump.",
+              "**Light change.** A cloud, a lamp switched on, or simply forty minutes later in the afternoon. Skin tone and the shadow under your nose shift between the clips.",
+              "**Voice energy.** The original was recorded mid-flow; the pickup was recorded cold, quieter and slower. The ear hears the seam even when the eye misses it.",
+              "**Head position and eye line.** In the original you were looking at the script where it sat near the lens; in the pickup it is at a different height or size, so your eyes land somewhere else.",
+              "**Script position.** If the text is scrolled to a different place, or the size changed, your reading rhythm changes, and so does where your gaze rests.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Four of the five are set-up problems, which is good news: they are fixed before you press record, not in the edit.",
+          },
+        ],
+      },
+      {
+        heading: "The 7-point matching checklist",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**1. Same spot on the floor, phone mount untouched.** Do not pick the phone up between the take and the pickup. If you must, tape-mark the tripod feet and your own feet first. A [talking head setup](/blog/talking-head-video-setup-guide-iphone) that stays rigged for the whole session is the biggest saver of pickups.",
+              "**2. Same light source and time of day.** Record the pickup as soon as you spot the fluff, not tomorrow. With window light, the pickup has to happen in the same hour; if the light has visibly moved, see the when-not-to section.",
+              "**3. Same text size and scroll speed.** Leave the adjustable text size where it was and, with classic auto-scroll, keep the speed slider at the same value. Your eyes then land on the same spot beside the front lens, so the eye line matches.",
+              "**4. Restart from the previous sentence, not from the fluffed word.** Starting on the broken word gives the editor nothing to cut on. One sentence earlier gives a run-up, and the cut can land in the pause between the two sentences.",
+              "**5. Say the lead-in line in the same energy.** Play the last good ten seconds of the original and copy its pace and volume out loud. The lead-in is a throwaway in the edit; its job is to warm your voice up to the original level.",
+              "**6. Keep the same framing, checked against the last good frame.** Look at the original clip, then at the camera preview, and match head size and position. A lean that was not in the original will show.",
+              "**7. Record three pickups and pick the one whose pitch matches.** Energy varies more between attempts than you expect. Three short tries, then choose by listening to the join with your eyes closed.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "How voice-follow makes pickups easier",
+        blocks: [
+          {
+            type: "p",
+            text: "With voice-driven scrolling on, the script does not need to be dragged to the right place by hand. The app follows your pace using Apple's on-device speech recognition, auto-detects the script's language, and finds your place again if you stumble. In practice you jump back a sentence, start speaking, and voice-follow finds your place from there; nothing has to be timed. Recognition runs on the device and the app is 100% offline, so it works in a room with no signal too. If the original used classic auto-scroll, voice-follow still works for the pickup as long as the text size is unchanged: the eye line depends on where the words sit, not how they move.",
+          },
+        ],
+      },
+      {
+        heading: "Finding the fluffed segment in the takes library",
+        blocks: [
+          {
+            type: "p",
+            text: "Every recording stays in the app's takes library, so the original take is there next to the script it was read from. Play it back, find the fluff, and note the last good sentence before it and the first clean sentence after it. Those two sentences define the pickup; you record from one through to the other, with a beat of silence at each end. If you kept a clip sheet from the clip map post, add a row for the pickup with the same script code.",
+          },
+        ],
+      },
+      {
+        heading: "Cutting the pickup in",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**Cut on a pause or a blink.** The join hides best in the silence between two sentences, or on the frame where your eyes close. Never cut mid-word.",
+              "**A slight zoom-in on the pickup hides a small framing mismatch.** Scaling the pickup up by a few percent turns a visible jump into a deliberate-looking punch-in; portrait 4K leaves resolution to spare.",
+              "**Put B-roll or a caption over the cut.** A screenshot, a product shot or a full-screen caption across the join means the viewer never sees the two clips meet.",
+              "**Match the audio level before the picture.** If the pickup is quieter, raise it until the sentences on either side of the cut sound like one breath.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Any editor you already use can do this; the app's job ends at the recording, and it adds no watermark, so both clips come out of the same pipeline.",
+          },
+        ],
+      },
+      {
+        heading: "When NOT to patch",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**When the energy is gone.** If the pickup sounds tired after three tries, re-record the whole segment from its hook. A flat sentence in the middle of a lively take is more visible than a clean restart.",
+              "**When the light changed too much.** Golden-hour original, grey-afternoon pickup: no zoom hides that. Wait for the same light tomorrow, or redo the whole segment.",
+              "**When the fluff is charming.** A laugh at your own slip, a quick \"let me say that again\", can be the most human second in the video. Leave it in.",
+              "**When you have patched the same take three times.** Three pickups in one minute of video means the take is tired. Record it again the way the [year-in-review script post](/blog/how-to-script-and-record-a-what-i-learned-this-year-retrospective-video-teleprompter-iphone) suggests, one take per section, for clean edit points by design.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "FAQ",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**Is the teleprompter app free on iPhone?** Yes. Teleprompter: Camera Overlay is free with occasional ads, and a small one-time purchase removes them. No subscription, no watermark, unlimited scripts and a takes library, everything offline. iOS-only.",
+              "**Why is the teleprompter not visible in my video?** Because the script overlay is never recorded into the saved video; that is the point. If it is not showing on screen while you record, the [overlay display fixes post](/blog/why-is-my-teleprompter-not-visible-iphone-overlay-display-problems-fixes) covers the causes.",
+              "**Does the pickup need the same talking head video setup?** Yes, exactly the same: phone position, light, background and distance. Changing any one is what makes the cut visible.",
+              "**Can I record the pickup in landscape if the original was portrait?** No. The app records portrait 4K; keep both clips the same orientation and size.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Next in the series: how to script a 30-second \"start here\" intro video for your profile or channel.",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "transcribir-audios-de-whatsapp-en-iphone-sin-conexion-pasar-un-mensaje-de-voz-a-texto-voice-note-to-text",
+    title: "Transcribir audios de WhatsApp en iPhone sin conexión: cómo pasar un mensaje de voz a texto cuando la transcripción no está disponible",
+    description:
+      "Transcribir audios de WhatsApp en iPhone sin conexión: si WhatsApp dice \"transcripción no disponible\", comparte el audio a Voice Note to Text y léelo. Sin cuenta, todo en el iPhone.",
+    datePublished: "2026-12-13",
+    readingMinutes: 6,
+    content: [
+      {
+        blocks: [
+          {
+            type: "p",
+            text: "Estás en una reunión, en el metro o en una biblioteca y te llega un audio de WhatsApp de cuatro minutos. Mantienes pulsado el mensaje buscando la transcripción y el iPhone responde \"transcripción no disponible\", o la opción no aparece. Esta guía explica cómo transcribir audios de WhatsApp en iPhone sin conexión, con un método que funciona con cualquier mensaje de voz, en el idioma que sea, y sin subir el audio a ningún sitio.",
+          },
+          {
+            type: "p",
+            text: "La app es [Voice Note to Text: Offline](/apps/voice-note-to-text), una utilidad para iPhone que convierte un mensaje de voz en texto en el propio teléfono. En el sitio ya hay una [guía en inglés](/blog/transcribe-whatsapp-voice-message-to-text-iphone) sobre la misma app; esta no es una traducción, sino una guía escrita desde cero para quien usa WhatsApp en español.",
+          },
+        ],
+      },
+      {
+        heading: "Por qué WhatsApp dice \"transcripción no disponible\"",
+        blocks: [
+          {
+            type: "p",
+            text: "WhatsApp incluye su propia transcripción de mensajes de voz para algunos idiomas y algunos ajustes del teléfono. Cuando funciona, es el camino más corto: mantén pulsado el audio y busca la opción de transcribir. Pero muchas personas se encuentran con uno de estos tres casos:",
+          },
+          {
+            type: "list",
+            items: [
+              "**El aviso \"transcripción no disponible\".** La función integrada depende del idioma del audio y de la configuración del iPhone. Si el audio está en un idioma que no cubre, o la voz no se reconoce bien, aparece este mensaje y no hay texto.",
+              "**La opción no aparece.** No todos los teléfonos ni todas las versiones la muestran; la lista de idiomas y condiciones la decide WhatsApp y cambia con el tiempo.",
+              "**El audio no está en un chat.** Un .opus guardado en Archivos, una nota de voz del iPhone o un audio reenviado por correo no se puede transcribir desde WhatsApp.",
+            ],
+          },
+          {
+            type: "p",
+            text: "El método de abajo sirve en los tres casos porque trabaja fuera de WhatsApp: toma una copia del archivo y lo transcribe en el iPhone.",
+          },
+        ],
+      },
+      {
+        heading: "Método 1: compartir el audio desde el chat (paso a paso)",
+        blocks: [
+          {
+            type: "p",
+            text: "Después de instalar la app no hay configuración: no se crea cuenta ni se elige idioma. Las tres primeras transcripciones son gratis, así que puedes probar con tus propios audios.",
+          },
+          {
+            type: "list",
+            items: [
+              "Abre el chat de WhatsApp y **mantén pulsado el mensaje de voz**.",
+              "En el menú, toca **Compartir** (en algunas versiones aparece primero Reenviar y después el icono de compartir).",
+              "En la hoja de compartir de iOS elige **\"Copy to Voice to Text\"** (iOS puede mostrarlo como \"Copiar en Voice to Text\"). Si no ves el icono en la primera fila, desliza hacia la derecha o toca **Más**.",
+              "La app se abre y empieza a transcribir. El idioma se detecta automáticamente: para un audio en español no hay que tocar nada. Unos segundos después el texto está en pantalla.",
+              "Lee el texto, toca **Copiar** para pegarlo en una respuesta o en Notas, o **Compartir .txt** para guardarlo como archivo.",
+            ],
+          },
+          {
+            type: "p",
+            text: "El mensaje de voz original sigue intacto en WhatsApp. La app trabaja con una copia del archivo y no toca la conversación.",
+          },
+        ],
+      },
+      {
+        heading: "Método 2: abrir un archivo .opus o .m4a desde Archivos",
+        blocks: [
+          {
+            type: "p",
+            text: "Si ya guardaste el audio en Archivos, o si no viene de WhatsApp sino de Notas de Voz, del buzón de voz o de una entrevista grabada, no hace falta pasar por la hoja de compartir. Abre Voice Note to Text, toca el botón para elegir un archivo y búscalo en Archivos o en iCloud Drive. La app acepta **.opus, .m4a, .mp3 y .wav**. Los audios de WhatsApp son .opus y la app los abre directamente: no hay que convertirlos a MP3 antes.",
+          },
+        ],
+      },
+      {
+        heading: "Idiomas: español, catalán, inglés y alrededor de 100 más",
+        blocks: [
+          {
+            type: "p",
+            text: "No hay un ajuste de idioma. El modelo escucha el principio del audio y decide; la ficha del App Store habla de alrededor de 100 idiomas con detección automática, así que español, catalán, inglés, portugués o francés se transcriben sin configurar nada. Un audio con dos idiomas mezclados sale en el que predomina. Esto es lo que resuelve la transcripción no disponible: la app no depende de la lista de idiomas de WhatsApp.",
+          },
+        ],
+      },
+      {
+        heading: "Precio: 3 audios gratis y después una compra única",
+        blocks: [
+          {
+            type: "p",
+            text: "Descargar la app es gratis y las **tres primeras transcripciones** no piden ningún pago. A partir de ahí, una sola compra dentro de la app desbloquea el uso ilimitado. No hay suscripción, no hay créditos por minuto y no hay cuenta. El precio exacto se ve en la ficha del App Store. La app está en la categoría Utilidades, con clasificación 4+, pide iOS 15.1 o posterior, tiene la interfaz en inglés y 14 idiomas más, y al escribir esta guía la versión publicada era la 1.0.3 (13 de octubre).",
+          },
+        ],
+      },
+      {
+        heading: "Privacidad: todo ocurre en el iPhone",
+        blocks: [
+          {
+            type: "p",
+            text: "Un mensaje de voz suele ser lo más personal que hay en un teléfono: la respuesta de un médico, un asunto de familia, una conversación de trabajo. Muchas webs de \"transcribir audio de WhatsApp\" suben la grabación a un servidor. Voice Note to Text no lo hace: el modelo de reconocimiento de voz viene dentro de la app (por eso ocupa casi 96 MB), la transcripción se ejecuta en el iPhone y no hace falta conexión. La forma más sencilla de comprobarlo es activar el **modo avión** y transcribir un audio: funciona igual. En la sección de privacidad del App Store el desarrollador declara \"Data Not Collected\" (no se recopilan datos), y no hay cuenta, registro ni analíticas.",
+          },
+        ],
+      },
+      {
+        heading: "Para qué se usa de verdad",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**En una reunión o en clase.** Leer el audio en vez de pedir cinco minutos de pausa.",
+              "**En el transporte.** Sin auriculares, en el metro o en un autobús ruidoso, el texto se lee igual.",
+              "**Los audios largos de la familia.** El mensaje de diez minutos del grupo se lee en diagonal y se busca después.",
+              "**Una copia que se pueda buscar.** Una dirección, un precio o una fecha dicha en un audio se encuentran en segundos si están en texto.",
+              "**Notas de voz y buzón de voz.** Las grabaciones .m4a del iPhone, un mensaje del contestador o una entrevista se transcriben igual.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Límites honestos",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**La calidad depende del audio.** Un mensaje grabado en la calle, con viento o en un bar lleno tendrá más errores; eso le pasa a cualquier herramienta de transcripción.",
+              "**Música de fondo.** Si el audio lleva música o varias personas hablando a la vez, el texto se resiente. La app no separa voces ni las etiqueta.",
+              "**Nombres propios y cifras.** Nombres de personas, marcas o calles pueden salir mal escritos. Si un dato importa, escucha ese fragmento una vez.",
+              "**No traduce.** El texto sale en el idioma hablado; traducir es un paso aparte, explicado (en inglés) en [transcribir y luego traducir un audio de WhatsApp en iPhone](/blog/translate-whatsapp-voice-message-iphone-transcribe-then-translate-offline).",
+              "**Solo para iPhone.** La ficha del App Store dice \"Only for iPhone\"; los pasos de esta guía no sirven en Android.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Preguntas frecuentes",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**¿Es gratis?** La descarga sí, y las tres primeras transcripciones también. Después hay una compra única para uso ilimitado; no hay suscripción.",
+              "**¿Funciona sin internet?** Sí. El modelo está dentro de la app y la transcripción se hace en el iPhone; funciona en modo avión.",
+              "**¿Y en Android?** Esta app es solo para iPhone. Para Android, el sitio tiene una guía (en inglés) sobre [transcribir un audio largo de WhatsApp en Android](/blog/transcribe-long-whatsapp-voice-note-android-turn-into-searchable-notes).",
+              "**¿Guarda mis audios?** El audio y la transcripción no salen del teléfono; no hay cuenta ni servidor al que enviarlos. La ficha del App Store indica que no se recopilan datos.",
+              "**¿Sirve para las notas de voz del iPhone?** Sí. Los archivos .m4a de Notas de Voz, el buzón de voz y cualquier .mp3 o .wav se abren desde Archivos con el mismo botón.",
+              "**¿Dónde la descargo?** En el [App Store](https://apps.apple.com/us/app/voice-note-to-text-offline/id6810376600): descarga gratuita, compra dentro de la app, solo para iPhone.",
+            ],
+          },
+          { type: "p", text: DISCLAIMER },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "whatsapp-year-in-review-2026-for-one-chat-on-android-who-talks-the-most-busiest-hour-most-used-emoji-offline-chat-export-studio",
+    title: "WhatsApp Year in Review 2026 for One Chat on Android: Who Talks the Most, Busiest Hour, Most-Used Emoji, Offline and Private",
+    description:
+      "WhatsApp year in review 2026 for one chat on Android: export it, read who talks the most, busiest hour and top emoji in Chat Export Studio, write a gift message. Nothing uploaded.",
+    datePublished: "2026-12-13",
+    readingMinutes: 7,
+    content: [
+      {
+        blocks: [
+          {
+            type: "p",
+            text: "The best end-of-year message you can send someone is not a greeting card. It is proof that you noticed: how many messages the two of you traded, what hour the family group really wakes up, which emoji your best friend cannot stop using. All of that is sitting in the chat already. This guide turns it into a gift: a short year-in-review message for your partner, best friend or family group, built on Android from the chat's own export file, nothing uploaded.",
+          },
+          {
+            type: "p",
+            text: "The app that reads the numbers is [Chat Export Studio: PDF](/apps/chat-export-studio) on Google Play. It opens the .txt or .zip that WhatsApp's Export chat produces and shows the statistics on the phone: total messages and words, messages per participant as counts and percentages, the busiest hour of the day, the date range, the media count and the most-used emoji. The site already has a [WhatsApp Wrapped post for iPhone](/blog/whatsapp-wrapped-year-in-review-for-one-chat-iphone-chat-export-studio-statistics-private); this one is the Android route, written as a make-it-a-gift guide.",
+          },
+        ],
+      },
+      {
+        heading: "Why a recap message beats a generated graphic",
+        blocks: [
+          {
+            type: "p",
+            text: "The year-in-review websites want your export uploaded in exchange for a shareable image that looks the same for everyone, at the price of a year of other people's words on a stranger's server. A message you write yourself from the numbers is personal, free, and shows you took ten minutes to do it. The statistics are the raw material; the message is the gift.",
+          },
+        ],
+      },
+      {
+        heading: "Step 1: export the chat on Android",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "Open WhatsApp on your Android phone and open the chat you want to review, one-to-one or group.",
+              "Tap the **⋮** menu in the top-right corner, then **More**, then **Export chat**.",
+              "When asked about media, choose **Without media**. The statistics count attachments from the placeholders, so leaving media out loses nothing and keeps the file small.",
+              "The Android share sheet opens. Choose **Chat Export Studio** directly, or save the file to **Downloads** or **Files by Google** and open it from inside the app.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Menu wording varies a little between WhatsApp versions, but the option is always called Export chat and it produces a .txt, on its own or inside a .zip; both are accepted. If you are unsure what an export contains, the earlier post on [what Export chat means in WhatsApp on Android](/blog/what-does-export-chat-mean-in-whatsapp-android-and-how-to-turn-it-into-a-pdf) walks through it.",
+          },
+        ],
+      },
+      {
+        heading: "Step 2: open it in Chat Export Studio and read the statistics",
+        blocks: [
+          {
+            type: "p",
+            text: "Open [Chat Export Studio](/apps/chat-export-studio), tap the button to open an exported chat if you saved the file first, and pick the .txt or .zip. The app reads exports from Android and from iPhone, in 12-hour or 24-hour time. The statistics appear as soon as the file is parsed; to see the screen before exporting a real conversation, there is a built-in sample chat. Your own numbers will be on screen. What each line is telling you:",
+          },
+          {
+            type: "list",
+            items: [
+              "**Total messages and words.** The size of the year. Messages say how often you talked; words say how much. Fewer messages but more words is the person who writes paragraphs at midnight.",
+              "**Messages per participant, as counts and percentages.** Who carried the conversation. In a couple's chat the split is the whole story; in a group it names the engine and the quiet readers.",
+              "**Busiest hour of the day.** When the chat is most alive. A family group that peaks in the evening and a friend chat that peaks on the morning commute are two different relationships.",
+              "**Date range.** The first and last message in the file: the honest frame for everything you write, 'since' this date rather than 'this year'.",
+              "**Media count.** Photos, videos, voice notes and documents, counted from the placeholders even in a without-media export.",
+              "**Most-used emoji.** Nobody chooses this on purpose, which is why it is the funniest line on the screen.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Screenshot the statistics screen, or keep the app open while you write. The same open also produces a styled, paginated PDF of the chat, a keepsake rather than a requirement; the [print-to-PDF guide for Android](/blog/print-whatsapp-chat-android-export-to-paginated-pdf-with-dates) covers it.",
+          },
+        ],
+      },
+      {
+        heading: "Step 3: ten ways to turn the numbers into a message",
+        blocks: [
+          {
+            type: "p",
+            text: "Fill in your own figures. Two of these is a message; all ten is a speech.",
+          },
+          {
+            type: "list",
+            items: [
+              "**The total.** 'Since [date range start] we have sent each other [total messages] messages. I would not trade one.'",
+              "**The split.** 'You sent [X]% of them. Apparently I need to talk more. Working on it.'",
+              "**The word count.** '[Total words] words. That is a book. A strange one, but ours.'",
+              "**The hour.** 'Our busiest hour is [busiest hour]. That is when we are most honest.'",
+              "**The emoji.** 'Most-used emoji: [emoji]. I could have guessed.'",
+              "**The media.** '[Media count] photos, videos and voice notes. Mostly the dog.'",
+              "**The group engine.** For a family group: '[Name] sent [X]% of everything. We do not know how the group would run without you.'",
+              "**The quiet one.** 'Grandma: [X]%. Every one of them a photo of the garden. Keep them coming.'",
+              "**The commute chat.** 'We peak at [hour]. Some people read the news on the train. We have each other.'",
+              "**The closing line.** 'Next year, let us try to beat it.' Send it a day or two before New Year, when people are reading their phones and not yet writing resolutions.",
+            ],
+          },
+          {
+            type: "p",
+            text: "For a family group, read the per-person shares with affection rather than as a scoreboard.",
+          },
+        ],
+      },
+      {
+        heading: "Privacy: why doing this on the phone matters",
+        blocks: [
+          {
+            type: "p",
+            text: "A chat export is not only your words. It is your partner's, your sister's, everyone in the group, with names and timestamps, and in some exports the phone numbers of people you have not saved. None of them agreed to have the file uploaded for a graphic. Chat Export Studio parses the export and computes the statistics on the device, works in airplane mode, and needs no account, no sign-up and no analytics. Once you have your numbers, delete the export and nothing exists anywhere else.",
+          },
+          {
+            type: "p",
+            text: "For completeness: the app contains ads, and its Google Play data safety section says it may collect and share Device or other IDs, encrypted in transit and not deletable. That relates to the ad SDK, not to the chat; the conversation itself is never sent.",
+          },
+        ],
+      },
+      {
+        heading: "Honest limits before you send anything",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**The statistics cover the exported chat and the date range in it, not the calendar year.** There is no date filter. If the chat began in 2023, the numbers describe everything since 2023; the date range line tells you how far back. Write 'since the chat began' rather than '2026' unless the chat really started this year.",
+              "**Media are placeholders.** The export marks where each photo or voice note was; the app counts them but does not show them. A without-media export is all you need for statistics.",
+              "**A group export includes everyone's messages.** The per-person percentages are about real people. Ask the group before posting a recap that ranks them, and keep the raw export to yourself.",
+              "**No charts, no months, no streaks.** The app shows the figures listed above and nothing else, one export at a time.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Price and where to get it",
+        blocks: [
+          {
+            type: "p",
+            text: "Chat Export Studio: PDF is on [Google Play](https://play.google.com/store/apps/details?id=com.vilva.wachatexport). The listing says it contains ads and is a one-time purchase with no subscription; the price is on the store page. It is in the Tools category, rated Everyone, first Android release updated 24 September 2026, install band 10+. It is a separate app from the iPhone version; the [Chat Export Studio page](/apps/chat-export-studio) lists both.",
+          },
+        ],
+      },
+      {
+        heading: "Quick FAQ",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**Does the other person know I exported the chat?** No. Export is local to your phone and WhatsApp does not notify anyone.",
+              "**Do I need to include media?** No. Export without media; the media count still comes from the placeholders.",
+              "**Does it need internet?** No. Parsing and statistics happen on the phone, and the app works in airplane mode.",
+              "**Can I get exactly 2026?** Only if the chat started in 2026; otherwise use the date range on screen.",
+              "**Can I do this on iPhone?** Yes, with the iPhone version; the [iPhone wrapped guide](/blog/whatsapp-wrapped-year-in-review-for-one-chat-iphone-chat-export-studio-statistics-private) has the steps.",
+            ],
+          },
+          { type: "p", text: DISCLAIMER },
+        ],
+      },
+    ],
+  },
 ];
