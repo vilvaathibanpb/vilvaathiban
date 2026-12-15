@@ -11411,6 +11411,169 @@ node --import=tsx your-file.ts`,
       },
     ],
   },
+  {
+    slug: "regexp-escape-is-not-a-function-fix",
+    title:
+      "TypeError: RegExp.escape is not a function: why it happens (Node, browsers, TypeScript lib), the fix, and a safe fallback",
+    description:
+      "RegExp.escape is not a function means your runtime predates the method. The one-minute check, the upgrade path, the classic escape function and a guarded fallback.",
+    datePublished: "2026-12-15",
+    readingMinutes: 7,
+    content: [
+      {
+        blocks: [
+          {
+            type: "p",
+            text: "The one-line cause: `RegExp.escape` is a static method that escapes regex syntax characters in a string so the result can be used as a literal pattern. It is a recent addition to the language, and an engine that does not ship it has no `escape` property on `RegExp` at all, so `RegExp.escape(query)` finds `undefined` and throws `TypeError: RegExp.escape is not a function`. Your code is correct; it is running on an engine that predates the method.",
+          },
+          {
+            type: "p",
+            text: "This is a fix post in the same series as the [iterator .map fix](/blog/iterator-map-is-not-a-function-fix) and the [structuredClone fix](/blog/structuredclone-is-not-defined-fix): where the error shows up, the one-minute check, three fixes, and the detail that bites people who write their own fallback. What `RegExp.escape` is *for* is covered in the [ES2026 features post](/blog/es2026-array-fromasync-promise-try-regexp-escape) and is not repeated here.",
+          },
+        ],
+      },
+      {
+        heading: "Where the error shows up",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**An older Node.js on the server.** The code works on a laptop with current Node, then throws in CI, a serverless runtime or a Docker image pinned to an older line.",
+              "**An older browser.** MDN marks `RegExp.escape` as Baseline 2025, newly available: \"Since May 2025, this feature works across the latest devices and browser versions. This feature might not work in older devices or browsers.\" A public website still meets those older devices, and the error lands in your error tracker.",
+              "**TypeScript, at compile time.** `Property 'escape' does not exist on type 'RegExpConstructor'` is the type-level twin: the `lib` you compile against is older than the method. Both problems can exist at once, and fixing one does not fix the other.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "The one-minute check",
+        blocks: [
+          {
+            type: "p",
+            text: "Do not guess from version numbers; ask the engine that threw, on the machine or container where it happened, not on your laptop.",
+          },
+          {
+            type: "code",
+            language: "js",
+            code: "// shell, on the machine that threw\n// node -e \"console.log(typeof RegExp.escape)\"\n\n// in a browser console, or in code\nconsole.log(typeof RegExp.escape);\n// 'function'  -> the method exists; the error is coming from somewhere else\n// 'undefined' -> this engine does not have RegExp.escape",
+          },
+          {
+            type: "p",
+            text: "If it prints `function` and you still see the error, look for a shadowed `RegExp` (a variable or import with that name) or a different runtime than you think: a worker, an embedded engine, a test runner. If it prints `undefined`, pick a fix below.",
+          },
+        ],
+      },
+      {
+        heading: "Fix 1: upgrade the runtime",
+        blocks: [
+          {
+            type: "p",
+            text: "If the failing environment is yours, move it to a current engine and keep calling `RegExp.escape`. On the server that means checking which Node line your image, CI and host actually run. The Node release schedule lists 22, 24 and 26 as the LTS lines as of December 2026 and marks 20 as end-of-life (its last update was March 2026), so a project still on 20 has bigger reasons to upgrade than this one method; the [which Node version to use](/blog/nodejs-26-lts-october-2026-which-node-version-to-use-new-release-schedule) post covers the choice. After upgrading, re-run the one-minute check on the new image.",
+          },
+          {
+            type: "p",
+            text: "In the browser you do not control the engine, so \"upgrade\" means choosing a support floor: the latest major browsers, use the method directly; older devices included, use Fix 3.",
+          },
+        ],
+      },
+      {
+        heading: "Fix 2: the classic hand-written escape function",
+        blocks: [
+          {
+            type: "p",
+            text: "Before the standard method existed, nearly every codebase carried a helper like this. It puts a backslash in front of each regex syntax character so the string matches literally, and it works on every engine, which is why it is still the quickest fix when you cannot touch the runtime.",
+          },
+          {
+            type: "code",
+            language: "js",
+            code: "function escapeRegExp(str) {\n  return str.replace(/[.*+?^$()|[\\]\\\\{}]/g, \"\\\\$&\");\n}\n\nconst query = \"price (USD)?\";\nconst re = new RegExp(escapeRegExp(query), \"gi\");\n\"What is the price (USD)? The price (USD) is 5.\".match(re).length; // 2",
+          },
+          {
+            type: "p",
+            text: "The character class lists `.`, `*`, `+`, `?`, `^`, `$`, `(`, `)`, `|`, `[`, `]`, `\\`, `{` and `}`, the characters that mean something inside a pattern, and the replacement `\\$&` inserts a backslash before the matched character. Note what it does **not** cover: `/`, `-`, and characters that are only special in particular positions; the next section explains why that matters.",
+          },
+        ],
+      },
+      {
+        heading: "Fix 3: a guarded helper that prefers the native method",
+        blocks: [
+          {
+            type: "p",
+            text: "For code that runs on a mix of engines, use `RegExp.escape` where it exists and fall back to the hand-written function where it does not. Delete the fallback once your floor moves.",
+          },
+          {
+            type: "code",
+            language: "js",
+            code: "const escapeForRegExp =\n  typeof RegExp.escape === \"function\"\n    ? (s) => RegExp.escape(s)\n    : (s) => s.replace(/[.*+?^$()|[\\]\\\\{}]/g, \"\\\\$&\");\n\n// usage is the same either way\nconst re = new RegExp(escapeForRegExp(userInput), \"i\");",
+          },
+          {
+            type: "p",
+            text: "One honest warning: the two branches are **not byte-identical**. If your code compares, logs or stores escaped strings, you will see different output on different engines. Per MDN, the native method escapes the first character with the `\\x` syntax if it is a decimal digit or ASCII letter, so `RegExp.escape(\"foo\")` returns `\\x66oo`, which stops it merging into a preceding `\\1` or `\\u000` in a bigger pattern. Regex syntax characters and the `/` delimiter get a backslash. Other punctuators such as `,`, `-`, `=`, `<`, `>`, `#`, `&`, `!`, `%`, `:`, `;`, `@`, `~`, `'`, the backtick and `\"` are escaped with `\\x` too, because a plain backslash before them is a syntax error in `u` mode. Spaces become `\\x20`, `\\n` and friends become their escape sequences, and other whitespace and lone surrogates become `\\uXXXX` escapes. The hand-written function does none of that, which is why MDN says not to re-implement the method with a `replaceAll` of your own.",
+          },
+          {
+            type: "p",
+            text: "Both branches match the input literally when the escaped string is the whole pattern or sits at a clean boundary inside one; the native version is safe in more edge positions. If you concatenate patterns in unusual places, prefer Fix 1, or the core-js or es-shims polyfill that MDN links, which installs the spec behaviour rather than an approximation.",
+          },
+        ],
+      },
+      {
+        heading: "TypeScript: Property 'escape' does not exist on type 'RegExpConstructor'",
+        blocks: [
+          {
+            type: "p",
+            text: "A types problem, not a runtime one. The declaration for `RegExp.escape` lives in the newer `lib` files, so an older `lib` or `target` does not see it. Raise `lib` to `es2026` or `esnext` (or raise `target` and let `lib` follow), or add a small local declaration. The types do nothing for the runtime: an old Node still needs Fix 2 or Fix 3.",
+          },
+          {
+            type: "code",
+            language: "ts",
+            code: "// tsconfig.json: let the types know about the method\n{\n  \"compilerOptions\": {\n    \"lib\": [\"esnext\", \"dom\"]\n  }\n}\n\n// or, a local declaration (regexp-escape.d.ts)\ninterface RegExpConstructor {\n  escape(str: string): string;\n}",
+          },
+        ],
+      },
+      {
+        heading: "Where people actually hit it",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**Search highlighting.** Wrapping every match of a user's query in a `<mark>` tag, where the query can contain `(`, `?` or `.`. The regex is built from input, so it must be escaped; this is where front-end error trackers usually catch it.",
+              "**Replace all occurrences of a literal.** `text.replace(new RegExp(needle, \"g\"), repl)` is the old global-replace idiom, and `needle` often comes from data. The modern alternative is in the next section.",
+              "**Splitting on a literal delimiter.** `str.split(new RegExp(delim))` with a configurable delimiter such as `|` or `.`. A plain `str.split(delim)` already splits on the literal, so the regex is often unnecessary here.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "For the simple literal case, you may not need a regex at all",
+        blocks: [
+          {
+            type: "p",
+            text: "If the job is \"replace every occurrence of this exact string\", `String.prototype.replaceAll` with a string argument does it without a pattern, so there is nothing to escape. `includes`, `indexOf` and `split` with a string also treat the argument literally. Reach for a regex only for case-insensitivity, word boundaries, alternation or capture groups, and escape at that point.",
+          },
+          {
+            type: "code",
+            language: "js",
+            code: "// no regex, nothing to escape\nconst out = text.replaceAll(\"price (USD)?\", \"price\");\n\n// regex needed for case-insensitive, so escape the literal part\nconst re = new RegExp(escapeForRegExp(\"price (USD)?\"), \"gi\");\nconst out2 = text.replace(re, \"price\");",
+          },
+        ],
+      },
+      {
+        heading: "FAQ",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**What does `RegExp.escape is not a function` mean?** The engine running your code has no `RegExp.escape` static method, so the lookup gives `undefined` and the call throws. It is a runtime-age problem, not a bug in your call.",
+              "**Does Node.js have `RegExp.escape`?** Current lines do, older ones do not. Rather than trusting a version table, run `node -e \"console.log(typeof RegExp.escape)\"` on the machine that threw; `function` means yes.",
+              "**How do I escape a regex string in JavaScript without `RegExp.escape`?** Use the classic helper: `str.replace(/[.*+?^$()|[\\]\\\\{}]/g, \"\\\\$&\")`. It backslash-escapes the syntax characters and works on every engine; wrap it in a guard that prefers `RegExp.escape` when available.",
+              "**Why does TypeScript say `Property 'escape' does not exist on type 'RegExpConstructor'`?** Your `lib` setting predates the method. Raise `lib` to `es2026` or `esnext`, or add a one-line declaration to `RegExpConstructor`. This fixes the types only; the runtime still needs the method or a fallback.",
+              "**Is the hand-written escape the same as `RegExp.escape`?** No. The native method also `\\x`-escapes a leading letter or digit, punctuators such as `-` and `,`, whitespace and lone surrogates, so its output is safe in more positions inside a larger pattern. Both match literally in the common case. For exact spec output everywhere, use the core-js or es-shims polyfill that MDN links.",
+            ],
+          },
+        ],
+      },
+    ],
+  },
   ...appPosts,
   ...mcpGuides,
 ];

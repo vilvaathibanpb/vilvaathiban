@@ -15318,4 +15318,409 @@ export const appPosts = [
       },
     ],
   },
+  {
+    slug: "what-is-a-teleprompter-used-for-12-everyday-uses-and-how-a-phone-teleprompter-works",
+    title:
+      "What Is a Teleprompter Used For? 12 Everyday Uses Beyond the Newsroom, and How a Phone Teleprompter Works",
+    description:
+      "What does a teleprompter do, who uses one, and how a phone app does the job: 12 teleprompter uses from keynotes to Reels, plus a free teleprompter for iPhone.",
+    datePublished: "2026-12-15",
+    readingMinutes: 6,
+    content: [
+      {
+        blocks: [
+          {
+            type: "p",
+            text: "A teleprompter shows your words close to the camera lens so you can read them while appearing to look straight at the viewer. That is the whole trick. Newsreaders have used one for decades, but the same trick now sits inside a phone app, and most people using it are not on television: they are recording a course lesson, a sales follow-up, a wedding toast or a thirty-second Reel. This post covers what a teleprompter does, what it does not do, twelve everyday uses, and how a phone teleprompter such as the free [Teleprompter: Camera Overlay](/apps/teleprompter-camera-overlay) for iPhone works.",
+          },
+        ],
+      },
+      {
+        heading: "What a teleprompter does, in one paragraph",
+        blocks: [
+          {
+            type: "p",
+            text: "It puts scrolling text where your eyes already are, so the viewer sees eye contact instead of someone glancing down at notes. There are three kinds. **Studio glass rigs** reflect a monitor onto half-mirrored glass in front of the lens; you read the reflection and the camera shoots through the glass. **Software on a tablet or laptop** scrolls text on a screen placed next to the camera, on its own or inside a rig. **Phone apps** overlay the script on the phone's own camera preview, next to the front lens, so the phone is both prompter and camera. The first is for studios; the other two are what most people mean by \"teleprompter\" today.",
+          },
+        ],
+      },
+      {
+        heading: "What a teleprompter does not do",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**It does not make you sound natural by itself.** Reading well is a skill; the prompter only removes the memorising. The [how to sound natural post](/blog/how-to-sound-natural-reading-a-teleprompter) covers the rest.",
+              "**It does not record for you**, unless the app is also the camera. A glass rig or laptop prompter needs a separate camera; a phone teleprompter that overlays the script on the camera preview records in the same app.",
+              "**The script is not visible in the video.** The script overlay is never recorded into the video, with any kind of prompter: the viewer only ever sees you.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "12 everyday teleprompter uses",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**1. News and live TV.** The original use: a presenter reads a running script word for word, live, while looking into the lens.",
+              "**2. Speeches and keynotes.** A speaker reads from a screen at the foot of the stage or from glass panels, so the talk sounds prepared without paper in hand.",
+              "**3. Talking-head videos for YouTube.** The one-person-to-camera format lives on eye contact; a script near the lens keeps the gaze steady through a ten-minute piece. The [talking head setup guide](/blog/talking-head-video-setup-guide-iphone) covers the rest of the rig.",
+              "**4. Reels, Shorts and TikTok.** One take, read fast, no room for an um. Separate guides for [Instagram Reels](/blog/teleprompter-for-instagram-reels), [YouTube Shorts](/blog/teleprompter-for-youtube-shorts) and [TikTok](/blog/teleprompter-for-tiktok).",
+              "**5. Online courses and tutorials.** Lessons have to be accurate and complete, lesson after lesson, which is what memory is bad at. See [teleprompter for online courses and tutorials](/blog/teleprompter-for-online-courses-and-tutorials).",
+              "**6. Sales and outreach videos.** A personalised one-minute video to a prospect, recorded many times a day with a different name in each. The [sales and outreach post](/blog/teleprompter-for-sales-and-outreach-videos) has the script shape.",
+              "**7. Webinars and live streams.** The opening, transitions and close are scripted; the middle is live. A prompter beside the webcam keeps the scripted parts tight; see [teleprompter for webinars and live streams](/blog/teleprompter-for-webinars-and-live-streams).",
+              "**8. Voiceovers and podcasts.** Nobody sees you, but a scrolling script keeps the pace even and your hands off a page that rustles; see [teleprompter for voiceovers and podcasts](/blog/teleprompter-for-voiceovers-and-podcasts).",
+              "**9. Wedding speeches and toasts.** One go, in front of everyone. A phone in hand with the script on screen is the modern cue card: [teleprompter for wedding speeches and toasts](/blog/teleprompter-for-wedding-speeches-and-toasts).",
+              "**10. Product demos.** Feature names and the order of steps have to be right, and a demo is re-recorded every release. The [product demo post](/blog/teleprompter-for-product-demos-script-and-record-a-demo-video) covers scripting and recording one.",
+              "**11. Recording in a second language.** Every word in front of you removes the mid-sentence search for vocabulary. See [recording video in a second language](/blog/recording-video-in-a-second-language).",
+              "**12. Compliance-heavy scripts.** Medical, legal and financial wording approved by someone else has to be said exactly as approved; the [compliance-heavy scripts post](/blog/teleprompter-scripts-for-compliance-heavy-topics-medical-legal-financial) covers reading it without sounding like a disclaimer.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "How a phone teleprompter works",
+        blocks: [
+          {
+            type: "p",
+            text: "A phone app replaces the glass with position. Teleprompter: Camera Overlay floats the script over the camera preview, next to the front lens, so the text sits a finger-width from where the camera is looking and your eyes stay on the lens while you read. Text size is adjustable, and mirror mode flips the text for people who do use a reflective rig, covered in the [mirror mode and DIY rigs post](/blog/mirror-mode-and-diy-teleprompter-rigs).",
+          },
+          {
+            type: "p",
+            text: "The second half is scrolling, in two modes. **Classic auto-scroll** moves the text at a fixed speed set with a slider, like a studio prompter with an operator. **Voice-driven scrolling** follows your pace instead: the app listens with Apple's on-device speech recognition, auto-detects the script's language, supports every language iOS on-device recognition supports, and finds your place again if you stumble. Pause to think and the text waits. The [voice-follow vs auto-scroll post](/blog/voice-follow-vs-auto-scroll-teleprompter) and the [what to look for in a free teleprompter app](/blog/what-to-look-for-in-a-free-teleprompter-app) checklist go deeper on choosing between them.",
+          },
+          {
+            type: "p",
+            text: "Because the app is also the camera, it records portrait 4K with the script overlay never appearing in the saved file, keeps unlimited scripts and a takes library, and runs 100% offline. It is free with occasional ads, a small one-time purchase removes them, no subscription, no watermark. iOS-only.",
+          },
+        ],
+      },
+      {
+        heading: "When you do not need a teleprompter",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**Short unscripted clips.** A quick reaction or update you could say to a friend does not need a script; reading it will make it stiffer, not better.",
+              "**Interviews and conversations.** When someone else asks the questions, the answers should come from you, not a screen. The [not on camera post](/blog/teleprompter-when-you-are-not-on-camera-interviews-two-person-videos-iphone) covers the one case where a prompter still helps: the person asking.",
+              "**When bullet points are enough.** If you know the subject cold and only need the order of points, a sticky note by the lens does the job.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "FAQ",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**Is using a teleprompter cheating?** No. Newsreaders and keynote speakers use one every day. The viewer wants your words delivered clearly with eye contact; how you remember them is your business.",
+              "**Can viewers tell I am reading?** Only if the text is far from the lens, the scrolling fights your pace, or you read flat. Text beside the lens and voice-follow scrolling fix the first two; practice fixes the third.",
+              "**Do I need a rig?** Not for a phone. The app overlays the script on the camera preview beside the front lens, so a phone on a stand is the whole setup. Mirror mode is there if you do use a glass rig.",
+              "**Is there a free teleprompter for iPhone?** Yes. Teleprompter: Camera Overlay is free with occasional ads; a small one-time purchase removes them, with no subscription and no watermark. There is also a [Spanish guide](/blog/teleprompter-gratis-para-iphone-que-buscar-y-como-usar-teleprompter-camera-overlay) for readers searching for a teleprompter gratis para iPhone.",
+              "**Does it work offline?** Yes, 100%. Speech recognition runs on the device, so voice-driven scrolling works in airplane mode and your scripts stay on the phone.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Next in the series: how to script a 30-second \"start here\" intro video for your profile or channel.",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "is-an-extended-warranty-worth-it-how-to-decide-and-how-to-track-the-ones-you-already-have-iphone-warranty-tracker",
+    title: "Is an Extended Warranty Worth It? How to Decide at the Checkout, What Cover You Already Have, and How to Track the Plans You Bought (iPhone)",
+    description:
+      "A calm decision guide for the \"would you like to add protection?\" moment: manufacturer warranty vs extended plan vs your legal consumer guarantee, a checklist for the counter, when a plan is generally worth it, and how to log both expiry dates in Warranty Tracker & Receipt Log ($0.99, iPhone).",
+    datePublished: "2026-12-15",
+    readingMinutes: 6,
+    content: [
+      {
+        blocks: [
+          {
+            type: "p",
+            text: "The card reader is already out when the cashier asks whether you would like to add a protection plan. You have about four seconds, no idea what the manufacturer's warranty already covers, and a vague memory that your credit card might do something similar. This is that decision made with time to think: what a plan adds, a checklist for the counter, when it is generally worth it, and how to track the plans you buy so they are findable when something breaks.",
+          },
+        ],
+      },
+      {
+        heading: "Three kinds of cover, and they stack",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**The manufacturer's warranty.** Free with the product, runs from the purchase date, covers manufacturing defects under normal use. Its length is printed on the box or in the paperwork.",
+              "**The statutory consumer guarantee.** In many countries the law gives you a right to a repair, replacement or refund for a product that was faulty when sold, independent of the manufacturer's paperwork. Rules and durations differ by country, so check your own consumer law.",
+              "**The extended warranty or protection plan.** The paid add-on, sold by the retailer, the manufacturer or a third party. It typically starts when the manufacturer's warranty ends or runs alongside it, and may add things the free warranty excludes, such as accidental damage. It is a separate contract with its own terms, claim route and expiry date.",
+            ],
+          },
+          {
+            type: "p",
+            text: "The plan is insurance: a fixed amount now against a possible repair bill later, so it is worth more for things that are expensive to replace and hard to do without.",
+          },
+        ],
+      },
+      {
+        heading: "The checklist at the counter",
+        blocks: [
+          {
+            type: "p",
+            text: "Six questions. If you cannot answer one, say \"not today\"; many retailers let you add a plan for a period after purchase, so ask how long you have.",
+          },
+          {
+            type: "list",
+            items: [
+              "**Plan price vs item price.** A plan that costs a large share of the item's price is rarely good value; put that money aside for a repair instead.",
+              "**Repair cost vs replacement cost.** Where a repair costs almost as much as a new item, the plan is really paying for a replacement. Would you replace it anyway?",
+              "**The failure window.** Electronics tend to fail early, while the free warranty runs, or late, after most plans have ended. Ask what period the plan actually adds.",
+              "**Cover you already have.** Some credit cards and insurers extend cover on purchases; check your terms before paying for the same thing twice.",
+              "**Deductibles and exclusions.** An excess per claim, a cap on claims, or an exclusions list that includes the way the item usually breaks makes a plan worth less than its headline.",
+              "**Who repairs it, and how long it takes.** Weeks away for repair is a different product from a swap at the counter.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "When it is generally worth it, and when it generally is not",
+        blocks: [
+          {
+            type: "p",
+            text: "Generally worth considering: expensive, hard-to-repair items such as laptops, large appliances and good bikes; items in heavy daily use; items you cannot be without, such as the only washing machine in a house with small children; and items you are likely to drop, if the plan covers accidental damage.",
+          },
+          {
+            type: "p",
+            text: "Generally not: cheap items, where the plan is a large share of the price; items with a long manufacturer's warranty; items your card or insurer already covers; and anything you would replace with a newer model anyway. None of these are rules; the answer depends on your budget and how much a breakdown would disrupt you.",
+          },
+        ],
+      },
+      {
+        heading: "The tracking problem nobody mentions at the till",
+        blocks: [
+          {
+            type: "p",
+            text: "A bought plan creates a second expiry date and a second document, with its own certificate, policy number and claim line that is not the retailer's. In practice the paperwork goes into the box, the box goes into the loft, and two years later the item breaks and nobody can say whether the plan is still running or who to call. People pay for cover and then cannot use it.",
+          },
+        ],
+      },
+      {
+        heading: "How to log an extended warranty in Warranty Tracker & Receipt Log",
+        blocks: [
+          {
+            type: "p",
+            text: "[Warranty Tracker & Receipt Log](/apps/warranty-tracker) is a $0.99 one-time-purchase iPhone app that stores each purchase with its receipt photo, purchase date, price, serial number and warranty length, and reminds you before the warranty ends. It has a field for exactly this: an extended warranty on top of the manufacturer's.",
+          },
+          {
+            type: "list",
+            items: [
+              "**Add the purchase** with name, store, price and purchase date, and tap the manufacturer's warranty length: 6 months, 1, 2, 3 or 5 years, or any number.",
+              "**Add the extended warranty on top.** Enter the plan's length; the expiry date and countdown are calculated for you.",
+              "**Photograph the receipt and the plan certificate.** Both stay attached to the item at full size, so the policy number is readable on a support call. Photograph the serial-number sticker too; the serial number is one tap to copy.",
+              "**Note the plan's claim route in the item.** Claim phone number, portal, policy number and who sold the plan go in the notes; you will not remember them.",
+              "**Set two reminders.** Reminders fire 90, 60, 30, 14, 7 or 1 day before a warranty ends, at the time of day you choose: one near the end of the manufacturer's warranty, so you know the plan is now the claim route, and one near the end of the plan, your last chance to check the item while cover exists.",
+              "**When it breaks, search by serial.** Search by name, store or serial number, filter by status, and the receipt, the plan and the number to call are in one place.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "What to do when the item breaks",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "Open the item and check which cover is running: the manufacturer's, the plan, or both.",
+              "Read the plan's terms for your fault before calling; accidental damage, wear and misuse vary by plan.",
+              "Contact the right party: manufacturer or retailer while the free warranty runs, the plan provider afterwards, with the policy number, receipt photo and serial number ready.",
+              "Keep reference numbers and dates in the item's notes. The [warranty claim post](/blog/how-to-make-a-warranty-claim-what-you-need-receipt-serial-number-iphone-warranty-tracker) has the full step-by-step, including refusals.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Honest limits",
+        blocks: [
+          {
+            type: "p",
+            text: "The app does not know what your plan covers. It stores dates, photos and notes and reminds you before an expiry; it cannot say whether a cracked screen is claimable, and it does not file or chase a claim. It is iPhone only, requires iOS 17 or later, and keeps everything on the phone: no account, no cloud, no ads, no analytics, CSV export any time. It is a $0.99 one-time purchase in 19 languages; the earlier post on [keeping receipts and getting reminded before expiry](/blog/warranty-tracker-iphone-keep-receipts-get-reminded-before-expiry) covers first setup. For two or three warranties a year an envelope may do; the app earns its price when plans and receipts outnumber what you can hold in your head.",
+          },
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**Is an extended warranty worth it?** Generally yes for expensive, heavily used, hard-to-repair items you cannot do without; generally no for cheap items, long free warranties, or a plan that is a large share of the price. Check your card and insurer first.",
+              "**Does an extended warranty start at purchase or when the manufacturer's warranty ends?** It depends on the plan; both exist. Read the certificate and enter the plan so the app's calculated expiry matches the printed date.",
+              "**Do I still have consumer rights without a plan?** In many countries, yes: a legal guarantee applies regardless of any paid plan. Check your own consumer law for the details.",
+              "**Can I decide later?** Many retailers allow it for a period after purchase; ask. Log the item on the day with the manufacturer's warranty and add the extended warranty on top if you buy the plan later.",
+              "**Does the app calculate the combined expiry date?** Yes. Enter the manufacturer's warranty and the extended warranty on top; the expiry date and countdown are calculated, with reminders 90, 60, 30, 14, 7 or 1 day before.",
+            ],
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "whatsapp-voice-note-to-text-in-hindi-tamil-telugu-and-other-indian-languages-on-android-offline-voice-note-to-text",
+    title: "WhatsApp Voice Note to Text in Hindi, Tamil, Telugu, Malayalam, Kannada, Bengali, Marathi and Other Indian Languages on Android, Offline",
+    description:
+      "How to get a WhatsApp voice message transcript on Android when the note is in Hindi, Tamil, Telugu or another Indian language, or a Hinglish mix: the share-sheet steps, what a mixed-language transcript looks like, tips for better text, and what stays on your phone.",
+    datePublished: "2026-12-15",
+    readingMinutes: 7,
+    content: [
+      {
+        blocks: [
+          {
+            type: "p",
+            text: "The family group has twelve new voice notes: three from an aunt who speaks Tamil quickly, four of a cousin's Hinglish commentary on a wedding, one from a clinic reading out an appointment in Telugu, and the rest from your mother. You are in a meeting. You want a WhatsApp voice message transcript on Android, in the language actually spoken, without uploading your family to a server. This is the Indian-languages version of that problem: why these notes are the hard case, the steps with the free-to-download [Voice Note to Text: Offline](/apps/voice-note-to-text) app, and what to expect when a note mixes Hindi and English in one sentence.",
+          },
+        ],
+      },
+      {
+        heading: "Why family-group voice notes in Indian languages are the hard case",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**They are long.** A family-group voice note is a phone call nobody has to answer, and nobody says the important part first.",
+              "**They switch languages mid-sentence.** Hindi with English nouns, Tamil with an English number, Malayalam with a medicine name in English. Code-switching is how many families talk, and it is what speech recognition finds hardest.",
+              "**They are recorded anywhere.** A kitchen with a pressure cooker going, a scooter, a wedding, the phone at arm's length.",
+              "**They are full of names.** Relatives, places, shops, dishes, festivals: words a transcriber has never heard and will spell by sound.",
+            ],
+          },
+          {
+            type: "p",
+            text: "None of this makes a transcript useless. Expect a readable draft, not a clean document.",
+          },
+        ],
+      },
+      {
+        heading: "What WhatsApp's own transcript may or may not do for your language",
+        blocks: [
+          {
+            type: "p",
+            text: "WhatsApp has a transcript option for voice messages on some phones. Whether it appears, and whether it produces anything for a given note, depends on the language, your settings and what has rolled out to your account; check inside the chat first, because when it works it is right there. If the option is missing, says the language is not supported, or gives text in the wrong language, you need something that transcribes the audio you already have, in whatever language. The earlier post on the [\"transcript not available for your language\" problem](/blog/whatsapp-voice-transcript-not-available-for-your-language-android-fix) covers that gap; this one is the Indian-language workflow.",
+          },
+        ],
+      },
+      {
+        heading: "The steps on Android",
+        blocks: [
+          {
+            type: "p",
+            text: "Voice Note to Text: Offline transcribes on the phone, with the speech-recognition model shipped inside the app. The Play listing says around 100 languages are supported with automatic detection; the honest reading is that if your family's language is among them it works, and the first transcription tells you. Nothing is uploaded and no account is needed.",
+          },
+          {
+            type: "list",
+            items: [
+              "**From the chat.** Long-press the voice note in WhatsApp, tap Share, and choose Voice Note to Text from the Android share sheet.",
+              "**From a saved file.** Open the Files app, find the .opus, .m4a, .mp3 or .wav file, and open it with the app.",
+              "**Wait a few seconds.** The language is detected automatically; there is nothing to pick. Longer notes take longer.",
+              "**Read, Copy, Share.** Tap Copy to paste the text into a reply, or Share .txt to send it on or save it to a notes app.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "A worked walkthrough: a Hinglish voice note",
+        blocks: [
+          {
+            type: "p",
+            text: "Take the cousin's wedding commentary: a four-minute note that is mostly Hindi, with English words for the venue, time and dress code, two hotel names, and a Marathi phrase from the other side of the family. What to expect, described rather than promised, because every recording differs:",
+          },
+          {
+            type: "list",
+            items: [
+              "**The detected language is the dominant one.** A mostly-Hindi note comes back as Hindi, in the script the model detects, not Roman-letter Hindi; the same goes for Tamil, Telugu, Bengali and the rest.",
+              "**English words inside Hindi sentences are the mixed part.** Times, days and words like \"venue\" may come through in English letters or be written out by sound in the detected script; read aloud, they generally make sense either way.",
+              "**Names are spelled by sound.** The friend, the hotel, the village: expect a phonetic guess, and confirm spellings that matter.",
+              "**The third-language phrase is the weak spot.** A sentence of Marathi inside a Hindi note may be transcribed as if it were Hindi, with mixed results; the surrounding text still carries the meaning.",
+              "**The structure survives.** Even with a few wrong words, you know the date, the venue, what to wear and who to call.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Tips for better text from Indian-language notes",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**Ask the sender to hold the phone closer.** The biggest single improvement in any language.",
+              "**Split very long notes.** One topic per note helps the transcriber and is easier to search later.",
+              "**Expect script, not transliteration.** The output is in the script the model detects. If you prefer Roman-letter Hindi, paste the text into a transliteration or translator tool afterwards; the app does not do that step.",
+              "**Play the first five seconds if the text looks wrong.** It is nearly always the audio: wind, a fan, two people talking.",
+              "**Treat the transcript as a draft.** Read it before acting on a dosage, an amount or a time.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "What to do with the text",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**Translate it.** Paste the transcript into any translator app to read a Tamil note in English; the app itself does not translate.",
+              "**Search it.** Share .txt into your notes app and the aunt's recipe, the plumber's number and the school holiday list become searchable.",
+              "**Forward it to someone who cannot play audio.** A grandparent with a hearing aid, a colleague in a quiet office.",
+              "**Keep a record.** A clinic's appointment time, an office listing which documents to bring, a landlord agreeing to a repair: text you can re-read beats audio you have to scrub through.",
+            ],
+          },
+          {
+            type: "p",
+            text: "The earlier post on [turning long WhatsApp voice notes into searchable notes](/blog/transcribe-long-whatsapp-voice-note-android-turn-into-searchable-notes) covers the filing side, and the post on [transcribing recorder files](/blog/transcribe-voice-memo-recorder-file-android-offline-voice-note-to-text) covers audio that did not come from a chat.",
+          },
+        ],
+      },
+      {
+        heading: "Privacy: it all stays on the phone",
+        blocks: [
+          {
+            type: "p",
+            text: "Family voice notes are about as private as audio gets. Transcription runs entirely on your phone using the model inside the app; nothing is uploaded, there is no account, and it works with no internet at all. The proof is the airplane-mode test: switch airplane mode on, share a voice note to the app, and watch it transcribe as before. The Play listing's data safety section has the developer's own statement of what the app collects.",
+          },
+        ],
+      },
+      {
+        heading: "Honest limits",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**Quality depends on the audio.** Clear speech close to the phone reads well; a noisy wedding hall does not.",
+              "**Names, dialect words and borrowed phrases are guessed by sound.**",
+              "**No translation is built in.** Translating is a separate step in a separate app.",
+              "**The language list is the listing's, not this post's.** Around 100 languages with automatic detection is what the Play listing says; this post does not claim which languages are covered or how accurate each is. The first note you transcribe is the real test.",
+              "**It is free to download with ads, with a one-time purchase** instead of a subscription. What the purchase unlocks and its price are on the Play Store listing for your country.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**Can I get a WhatsApp voice message transcript in Hindi on Android?** Share the voice note to Voice Note to Text: Offline from the chat. The language is detected automatically and the text comes back in the detected script; the first note you try will show you.",
+              "**Does it work for Tamil, Telugu, Malayalam, Kannada, Bengali and Marathi?** The listing says around 100 languages with automatic detection; it does not publish a list, so this post does not either. Try a short note in your language first.",
+              "**What happens with a Hinglish note?** Expect the dominant language, with English words either kept in English letters or written out by sound. Names and third-language phrases are the weak spots.",
+              "**Does it need internet or an account?** No to both; it works in airplane mode.",
+              "**Will it translate the note into English?** No. Copy the transcript into a translator app.",
+            ],
+          },
+          {
+            type: "p",
+            text: DISCLAIMER,
+          },
+        ],
+      },
+    ],
+  },
 ];
