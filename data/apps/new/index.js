@@ -18,6 +18,7 @@ const ENTRIES = [
   require("./idle-blacksmith").default,
   require("./pack-it-perfect").default,
   require("./duo-instant").default,
+  require("./steward").default,
 ];
 
 export default Object.fromEntries(ENTRIES.map((e) => [e.slug, e]));

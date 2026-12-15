@@ -3097,6 +3097,18 @@
     <priority>0.4</priority>
   </url>
   <url>
+    <loc>https://www.vilvaathiban.com/apps/steward</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.vilvaathiban.com/apps/steward/support</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
     <loc>https://www.vilvaathiban.com/blog/nextjs-november-2026-security-release-cve-advisories-upgrade-16-4-5-15-5-29</loc>
     <lastmod>2026-11-05</lastmod>
     <changefreq>monthly</changefreq>

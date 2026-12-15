@@ -82,6 +82,16 @@ export const APPS = [
     ios: "https://apps.apple.com/us/app/foldie-instant-fold-camera/id6831020529",
   },
   {
+    name: "Steward: Battery Budget",
+    slug: "steward",
+    tagline: "Give your iPhone apps a share of the battery, like chats 20% and games 10%.",
+    summary:
+      "Each share becomes minutes of use from typical drain rates; when they run out, Screen Time pauses the app until the next full charge. A battery reserve keeps your last 15% for the essentials you choose.",
+    image: "/apps/steward-logo.png",
+    badge: "Free · Pro $4.99",
+    iosSoon: true,
+  },
+  {
     name: "Good Behavior Police Call",
     slug: "police-call",
     tagline: "A friendly pretend call from Officer Pat or Officer Sam for bedtime, teeth and tidy-up.",
