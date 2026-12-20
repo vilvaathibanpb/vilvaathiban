@@ -15723,4 +15723,513 @@ export const appPosts = [
       },
     ],
   },
+  {
+    slug: "how-to-script-a-30-second-start-here-intro-video-for-your-profile-or-channel-template-word-count-and-recording-it-in-one-take",
+    title:
+      "How to Script a 30-Second \"Start Here\" Intro Video for Your Profile or Channel: Template, Word Count, and Recording It in One Take",
+    description:
+      "A channel intro script in five beats: the 75-word rule, a fill-in template, two worked examples, hooks for the first 3 seconds, and how to record it in one take.",
+    datePublished: "2026-12-20",
+    readingMinutes: 5,
+    content: [
+      {
+        blocks: [
+          {
+            type: "p",
+            text: "The last post covered [what a teleprompter is used for](/blog/what-is-a-teleprompter-used-for-12-everyday-uses-and-how-a-phone-teleprompter-works); this one is the smallest script most people need and rarely write: the thirty-second \"start here\" video pinned at the top of a channel or profile. Five beats, about seventy-five words. Word count, template, two examples, and how to record it in one take.",
+          },
+        ],
+      },
+      {
+        heading: "Why a 30-second intro, and where it goes",
+        blocks: [
+          {
+            type: "p",
+            text: "A new visitor has one question, is this for me, and a wall of thumbnails does not answer it. One short video that says who it is for, what you do and what to do next does. The same clip works as a **pinned video**, a **channel trailer** for non-subscribers, a **profile video** where the platform offers one, and a **\"start here\" block** on a landing page.",
+          },
+        ],
+      },
+      {
+        heading: "The 75-word rule",
+        blocks: [
+          {
+            type: "p",
+            text: "At a natural speaking pace of roughly 150 words a minute, thirty seconds is about **70 to 80 words**. Treat 75 as a rule of thumb, not a law: fast talkers fit 85, people who pause after the hook land nearer 65. Time yourself aloud, and if it runs long, cut words rather than speeding up; a rushed intro sounds like an ad. The [60-second script length post](/blog/ideal-script-length-for-a-60-second-video) does the same sum at twice the length.",
+          },
+        ],
+      },
+      {
+        heading: "The five beats and their word budget",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**1. Who it is for (about 10 words).** Name the viewer before yourself. \"If you run a small shop and dread the bookkeeping...\" beats \"Hi, I'm Priya.\"",
+              "**2. The problem (about 15 words).** What they are stuck on, in their words.",
+              "**3. What you do (about 15 words).** Your answer, plainly. The only place your name needs to appear.",
+              "**4. Proof or a concrete example (about 20 words).** One specific thing: a result, a typical video, what is on the page.",
+              "**5. One call to action (about 15 words).** Exactly one; two means neither happens.",
+            ],
+          },
+          {
+            type: "p",
+            text: "If a beat needs more, borrow from beat four, never from beat one.",
+          },
+        ],
+      },
+      {
+        heading: "Fill-in-the-blanks template",
+        blocks: [
+          {
+            type: "code",
+            language: "text",
+            code: "[WHO] If you [describe the viewer and their situation],\n[PROBLEM] you probably [the thing they struggle with or want].\n[WHAT] I'm [name]. I [what you make or do] so that [the outcome].\n[PROOF] For example, [one concrete result, video, or thing on this page].\n[CTA] [One action]: [where / how], and [what they get for it].",
+          },
+          {
+            type: "p",
+            text: "Replace the brackets, delete the labels, read it aloud. The labels exist to stop you writing a biography; nobody came for the biography.",
+          },
+        ],
+      },
+      {
+        heading: "Two worked examples",
+        blocks: [
+          {
+            type: "p",
+            text: "Both are invented for this post, not real people; each is about 75 words.",
+          },
+          {
+            type: "p",
+            text: "**A freelancer (web designer):** \"If you run a small business and your website still looks like 2015, you know it is costing you customers, but redesigns feel expensive and slow. I'm Dan. I rebuild small-business websites in two weeks, flat fee, no agency overhead. Last month that was a bakery whose online orders doubled after launch. Scroll down for three before-and-afters, and if one looks like your situation, book a free fifteen-minute call. I answer every one myself.\"",
+          },
+          {
+            type: "p",
+            text: "**A hobby channel (houseplants in a dark flat):** \"If you love plants but your flat gets about an hour of sun a day, you have probably killed a few and blamed yourself. Don't. I'm Mei, and this channel is about plants that actually survive low light. Every Sunday I show one plant, where I put it, and whether it is still alive a month later. Start with the pinned playlist, five plants that are almost impossible to kill. Subscribe and come watch them grow.\"",
+          },
+        ],
+      },
+      {
+        heading: "Hooks that work in the first 3 seconds",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**The mirror:** the viewer's situation, so precisely they feel seen. \"If you have three half-finished novels in a drawer...\"",
+              "**The admission:** a small, honest confession. \"I killed eleven plants before I worked this out.\"",
+              "**The promise with a boundary:** \"Short answers, no twenty-minute preambles.\"",
+              "**The question they are already asking,** said out loud. \"Can you learn to draw at forty? Yes, and this is how.\"",
+            ],
+          },
+          {
+            type: "p",
+            text: "Skip \"Hey guys, welcome to my channel\"; it spends three seconds saying nothing. The [hooks post](/blog/scripting-hooks-that-hold-watch-time) goes deeper.",
+          },
+        ],
+      },
+      {
+        heading: "Make it sound spoken",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**Use contractions.** \"I'm\", \"don't\", \"it's\". Spoken English has them.",
+              "**One idea per sentence.** A comma, an \"and\" and a \"which\" in one sentence means split it.",
+              "**Read it aloud, then edit what tripped you.** Stumble twice and the line gets rewritten.",
+              "**Cut 20 percent.** The first draft of a 75-word script is usually 95. The [script that doesn't sound written post](/blog/write-a-script-that-doesnt-sound-written) has the full method.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Recording it in one take with the overlay",
+        blocks: [
+          {
+            type: "p",
+            text: "Thirty seconds fits in a single take, and the overlay makes that easy. In [Teleprompter: Camera Overlay](/apps/teleprompter-camera-overlay) the script floats over the camera preview next to the front lens, so reading and looking at the viewer are the same act. The app is free with occasional ads; a small one-time purchase removes them, no subscription, no watermark. It is on iPhone, and now listed on Google Play; there is a [guide in Spanish](/blog/teleprompter-gratis-para-iphone-que-buscar-y-como-usar-teleprompter-camera-overlay) for anyone searching for a teleprompter gratis para iPhone. Lighting and framing: the [talking head setup guide](/blog/talking-head-video-setup-guide-iphone).",
+          },
+          {
+            type: "list",
+            items: [
+              "**Use voice-driven scrolling.** It follows your pace with on-device speech recognition, auto-detects the script's language and finds your place if you stumble, so a pause after the hook costs nothing. Classic auto-scroll with a speed slider is there if you prefer.",
+              "**Set the text size large.** Five short lines, not a paragraph. Still eyes read as confidence.",
+              "**Record a portrait 4K take.** The script never appears in the saved video.",
+              "**Fluffed a line? Record the whole thirty seconds again.** A fresh take beats a stitched one, and the second is usually calmer.",
+              "**Do three takes and compare them in the takes library.** Keep the one where you smiled in beat one, not the one with perfect diction. Scripts are unlimited, so it stays for the next refresh.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Everything runs 100% offline.",
+          },
+        ],
+      },
+      {
+        heading: "Platform notes",
+        blocks: [
+          {
+            type: "p",
+            text: "Trailer, profile-video and pinned-clip length limits differ between platforms and change, so check the platform's current limit before you record; thirty seconds is short partly so it fits everywhere. On a landing page, add one line of text under the clip repeating the call to action for sound-off viewers.",
+          },
+        ],
+      },
+      {
+        heading: "When not to script it",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**A casual story.** \"How I ended up doing this\" flattens under a script. Bullet points by the lens and a longer take you trim later.",
+              "**A reply video.** An answer should sound like an answer. Read the question, then talk.",
+              "**When you can already say it.** If three unscripted takes land the one-liner, skip the script.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "FAQ",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**How many words is a 30-second intro video script?** Roughly 70 to 80 at about 150 words a minute. Budget 75 and time yourself aloud.",
+              "**How do I introduce myself on camera without sounding stiff?** Lead with the viewer, not your name; use contractions; one idea per sentence; read from beside the lens.",
+              "**What should a channel intro script include?** Five beats: who it is for, the problem, what you do, one piece of proof, one call to action.",
+              "**Can I record a channel intro in one take on a phone?** Yes. With the script beside the lens and scrolling that waits when you pause, it is the easiest take you will do. Re-record the whole thing rather than patching it.",
+              "**Do I need a teleprompter for a 30-second video?** Not if you can say it cold. If you keep forgetting beat four or drifting past 45 seconds, it fixes both.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Next in the series: scripting a FAQ video, answering your five most-asked questions in one recording.",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "whatsapp-link-in-your-email-signature-and-invoices-iphone-click-to-chat-link-and-qr-code-with-chat-link-qr-code-maker",
+    title: "WhatsApp Link in Your Email Signature and on Your Invoices (iPhone): Make the Click-to-Chat Link, Add It to Apple Mail, Gmail and Outlook, and a QR Code for Printed Invoices",
+    description:
+      "Create a WhatsApp link for your number on iPhone, paste it into Apple Mail, Gmail and Outlook signatures and your invoices, and add a QR code for printed invoices.",
+    datePublished: "2026-12-20",
+    readingMinutes: 6,
+    content: [
+      {
+        blocks: [
+          {
+            type: "p",
+            text: "Most business email signatures end with a line like \"WhatsApp: +91 98765 43210\". To use it, the reader has to copy the number, open WhatsApp, start a new chat and paste; most reply by email three days later instead. A **WhatsApp link in your email signature** turns that line into one tap, and the same link, as a QR code, does the same job on a printed invoice. This is the iPhone version: making the click-to-chat link with [Chat Link & QR Code Maker](/apps/chat-link-qr-code-maker), adding it to Mail, Gmail and Outlook, putting it on invoices, and the limits.",
+          },
+        ],
+      },
+      {
+        heading: "Why a chat link beats a typed number in a signature",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**One tap instead of five steps.** A click-to-chat link opens a conversation with your number directly; nobody has to save a contact first, on either side.",
+              "**The pre-filled message tells you where they came from.** \"Hi, I'm replying to your email about\" and \"Hi, I have a question about invoice\" land differently in your inbox; the first line is your source label, with no tracking involved.",
+              "**No transcription errors.** A link carries the number inside it.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Make the link on your iPhone",
+        blocks: [
+          {
+            type: "p",
+            text: "Chat Link & QR Code Maker is a $2.99 one-time purchase for iPhone, needs iOS 15.1 or later and works offline. Its App Store privacy label is \"Data Not Collected\": the link is built on the phone and nothing is sent anywhere.",
+          },
+          {
+            type: "list",
+            items: [
+              "Type the number you want emails to reach, with its country code, digits only. The app strips a plus sign, spaces and the leading zero if you paste a formatted number.",
+              "Add the pre-written message for this placement, for example **Hi, I'm replying to your email about ___**. Type it as normal text; the app does the URL encoding.",
+              "Tap **Open chat** once to see the conversation with the message in the box; this catches a wrong digit before the link goes out in a hundred emails.",
+              "Tap **Copy**. The finished link, in the standard wa.me format, is on your clipboard.",
+            ],
+          },
+          {
+            type: "p",
+            text: "The earlier post on the [pre-filled message and URL encoding](/blog/whatsapp-link-with-pre-filled-message-iphone-how-to-write-it-url-encode-it-and-turn-it-into-a-qr-code) explains what the app builds; the [wa.me format checked line by line](/blog/wa-me-link-not-working-wame-format-checked-line-by-line-iphone) post is the troubleshooting version.",
+          },
+        ],
+      },
+      {
+        heading: "Add it to the Mail app signature on iPhone",
+        blocks: [
+          {
+            type: "p",
+            text: "Open **Settings**, scroll to **Mail**, tap **Signature**, and paste the link on its own line under your name. On iPhone the signature shows the URL itself rather than a labelled button, so put a few words in front of it, such as \"Chat on WhatsApp:\". If you have several mail accounts, the same screen lets you set a signature per account, so only the business one carries the link. Send yourself an email and tap the link; the chat should open with your number at the top and the message pre-typed.",
+          },
+        ],
+      },
+      {
+        heading: "Gmail and Outlook apps",
+        blocks: [
+          {
+            type: "p",
+            text: "Both apps have their own signature setting, separate from the iPhone Mail one: open the app's settings, choose the account, find the signature option, and paste the link with a short label in front of it. On the phone the URL is shown as itself; the desktop or web version of the same service usually lets you turn a phrase such as \"Chat with me on WhatsApp\" into a link instead. Either way, test it by emailing yourself and tapping.",
+          },
+        ],
+      },
+      {
+        heading: "Invoices, quotes and delivery notes",
+        blocks: [
+          {
+            type: "p",
+            text: "An invoice is where a chat link earns its keep, because the questions it triggers are short: is this paid, when will it be delivered. Build a second link with a message such as **Hi, I have a question about invoice ___** and paste it into whichever free-text field your invoicing app gives you: the notes, the footer or the payment instructions. Open the PDF on your phone and check whether the link is tappable; some apps make a pasted URL live and some print it as plain text.",
+          },
+          {
+            type: "p",
+            text: "For printed invoices, quotes left at a site and delivery notes on a parcel, a QR code does the job instead. With the invoice link built, save the QR code; it goes to Photos as a full-resolution PNG with no watermark. Drop it into the template's footer with its white margin intact. Keep it readable at small print sizes: print one proof, scan it with your own camera from a normal reading distance, and only then print the batch.",
+          },
+        ],
+      },
+      {
+        heading: "Three pre-filled messages that work",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**Email signature, general:** Hi, I'm following up on your email about ___",
+              "**Invoice or quote:** Hi, I have a question about invoice ___",
+              "**Delivery note or packaging:** Hi, my order ___ has arrived and ___",
+            ],
+          },
+          {
+            type: "p",
+            text: "Keep each to one line, lead with the context word, and never put a customer's name or any personal detail into the link; it is the same for everyone who taps it.",
+          },
+        ],
+      },
+      {
+        heading: "What the customer sees",
+        blocks: [
+          {
+            type: "p",
+            text: "They tap the link or scan the code. WhatsApp opens a conversation with your number, your name or business profile at the top, and the message already typed in the box, unsent. They can send, edit or delete it; nothing goes out until they tap send, and neither of you needs the other saved as a contact.",
+          },
+        ],
+      },
+      {
+        heading: "Privacy: the link is your number",
+        blocks: [
+          {
+            type: "p",
+            text: "The app uploads nothing and has no account. The privacy question is the link itself: a wa.me link contains your phone number in plain sight, and a signature travels through forwarded threads and mailing lists. If you would not print the number on a flyer, do not put it in the signature; a WhatsApp Business number or a work-only SIM keeps enquiries off your personal line.",
+          },
+        ],
+      },
+      {
+        heading: "Honest limits",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**It is a link to the number you choose.** You cannot hide the number inside the link; anyone who taps it can see it.",
+              "**The app does not send emails or invoices.** It makes the link and the QR code; your mail app and your invoicing app do the rest.",
+              "**Readers without WhatsApp get a web page offering the app, not a chat.** Keep an email address in the signature as well.",
+              "**A published link is fixed.** Change the number or the message and you have a new link to paste everywhere again, and a new QR code for the template.",
+              "**Price and platform.** $2.99 one time on the App Store, listed for iPhone only, iOS 15.1 or later, 25.5 MB, 15 languages, Family Sharing supported. An Android version is on Google Play; the [app page](/apps/chat-link-qr-code-maker) links to both.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**How do I create a WhatsApp link for my number?** Type the number with its country code into Chat Link & QR Code Maker, add an optional message, and tap Copy. The link uses the standard wa.me format.",
+              "**Can I put a WhatsApp link in my iPhone Mail signature?** Yes. Settings, Mail, Signature, paste the link; add a short label in front and email yourself to test.",
+              "**Does the link work in Gmail and Outlook signatures?** Yes. Each app has a signature setting; a wa.me link is an ordinary https address.",
+              "**Can the customer see my number?** Yes. The number is inside the link, and the chat shows it. Use a business number if you do not want your personal one in every email.",
+              "**Does a WhatsApp link work on an invoice PDF?** If your invoicing app makes pasted URLs tappable, yes; check the PDF on a phone. For printed invoices, use the QR code and test a proof first.",
+            ],
+          },
+          {
+            type: "p",
+            text: DISCLAIMER,
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "whatsapp-qr-code-for-a-business-card-or-visiting-card-android-what-to-encode-pre-filled-message-print-size-chat-link-qr-code-maker",
+    title: "WhatsApp QR Code for a Business Card or Visiting Card (Android): What to Encode, the Pre-Filled Message That Tells You Who Scanned, Size and Placement, and How to Test It Before You Print 500",
+    description:
+      "Put a WhatsApp QR code on a business card from Android: encode the wa.me link, not a vCard; a pre-filled message that names the source; design rules; and a test routine before printing.",
+    datePublished: "2026-12-20",
+    readingMinutes: 6,
+    content: [
+      {
+        blocks: [
+          {
+            type: "p",
+            text: "A phone number on a visiting card has to be typed and saved before anything happens. A **WhatsApp QR code on a business card** does it in one motion: camera, tap, chat open, first message already written. The catch is that a card is the most unforgiving place a QR code can live: small, and printed once in a box of hundreds. This is the Android print how-to: what to encode, the message that tells you which card was scanned, the design rules, and the test routine before you order 500, with the code made in [Chat Link & QR Code Maker](/apps/chat-link-qr-code-maker).",
+          },
+        ],
+      },
+      {
+        heading: "Encode the chat link, not a vCard or your number",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**A bare phone number.** The phone offers to dial or save it; saving is the step you were trying to remove.",
+              "**A vCard (a contact file).** The phone offers to create a contact. Useful if you want to be in their address book, but it starts no conversation, and the code is dense because it carries every field.",
+              "**A wa.me click-to-chat link.** WhatsApp opens a chat with your number, pre-filled message already in the box. One scan, one tap, and a conversation exists; they can save you later.",
+            ],
+          },
+          {
+            type: "p",
+            text: "For a card whose purpose is \"message me\", the chat link wins. The earlier Android post on the [QR code generator](/blog/whatsapp-qr-code-generator-android-convert-link-to-qr-print-share) covers the square in general; this one is about the card.",
+          },
+        ],
+      },
+      {
+        heading: "The pre-filled message that tells you who scanned",
+        blocks: [
+          {
+            type: "p",
+            text: "A code with no message gets you \"Hi\" from an unknown number. A message that starts with the source tells you which card it was:",
+          },
+          {
+            type: "list",
+            items: [
+              "**Generic card:** Hi, I got your card and would like to ask about ___",
+              "**Event batch:** Hi, I got your card at ___",
+              "**Counter card:** Hi, I picked up your card at the counter. Can I book ___?",
+              "**Referral card:** Hi, ___ gave me your card and recommended you for ___",
+            ],
+          },
+          {
+            type: "p",
+            text: "Keep it to one short line: every extra character makes a small code harder to scan. Never put personal data in the message; every card carries the same link.",
+          },
+        ],
+      },
+      {
+        heading: "Make it in the app on Android",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "Install Chat Link & QR Code Maker from Google Play (free to install; the listing says it contains ads).",
+              "Type the number the card should reach, with its country code, digits only. The app cleans out a plus sign, spaces and the leading zero.",
+              "Type the pre-filled message as plain text; the app URL-encodes it.",
+              "Generate, then open the chat from the app once to confirm the right number and the message in the box; this catches a wrong digit before it is printed 500 times.",
+              "Save the QR code; it is written to the gallery as a full-resolution PNG with no watermark.",
+              "Share it from the share sheet to your designer or a design app, or attach it from Files to the print shop's order form.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Everything is generated on the phone, offline, with no account; the number is not sent to a website. The Play listing shows a last update on 24 September 2026 and a data safety note that device or other IDs may be collected and shared, which is the ads.",
+          },
+        ],
+      },
+      {
+        heading: "Design rules for a code the size of a thumb",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**Give it the quiet zone.** The white margin is part of the code; keep logos, folds and the card edge out of it.",
+              "**Dark on light.** Black on white scans most widely; put the brand colour in the card, not the code.",
+              "**Place the PNG, do not stretch it.** A squashed code, or one enlarged from a screenshot, stops scanning.",
+              "**Make it as big as the layout allows.** There is no safe minimum this post will give you; the proof test below is the real measure.",
+              "**One short line of text under it, and the number printed too.** \"Scan to chat on WhatsApp\" tells people what will happen; the printed number serves those who cannot scan or do not use WhatsApp.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "The test routine before you print 500",
+        blocks: [
+          {
+            type: "p",
+            text: "A code that scans from your screen proves nothing. Get one proof at actual size and run this:",
+          },
+          {
+            type: "list",
+            items: [
+              "**Scan the printed proof, not the screen.** Printing shrinks and softens the code.",
+              "**Use three different phones.** An old Android, a recent one and an iPhone if you can borrow one, with their ordinary camera apps, and none of them yours, so you see the chat as a stranger will.",
+              "**Scan in poor light.** Under a warm bulb and in a dim corridor, from a hand-held distance; a code that only scans in daylight fails at the networking event.",
+              "**Check the chat that opens.** The right number at the top, the message complete. A missing message means the PNG was damaged in the layout; a number \"not on WhatsApp\" means a wrong digit or country code.",
+              "**Check the profile they land on.** A cropped logo is the first thing they see; the app's profile-picture tool pads a photo onto a square that fits the circle.",
+            ],
+          },
+          {
+            type: "p",
+            text: "When all five pass on all three phones, approve the run.",
+          },
+        ],
+      },
+      {
+        heading: "When the number changes, the cards are waste paper",
+        blocks: [
+          {
+            type: "p",
+            text: "A printed code cannot be redirected later, so a new number means a reprint. Build it from the number you will keep, usually a WhatsApp Business number on a dedicated SIM, and give the main batch wording that will still be true next year.",
+          },
+        ],
+      },
+      {
+        heading: "Two-sided card ideas",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**Front for people, back for phones.** Name, title and number on the front; the QR code, large, with its line of text, on the back.",
+              "**One code per language or location.** A bilingual card can carry two codes, each with its message in its own language; two shops, two batches: \"Hi, I got your card at the ___ Road branch\".",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "When a QR code on a card is not worth it",
+        blocks: [
+          {
+            type: "p",
+            text: "Cards you hand to people who already have your number gain nothing from a code. A very small or very busy card, where the code would be the size of a fingernail among four logos, becomes unreadable; print the number instead. If most people you meet are not on WhatsApp, the code sends them to a web page offering the app. On a screen the link should be tappable, not a code, as the earlier post on a [WhatsApp link for an Instagram bio or TikTok profile](/blog/whatsapp-link-for-instagram-bio-and-tiktok-profile-android-make-a-wa-me-link-and-qr-code-that-opens-your-chat) covers.",
+          },
+        ],
+      },
+      {
+        heading: "Privacy and the number on the card",
+        blocks: [
+          {
+            type: "p",
+            text: "A card is a public object, and the code adds no risk the printed number did not already carry: the link contains the same number and anyone who scans it can see it. The real decision is which number goes on the card at all, usually the business one. The app keeps it on the phone: nothing is uploaded, no account.",
+          },
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**How do I create a WhatsApp link for my number?** Type the number with its country code into Chat Link & QR Code Maker, add an optional message and generate; copy the link or save the QR code. It uses the standard wa.me format.",
+              "**Should a business card QR code be a vCard or a WhatsApp link?** A vCard saves a contact; a WhatsApp link starts a chat. Use the chat link and print the number alongside it.",
+              "**How big should the QR code be on a visiting card?** As big as the layout allows, with its white margin intact; the printed-proof test is what counts.",
+              "**Can I change the number after printing?** No. The code is fixed; a new number means new cards.",
+              "**Is the Android app free?** Free to install, and the Play listing says it contains ads; the [app page](/apps/chat-link-qr-code-maker) links to both stores.",
+            ],
+          },
+          {
+            type: "p",
+            text: DISCLAIMER,
+          },
+        ],
+      },
+    ],
+  },
 ];

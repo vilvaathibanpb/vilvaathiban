@@ -1,6 +1,11 @@
 {
-  "lastRefreshed": "2026-12-05",
+  "lastRefreshed": "2026-12-20",
   "ios": [
+    {
+      "name": "Foldie: Instant Fold Camera",
+      "storeUrl": "https://apps.apple.com/us/app/foldie-instant-fold-camera/id6831020529",
+      "landingPath": "/apps/duo-instant"
+    },
     {
       "name": "Night Cam: Stars & Aurora",
       "storeUrl": "https://apps.apple.com/us/app/night-cam-stars-aurora/id6818341326",
@@ -50,6 +55,11 @@
   ],
   "android": [
     {
+      "name": "Night Cam: Stars & Aurora",
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.vilva.nightcam",
+      "landingPath": "/apps/night-cam"
+    },
+    {
       "name": "Expiry Date Tracker: Scanner",
       "storeUrl": "https://play.google.com/store/apps/details?id=com.vilva.expirytracker",
       "landingPath": "/apps/expiry-date-tracker"
@@ -88,6 +98,12 @@
       "name": "Pack It Perfect: Packing Game",
       "storeUrl": "https://play.google.com/store/apps/details?id=com.vilva.packit",
       "landingPath": "/apps/pack-it-perfect"
+    },
+    {
+      "name": "Teleprompter: Camera Overlay",
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.vilvaathiban.promptcam",
+      "landingPath": "/apps/teleprompter-camera-overlay",
+      "excluded": true
     }
   ]
 }

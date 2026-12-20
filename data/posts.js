@@ -11574,6 +11574,195 @@ node --import=tsx your-file.ts`,
       },
     ],
   },
+  {
+    slug: "nodejs-26-15-1-critical-json-parse-vulnerability-cve-2026-143945-who-is-affected-why-try-catch-does-not-help-how-to-upgrade",
+    title:
+      "Node.js 26.15.1 Fixes a Critical JSON.parse Vulnerability (CVE-2026-143945): Who Is Affected, Why try/catch Does Not Help, and How to Upgrade Today",
+    description:
+      "Node 26.15.1 fixes CVE-2026-143945, a critical JSON.parse memory corruption in every earlier 26.x. Node 22 and 24 are not affected. How to check and upgrade.",
+    datePublished: "2026-12-20",
+    readingMinutes: 7,
+    content: [
+      {
+        blocks: [
+          {
+            type: "p",
+            text: "On Thursday, December 17, 2026, the Node.js project shipped **Node.js 26.15.1** as a regular LTS release, then published a vulnerability notice saying that it fixes a **critical memory corruption bug in JSON.parse() (CVE-2026-143945)** affecting every earlier release of the 26.x line. The bug is in V8 14.6, the JavaScript engine bundled with Node 26; the V8 team had already fixed it upstream, and 26.15.1 backports that fix. Per the notice, a remote, unauthenticated attacker who can send JSON to a Node.js 26 application can crash the process and, as demonstrated to the project, run arbitrary code on the server.",
+          },
+          {
+            type: "p",
+            text: "Node 24 and Node 22 are not affected. If you run Node 26, upgrade to 26.15.1 or later today. This post follows the [December 9 security release post](/blog/nodejs-security-release-december-9-2026-is-out-26-15-0-24-24-0-22-24-0-cves-what-to-upgrade): who is affected, why a SyntaxError you already catch is still dangerous, how to check and upgrade, and what to do if you cannot upgrade today.",
+          },
+        ],
+      },
+      {
+        heading: "Who is affected",
+        blocks: [
+          {
+            type: "p",
+            text: "From the notice's affected-versions list:",
+          },
+          {
+            type: "list",
+            items: [
+              "**Node.js 26.0.0 to 26.15.0: affected.** \"Node.js 26, up to 26.15.0, is affected. The fix is available in 26.15.1.\" That includes 26.15.0, the December 9 security release, so having patched ten days ago does not cover you.",
+              "**Node.js 26.15.1 and later: fixed.**",
+              "**Node.js 24.x: not affected.** It ships an older V8 without the affected code; the notice says no action is needed.",
+              "**Node.js 22.x: not affected.** Same reason, same no-action.",
+              "**Node.js 27 alpha: affected up to 27.0.0-alpha.0.3.0; fixed in 27.0.0-alpha.0.4.0**, also published December 17.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Why this one is different: a SyntaxError that leaves corrupted memory",
+        blocks: [
+          {
+            type: "p",
+            text: "Most JSON bugs are input-validation bugs: bad input, an exception, a 400, done. This is not that. Per the notice, when JSON.parse() rejects certain deeply nested, malformed documents, the V8 14.6 parser leaves internal state in an inconsistent condition. **The call throws a SyntaxError as expected, but the process continues to run with corrupted memory.** The damage is done before your catch block runs.",
+          },
+          {
+            type: "p",
+            text: "The notice is explicit: \"Catching the error does not help. An application that wraps JSON.parse() in try / catch, or that relies on a framework's JSON body parser, is still affected.\" Express's JSON middleware, Fastify's default body parser, a webhook receiver, a queue consumer parsing message bodies: all of them call JSON.parse() on attacker-supplied bytes and catch the error. This is exactly the affected pattern:",
+          },
+          {
+            type: "code",
+            language: "js",
+            code: "// Looks safe. On Node 26.0.0 - 26.15.0 it is not.\napp.post(\"/api/items\", (req, res) => {\n  let body;\n  try {\n    body = JSON.parse(req.rawBody);\n  } catch (err) {\n    // A crafted document throws here as expected...\n    return res.status(400).json({ error: \"invalid JSON\" });\n    // ...but V8's parser state is already corrupted.\n  }\n  res.json({ received: body });\n});",
+          },
+          {
+            type: "p",
+            text: "Two impacts are listed. **Denial of service:** the process crashes. **Remote code execution:** \"a working exploit against an official Node.js 26.15.0 binary running a minimal HTTP application was reported to the project and reproduced by the Node.js security team.\"",
+          },
+        ],
+      },
+      {
+        heading: "The conditions the reported exploit needed",
+        blocks: [
+          {
+            type: "p",
+            text: "The notice says the exploit does not work against every application; in the project's tests it needed all of the following:",
+          },
+          {
+            type: "list",
+            items: [
+              "\"An endpoint that sends the parsed JSON back in its response, as is or wrapped in another object, so that the attacker controls the size of the response.\"",
+              "\"The exact Node.js binary the exploit was written for. It has to be adapted for any other build.\"",
+              "\"A connection that reaches Node.js without an HTTP reverse proxy in between. With nginx in front of the application, the exploit did not work.\"",
+            ],
+          },
+          {
+            type: "p",
+            text: "Read the next sentence before you relax: \"These conditions describe the exploit we received and are not a guarantee. Applications that do not meet them, including those behind nginx, can still be crashed, and other ways to exploit the same memory corruption may exist. Upgrading is the only fix.\" Echoing request bodies back is routine in CRUD APIs.",
+          },
+        ],
+      },
+      {
+        heading: "Why it was announced after the release",
+        blocks: [
+          {
+            type: "p",
+            text: "The project says the full security impact was confirmed only after the regular 26.15.1 release was prepared, and it published the notice so that users treat 26.15.1 as a security update rather than a patch for after the holidays. It also apologises for the timing: it does not usually publish security patches on a Thursday or Friday, nor close to holidays, but this issue is rated critical, so it did not wait. You would not have spotted it from the changelog: the 26.15.1 release notes have no notable-changes section, and the fix sits among 204 commits as **deps: V8: cherry-pick c00d450dc609 (pthier) #68338**.",
+          },
+        ],
+      },
+      {
+        heading: "How to check your version",
+        blocks: [
+          {
+            type: "p",
+            text: "Check where traffic is actually served, not on your laptop, and in every environment: CI runners, serverless functions, workers and sidecars.",
+          },
+          {
+            type: "code",
+            language: "bash",
+            code: "node -v\n# v26.15.1 or later        -> fixed\n# v26.0.0 through v26.15.0 -> upgrade now\n# v24.x or v22.x           -> not affected by CVE-2026-143945\n\n# the V8 build bundled with that binary\nnode -p process.versions.v8\n\n# a Docker image is only as new as its last pull\ndocker run --rm node:26 node -v\ndocker run --rm node:26-alpine node -v",
+          },
+          {
+            type: "p",
+            text: "A floating tag such as **node:26** or **node:26-alpine** pulled before December 17 still holds the old binary until you pull again, and a running container keeps the binary it started with. The notice's recommended action: restart every Node.js process after upgrading, including long-running services and containers built from older base images.",
+          },
+        ],
+      },
+      {
+        heading: "How to upgrade",
+        blocks: [
+          {
+            type: "p",
+            text: "No code changes are needed; the fix is inside the runtime. **npm audit** says nothing about it, because it reports on node_modules, not on Node itself.",
+          },
+          {
+            type: "code",
+            language: "bash",
+            code: "# nvm\nnvm install 26.15.1 && nvm alias default 26.15.1\n\n# fnm\nfnm install 26.15.1 && fnm default 26.15.1\n\n# volta\nvolta install node@26.15.1\n\n# Dockerfile: pin the patch version, then rebuild and redeploy\nFROM node:26.15.1-alpine\n\n# .nvmrc / .node-version\n26.15.1\n\n# CI matrix (GitHub Actions style): replace 26 or 26.x with the patch\nnode-version: 26.15.1",
+          },
+          {
+            type: "p",
+            text: "Set a floor in package.json so a stale machine fails loudly instead of running the old binary, then restart the processes:",
+          },
+          {
+            type: "code",
+            language: "json",
+            code: "{\n  \"engines\": {\n    \"node\": \">=26.15.1\"\n  }\n}",
+          },
+        ],
+      },
+      {
+        heading: "If you cannot upgrade today",
+        blocks: [
+          {
+            type: "p",
+            text: "The notice offers no workaround: \"Upgrading is the only fix.\" What follows **reduces exposure; it does not fix the bug**.",
+          },
+          {
+            type: "list",
+            items: [
+              "**Keep a reverse proxy in front.** The reported exploit did not work with nginx in between; the process can still be crashed.",
+              "**Stop echoing parsed bodies back.** The reported exploit needed an endpoint that returns the parsed JSON. Returning an id or a status removes that one condition.",
+              "**Reject deeply nested or oversized JSON before it reaches JSON.parse().** A body-size limit at the proxy plus a cheap nesting pre-check on the raw string keeps the documents the notice describes away from the parser. The check must not itself call JSON.parse().",
+            ],
+          },
+          {
+            type: "code",
+            language: "js",
+            code: "// Rough nesting depth of a raw JSON string, without parsing it.\nfunction roughDepth(raw) {\n  let depth = 0, max = 0, inString = false;\n  for (let i = 0; i < raw.length; i++) {\n    const ch = raw[i];\n    if (inString) {\n      if (ch === \"\\\\\") i++;\n      else if (ch === \"\\\"\") inString = false;\n      continue;\n    }\n    if (ch === \"\\\"\") inString = true;\n    else if (ch === \"{\" || ch === \"[\") {\n      depth++;\n      if (depth > max) max = depth;\n    } else if (ch === \"}\" || ch === \"]\") depth--;\n  }\n  return max;\n}\n\n// before parsing: pick a limit your real payloads never reach\nif (raw.length > 1_000_000 || roughDepth(raw) > 32) {\n  // respond 400 and do NOT call JSON.parse(raw)\n}",
+          },
+          {
+            type: "p",
+            text: "Framework body parsers run before your handler, so the pre-check has to run as raw-body middleware or at the proxy, not inside a route. All of this is a holding pattern while the upgrade goes through.",
+          },
+        ],
+      },
+      {
+        heading: "Node 22 vs Node 26 right now",
+        blocks: [
+          {
+            type: "p",
+            text: "The Node.js releases page, as of December 20, lists three LTS lines: **v26 'Lithium'** (first released May 5, 2026, last updated December 17, 2026), **v24 'Krypton'** and **v22 'Jod'** (both last updated December 7, 2026). v27 is an alpha; v25, v23 and v20 are EOL. The page says LTS typically guarantees critical bug fixes for a total of 30 months and prints no exact end dates, so check the GitHub schedule it links to. nodejs.org shows **v26.15.1 as the Latest LTS**, the answer to \"latest LTS version of Node.js in 2026\".",
+          },
+          {
+            type: "p",
+            text: "This bug is not a reason to downgrade. Node 22 is the oldest LTS line, and moving two majors back trades a patch-level upgrade for an API and language regression. The fix is a patch release within 26: go from 26.x to 26.15.1. The [which Node version to use post](/blog/nodejs-26-lts-october-2026-which-node-version-to-use-new-release-schedule) still applies for new projects, and [26.14.0](/blog/nodejs-26-14-0-lts-whats-new-fs-mkstemp-subprocess-timedout-test-runner-mockreturnvalue-crc32c-faster-abortsignal) shows what the 26 line keeps adding.",
+          },
+        ],
+      },
+      {
+        heading: "FAQ",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**Is Node.js 26.15.1 a security release?** It shipped on December 17 as a regular release; the project then published a vulnerability notice asking users to treat it as a security update. Apply it like one.",
+              "**Does wrapping JSON.parse() in try/catch protect me?** No. Per the notice, the SyntaxError is thrown as expected but the process keeps running with corrupted memory. Framework JSON body parsers are affected for the same reason.",
+              "**Am I safe behind nginx?** Safer, not safe. The reported exploit did not work with nginx in front, but the notice says such applications can still be crashed and other exploitation paths may exist.",
+              "**Is Node 22 or Node 24 affected by CVE-2026-143945?** No. Both ship older V8 versions without the affected code; no action is needed on those lines.",
+              "**What is the latest LTS version of Node.js in December 2026?** 26.15.1. The 27 line is at 27.0.0-alpha.0.4.0 and is not a production line. The next notice will appear on the [Node.js security](https://nodejs.org/en/security/) page and the nodejs-sec mailing list.",
+            ],
+          },
+        ],
+      },
+    ],
+  },
   ...appPosts,
   ...mcpGuides,
 ];

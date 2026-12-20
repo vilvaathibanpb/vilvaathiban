@@ -3420,4 +3420,28 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://www.vilvaathiban.com/blog/nodejs-26-15-1-critical-json-parse-vulnerability-cve-2026-143945-who-is-affected-why-try-catch-does-not-help-how-to-upgrade</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.vilvaathiban.com/blog/how-to-script-a-30-second-start-here-intro-video-for-your-profile-or-channel-template-word-count-and-recording-it-in-one-take</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.vilvaathiban.com/blog/whatsapp-link-in-your-email-signature-and-invoices-iphone-click-to-chat-link-and-qr-code-with-chat-link-qr-code-maker</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.vilvaathiban.com/blog/whatsapp-qr-code-for-a-business-card-or-visiting-card-android-what-to-encode-pre-filled-message-print-size-chat-link-qr-code-maker</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
