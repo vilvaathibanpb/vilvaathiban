@@ -92,6 +92,16 @@ export const APPS = [
     iosSoon: true,
   },
   {
+    name: "AI Form Coach with Rep Counter",
+    slug: "ai-form-coach",
+    tagline: "A rep counter that watches your form through the iPhone camera and speaks cues as you move.",
+    summary:
+      "200+ exercises with side, front or back camera views, rep counting and a hold timer, a form score after each set and Instagram-ready share cards. Video is analysed on the device, never uploaded or recorded.",
+    image: "/apps/ai-form-coach-logo.png",
+    badge: "Free",
+    iosSoon: true,
+  },
+  {
     name: "Good Behavior Police Call",
     slug: "police-call",
     tagline: "A friendly pretend call from Officer Pat or Officer Sam for bedtime, teeth and tidy-up.",

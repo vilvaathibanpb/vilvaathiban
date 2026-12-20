@@ -19,6 +19,7 @@ const ENTRIES = [
   require("./pack-it-perfect").default,
   require("./duo-instant").default,
   require("./steward").default,
+  require("./ai-form-coach").default,
 ];
 
 export default Object.fromEntries(ENTRIES.map((e) => [e.slug, e]));
