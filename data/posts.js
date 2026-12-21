@@ -11763,6 +11763,196 @@ node --import=tsx your-file.ts`,
       },
     ],
   },
+  {
+    slug: "typescript-7-1-released-whats-new-import-attributes-in-ambient-modules-source-phase-imports-target-es2026-new-api-and-how-to-upgrade",
+    title:
+      "TypeScript 7.1 Is Released: What's New (Import Attributes in Ambient Modules, Source Phase Imports, --target es2026, the New API) and How to Upgrade",
+    description:
+      "TypeScript 7.1 shipped on December 17, 2026. What's new since the beta and RC: import attributes in ambient modules, source phase imports, es2026, the API.",
+    datePublished: "2026-12-21",
+    readingMinutes: 7,
+    content: [
+      {
+        blocks: [
+          {
+            type: "p",
+            text: "**TypeScript 7.1 is out.** Daniel Rosenwasser announced the stable release on the TypeScript blog on **December 17, 2026**, eight weeks after the beta we covered in the [TypeScript 7.1 beta post](/blog/typescript-7-1-beta-whats-new-source-phase-imports-target-es2026-content-mappers-preview-api) and two weeks after the release candidate of December 4. If you were searching for the TypeScript 7.1 release date, that is it: the announcement closes with \"TypeScript 7.1 is now officially stable and ready for use in all your projects\", and a plain install gets it.",
+          },
+          {
+            type: "code",
+            language: "bash",
+            code: "npm install -D typescript\nnpx tsc -v",
+          },
+        ],
+      },
+      {
+        heading: "What's new since the beta and RC",
+        blocks: [
+          {
+            type: "p",
+            text: "The announcement has a section with that exact title. Since the beta: better speed and memory usage, improved API functionality, \"more powerful features and defaults for content mapper packages\", a new `--disableDynamicImportExtensionRewriting` option, and an experimental WebAssembly package. Since the RC the changes are documentation: expanded docs and examples for the API and content mappers, plus a demo video in VS Code. Everything about 7.1 below comes from that announcement.",
+          },
+          {
+            type: "list",
+            items: [
+              "**Import attributes in ambient modules** is the first feature the announcement lists; the beta post only previewed the syntax. Details in the next section.",
+              "**`--disableDynamicImportExtensionRewriting`.** With `--rewriteRelativeImportExtensions` on, TypeScript emits a runtime helper to rewrite extensions in non-literal dynamic `import()` and `require()` calls. That helper cannot reliably handle paths when a content mapper sets an output extension and filters included files, so that combination now errors. The new flag drops the helper while keeping static rewriting; you then own the path's correctness at runtime.",
+              "**Experimental WebAssembly (wasip1) support.** `@typescript/typescript-wasip1-wasm` ships `lib/tsc.wasm`, usable as a library for API access or as a WASI command for the `tsc` CLI and LSP server under wasmtime, wasmer or wazero. It also lets 7.1 run in the TypeScript Playground and, experimentally, VS Code for the web.",
+              "**Performance.** The `--noEmit` numbers with four checker threads, 7.0 to 7.1: bluesky 3.97 s to 3.3 s, mui-docs 19.1 s to 8.77 s (2.2x), sentry 17.5 s to 12.8 s, vscode 19.4 s to 14.9 s. Memory falls 26.6% to 49.2% on the same codebases.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Import attributes in ambient module declarations",
+        blocks: [
+          {
+            type: "p",
+            text: "Import attributes are the `with { type: \"json\" }` metadata on an import; the runtime, not the extension, decides how the module is interpreted. Browsers accept `type: \"css\"` and hand back a `CSSStyleSheet`; proposals add `type: \"text\"` (a string) and `type: \"bytes\"` (a `Uint8Array`). The old workaround, `declare module \"*.css\"`, ignores the attribute: forget the `with` clause and TypeScript stays quiet while the runtime does not. In 7.1 the declaration carries the attribute:",
+          },
+          {
+            type: "code",
+            language: "ts",
+            code: "declare module \"*\" with { type: \"css\" } {\n  const content: CSSStyleSheet;\n  export default content;\n}\ndeclare module \"*\" with { type: \"text\" } {\n  const content: string;\n  export default content;\n}\ndeclare module \"*\" with { type: \"bytes\" } {\n  const content: Uint8Array;\n  export default content;\n}",
+          },
+          {
+            type: "p",
+            text: "You now get an error for an import missing the required attribute, and the correct type for the one you used. Two caveats: matching imports are not validated against files on disk, and the declarations are not in the built-in libraries; libraries are asked not to publish them, end users declare them in their own projects. The [JSON modules post](/blog/json-modules-import-attributes) is the related reading.",
+          },
+        ],
+      },
+      {
+        heading: "Source phase imports",
+        blocks: [
+          {
+            type: "p",
+            text: "In the beta, now stable. `import source` returns a module after it has been parsed and analysed but before its imports load or any code runs: an `AbstractModuleSource`, a new global in `lib.esnext.d.ts`. Only default imports can take the `source` modifier. For WebAssembly the object is a `WebAssembly.Module` that goes straight into `WebAssembly.instantiate`; recent Node.js versions already support this. `import.source()` is the dynamic form.",
+          },
+          {
+            type: "code",
+            language: "ts",
+            code: "import source SuperFastThing from \"./super-fast-thing.wasm\";\n\nconst instance = await WebAssembly.instantiate(SuperFastThing, {\n  // imports\n});\n\nconst again = await import.source(\"./super-fast-thing.wasm\");\nconsole.log(SuperFastThing === again); // true: identity is retained",
+          },
+          {
+            type: "p",
+            text: "Identity is retained, so sources work as `Map` and `Set` keys. You need `--module esnext`, `nodenext` or `preserve`, plus `esnext` in `--lib` or as the `--target`. A source import of a JavaScript file is typed but, per the announcement, you cannot do much with it yet.",
+          },
+        ],
+      },
+      {
+        heading: "--target es2026 and the new esnext methods",
+        blocks: [
+          {
+            type: "p",
+            text: "`es2026` is a stable `--target` and `--lib` value. Only the lib additions are significant: declarations were added, or moved out of `esnext`, as these stabilised in ECMAScript 2026.",
+          },
+          {
+            type: "list",
+            items: [
+              "`Math.sumPrecise()`",
+              "`Iterator.concat()`",
+              "`JSON.rawJSON()` and a `JSON.parse()` overload for parsing with original text",
+              "`Error.isError()`",
+              "`Map.prototype.getOrInsert()` and `getOrInsertComputed()`, and the same pair on `WeakMap.prototype`",
+              "`Uint8Array.prototype.toBase64()`, `setFromBase64()`, `toHex()`, `setFromHex()`, plus `Uint8Array.fromHex()` and `Uint8Array.fromBase64()`",
+              "`Array.fromAsync()`",
+            ],
+          },
+          {
+            type: "p",
+            text: "Beyond ES2026, `--lib esnext` now types `Promise.allKeyed` and `Promise.allSettledKeyed`, `Iterator.zip` and `Iterator.zipKeyed`, and `Iterator.prototype.chunks`, `join` and `includes`. The target changes types and downlevelling only; the runtime still has to ship the method, which is why [Array.fromAsync is not a function](/blog/array-fromasync-is-not-a-function-fix) and [Iterator.map is not a function](/blog/iterator-map-is-not-a-function-fix) keep appearing in searches.",
+          },
+        ],
+      },
+      {
+        heading: "The TypeScript 7.1 API entry points",
+        blocks: [
+          {
+            type: "p",
+            text: "The beta post called it the preview API; the announcement now calls it the \"TypeScript 7.1 API\", organised into entry points rather than one monolithic module:",
+          },
+          {
+            type: "list",
+            items: [
+              "`typescript/sync`: a synchronous compiler client with compiler options, type-checker and program APIs.",
+              "`typescript/async`: a `Promise`-based equivalent of the sync client.",
+              "`typescript/fs`: request-scoped full and layered filesystems (`createFileSystem`, `createFileSystemWithLib`, `createFileSystemLayer`, `createFileSystemFromSnapshot`).",
+              "`typescript/ast`: syntax tree node types and enums such as `SyntaxKind` and `ScriptTarget`.",
+              "`typescript/ast/is`: node type guards.",
+              "`typescript/ast/factory`: `create*` and immutable `update*` functions.",
+              "`typescript/wasm`: the experimental WebAssembly (wasip1) entry point, when `@typescript/typescript-wasip1-wasm` is installed.",
+            ],
+          },
+          {
+            type: "code",
+            language: "ts",
+            code: "import { API } from \"typescript/sync\";\n\nusing api = new API();\nconst parsed = api.parseCommandLine(process.argv.slice(2));\nusing program = api.createProgram(parsed.fileNames, parsed.options);\n\nconst diagnostics = [\n  ...program.getGlobalDiagnostics(),\n  ...program.getProgramDiagnostics(),\n  ...program.getSyntacticDiagnostics(),\n  ...program.getSemanticDiagnostics(),\n];\nprogram.emit(); // respects noEmitOnError",
+          },
+          {
+            type: "p",
+            text: "`API`, `Program` and `Snapshot` instances are `Disposable`: TypeScript keeps memory on the Go side for them, so declare them with `using` or call `api.close()` / `program.dispose()`. Like the official example, this does not read `tsconfig.json` or support `--project`. Incremental work goes through `api.createSnapshot` and `snapshot.update()`; `program.emitToString()` emits without touching a file system. Content mappers, which make Volar's model first-class for `.vue`, `.astro`, `.svelte`, MDX and CSS-module files, are registered under `contentMappers` in `tsconfig.json` and need `tsc --runExternalCode`; the beta post has the config.",
+          },
+        ],
+      },
+      {
+        heading: "How to upgrade from the beta, the RC or 6.x",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**Install stable.** `npm install -D typescript@latest` moves a `beta`- or `rc`-pinned project onto 7.1; confirm with `npx tsc -v`.",
+              "**Check `target` and `lib`.** If you used `esnext` only to type `Array.fromAsync` or `Error.isError`, `es2026` now covers them; keep `esnext` for source phase imports and the new `Promise` and `Iterator` methods. Delete hand-written `.d.ts` files for any of these.",
+              "**Run `tsc` and read the new errors.** The \"Notable Behavioral Changes\" section lists two: regenerated DOM types in `lib.d.ts`, and stronger checks on distributive type parameters (below).",
+              "**Content mappers.** The CLI needs `--runExternalCode`; VS Code needs workspace trust plus the content mapper permission, and `js/ts.contentMappers.enabled` switches the feature off.",
+              "**From 6.x.** The announcement only restates that TypeScript 7 \"often achieved somewhere around 10x the performance of TypeScript 6\"; the beta post covers keeping `@typescript/typescript6` alongside for tooling that still needs the old API.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "The behaviour change to watch: distributive type parameters",
+        blocks: [
+          {
+            type: "p",
+            text: "Inside a distributive conditional type, `T` in each branch is now a new type parameter that is a subtype of the original and unrelated to other types constrained to it. The announcement's example uses a `Show<A extends number, B extends A>` helper in the false branch of `A extends B ? never : Show<A, B>`: with `Issue<0 | 1, 0>`, distribution leaves `A` as `1` while `B` is `0`. 7.1 reports:",
+          },
+          {
+            type: "code",
+            language: "text",
+            code: "error: Type 'B' does not satisfy the constraint 'A'.\n  'B' is only assignable to the non-distributed 'A', but 'A' has been distributed here.",
+          },
+          {
+            type: "p",
+            text: "Fixes: remove the constraint if it was not doing real work, or add conditional checks inside the branch. Type-level libraries with recursive helpers are the usual casualty; application code rarely notices.",
+          },
+        ],
+      },
+      {
+        heading: "Should you upgrade now?",
+        blocks: [
+          {
+            type: "p",
+            text: "For an application on 7.0, yes: it is stable, measurably faster and lighter, and the lib additions remove hand-written declarations. Hold for a sprint if your build depends on tooling that has not moved to the new API entry points, if you have heavy distributive conditional types you have not run through 7.1 in a branch, or if you need the WebAssembly build, which is experimental. If you run TypeScript directly in Node rather than through `tsc`, the [type-stripping guide](/blog/run-typescript-in-nodejs-natively-type-stripping-guide) shows how little of this touches you. Next, per the announcement, is 7.2 with \"a strong emphasis on unlocking improvements in build speed and memory efficiency\".",
+          },
+        ],
+      },
+      {
+        heading: "FAQ",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**When was TypeScript 7.1 released?** December 17, 2026, announced by Daniel Rosenwasser. The beta was October 20 and the RC December 4.",
+              "**Is TypeScript 7.1 stable?** Yes. `npm install -D typescript` installs it; the announcement calls it \"officially stable and ready for use in all your projects\".",
+              "**What's new in TypeScript 7.1?** Import attributes in ambient module declarations, source phase imports, a stable `--target es2026`, new `esnext` lib methods, the multi-entry-point API, content mappers, an experimental wasip1 build, and a long list of performance work.",
+              "**Does TypeScript 7.1 break anything?** Two notable behavioural changes: regenerated DOM types in `lib.d.ts`, and stricter checking of distributive type parameters, which can turn accepted type-level code into an error.",
+              "**What comes after 7.1?** TypeScript 7.2, focused on build speed and memory efficiency, with an iteration plan promised in the coming weeks.",
+            ],
+          },
+        ],
+      },
+    ],
+  },
   ...appPosts,
   ...mcpGuides,
 ];

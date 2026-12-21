@@ -16232,4 +16232,448 @@ export const appPosts = [
       },
     ],
   },
+  {
+    slug: "prompter-kamerowy-w-telefonie-jak-nagrywac-z-kontaktem-wzrokowym-darmowa-aplikacja-teleprompter-na-iphone",
+    title:
+      "Prompter kamerowy w telefonie: jak nagrywać z kontaktem wzrokowym bez sprzętu – darmowa aplikacja teleprompter na iPhone'a (i jak ją ustawić)",
+    description:
+      "Prompter kamerowy bez sprzętu: darmowy teleprompter na iPhone'a pokazuje tekst przy obiektywie. Jak czytać i patrzeć w kamerę, ustawienia krok po kroku.",
+    datePublished: "2026-12-21",
+    readingMinutes: 6,
+    content: [
+      {
+        blocks: [
+          {
+            type: "p",
+            text: "Szukasz hasła **prompter kamerowy** i trafiasz na dwa światy: profesjonalne konstrukcje z lustrem za kilkaset złotych albo aplikacje, które przewijają tekst gdzieś nad kamerą i każą zgadywać, gdzie patrzeć. Ten wpis jest o trzeciej drodze: darmowy teleprompter na iPhone'a, który wyświetla skrypt tuż obok przedniego obiektywu, tak że czytanie i patrzenie w kamerę to jedna czynność. Najpierw czym prompter kamerowy właściwie jest, potem trzy sposoby na prompter w telefonie i konfiguracja aplikacji krok po kroku.",
+          },
+          {
+            type: "p",
+            text: "Wcześniejsze wpisy z tej serii są po angielsku; dwa najbliższe tematowi to [poradnik ustawienia nagrania typu „gadająca głowa” na iPhonie](/blog/talking-head-video-setup-guide-iphone) oraz [jak utrzymać kontakt wzrokowy z kamerą](/blog/how-to-keep-eye-contact-with-the-camera).",
+          },
+        ],
+      },
+      {
+        heading: "Co to jest prompter kamerowy",
+        blocks: [
+          {
+            type: "p",
+            text: "Klasyczny prompter kamerowy to konstrukcja montowana przed obiektywem: ekran leży poziomo pod spodem, a nad nim stoi pod kątem lustro półprzepuszczalne. Prowadzący widzi odbity tekst dokładnie w osi obiektywu, kamera patrzy przez szkło i tekstu nie rejestruje. Tak działa to w telewizji i tak wyglądają studyjne zestawy. Działa świetnie, ale wymaga statywu, zasilania, drugiego ekranu i miejsca.",
+          },
+          {
+            type: "p",
+            text: "Aplikacja teleprompter na telefonie robi coś prostszego: nakłada tekst na podgląd z kamery, tuż przy przednim obiektywie. Nie ma lustra, nie ma idealnej osi, ale odległość między tekstem a obiektywem jest tak mała, że widz nie zauważa różnicy. To rozwiązanie dla osób, które nagrywają rolki, shortsy, kursy albo wideo sprzedażowe i nie chcą wozić ze sobą sprzętu.",
+          },
+        ],
+      },
+      {
+        heading: "Dlaczego czytanie z ekranu psuje kontakt wzrokowy",
+        blocks: [
+          {
+            type: "p",
+            text: "Przedni obiektyw iPhone'a siedzi na górnej krawędzi ekranu. Gdy skrypt leży na środku wyświetlacza, Twoje oczy są kilka centymetrów poniżej obiektywu, a z bliska to kilka stopni różnicy, które widać na nagraniu jako spuszczony wzrok. Jeszcze gorzej, gdy patrzysz na własny podgląd: sprawdzasz fryzurę zamiast rozmawiać z widzem. Kluczowe jest więc nie to, czy tekst się przewija, tylko gdzie jest wyświetlany. Tekst przy obiektywie załatwia większość problemu; reszta to odległość (im dalej telefon, tym mniejszy kąt) i wielkość czcionki.",
+          },
+        ],
+      },
+      {
+        heading: "Trzy sposoby na prompter w telefonie",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**Nakładka w aplikacji.** Skrypt unosi się nad podglądem kamery przy przednim obiektywie, a nagranie powstaje w tej samej aplikacji. Plusy: zero sprzętu, nagranie od razu w telefonie, działa w pociągu i w kuchni. Minusy: tekst jest obok obiektywu, nie w jego osi, więc przy bardzo bliskich ujęciach warto odsunąć telefon.",
+              "**Własna konstrukcja z lustrem i tryb lustrzany.** Kawałek szkła półprzepuszczalnego, pudełko, telefon pod spodem z odbitym tekstem, kamera za szkłem. Plusy: wzrok dokładnie w osi obiektywu. Minusy: trzeba to zbudować i ustawić, a tekst musi być odbity w poziomie, do czego służy tryb lustrzany. Więcej (po angielsku) we wpisie o [trybie lustrzanym i konstrukcjach DIY](/blog/mirror-mode-and-diy-teleprompter-rigs).",
+              "**Drugie urządzenie.** Tablet lub laptop z tekstem ustawiony tuż za telefonem. Plusy: duża czcionka, łatwo czyta kilka osób. Minusy: im większy ekran, tym dalej od obiektywu wędruje wzrok, i ktoś musi pilnować przewijania.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Krok po kroku: darmowy teleprompter z kamerą na iPhonie",
+        blocks: [
+          {
+            type: "p",
+            text: "Poniżej konfiguracja aplikacji [Teleprompter: Camera Overlay](/apps/teleprompter-camera-overlay), wokół której piszemy tę serię. Jest darmowa, dostępna na iPhone'a, a od niedawna także w Google Play.",
+          },
+          {
+            type: "list",
+            items: [
+              "**1. Wklej skrypt.** Utwórz nowy skrypt i wklej tekst; liczba skryptów jest nieograniczona, więc nie trzeba nic kasować. Ustaw telefon na statywie lub oparty o książki, na wysokości oczu, mniej więcej na długość ręki.",
+              "**2. Wybierz przewijanie głosowe albo automatyczne.** Tryb głosowy słucha, co mówisz, i przesuwa tekst w Twoim tempie; rozpoznawanie mowy działa na urządzeniu, język skryptu wykrywa się sam, a jeśli się zatniesz albo powtórzysz zdanie, aplikacja odnajduje miejsce na nowo. Aplikacja obsługuje każdy język, który rozpoznaje mowę na urządzeniu w iOS – w tym polski, jeśli Twój iPhone go obsługuje. Tryb automatyczny to klasyczne przewijanie ze stałą prędkością ustawianą suwakiem; przydaje się w hałasie.",
+              "**3. Dobierz rozmiar tekstu.** Powiększaj czcionkę, aż przeczytasz tekst bez mrużenia oczu z miejsca, w którym stoisz. Kilka krótkich linijek przy obiektywie jest lepsze niż akapit. Jeśli używasz konstrukcji z lustrem, włącz tryb lustrzany.",
+              "**4. Nagraj pionowo w 4K.** Nagrywasz w aplikacji, w pionie, w rozdzielczości 4K. Tekst jest tylko nakładką na Twoim ekranie: w zapisanym wideo nigdy się nie pojawia, nie ma też znaku wodnego.",
+              "**5. Sprawdź ujęcie w bibliotece.** Każde nagranie trafia do biblioteki ujęć w aplikacji. Zrób trzy wersje, porównaj i zostaw tę, w której patrzysz w obiektyw od pierwszego zdania. Całość działa w 100% offline, więc skrypt, głos i nagranie nie opuszczają telefonu.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Aplikacja jest darmowa z okazjonalnymi reklamami; niewielki jednorazowy zakup usuwa je na stałe. Bez subskrypcji i bez znaku wodnego.",
+          },
+        ],
+      },
+      {
+        heading: "Jak pisać skrypt pod prompter po polsku",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**Krótkie zdania.** Polskie zdanie podrzędnie złożone z trzema przecinkami czyta się na papierze, a na prompterze gubi oddech. Jedna myśl, jedno zdanie.",
+              "**Język mówiony, nie pisany.** „Więc”, „no i”, „słuchaj” mogą zostać, jeśli tak mówisz. Imiesłowy typu „uwzględniwszy” wyrzuć; nikt tak nie mówi do kamery.",
+              "**Liczby słownie.** „Dwadzieścia trzy procent” zamiast „23%”. Czytając cyfrę, na ułamek sekundy zastanawiasz się nad odmianą, i to właśnie wtedy wzrok ucieka.",
+              "**Znaki oddechu.** Pusta linia albo myślnik tam, gdzie chcesz zrobić pauzę. Przy przewijaniu głosowym pauza nic nie kosztuje: tekst po prostu czeka.",
+              "**Przeczytaj na głos przed nagraniem.** Zdanie, na którym potkniesz się dwa razy, przepisz. To szybsze niż powtarzanie ujęcia.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Typowe błędy",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**Za mały tekst.** Mrużenie oczu widać od razu. Powiększ czcionkę zamiast przysuwać twarz do telefonu.",
+              "**Za szybkie czytanie.** Prompter kusi, żeby „zdążyć” za tekstem. W trybie głosowym to tekst ma nadążać za Tobą, nie odwrotnie; w trybie automatycznym zwolnij suwak o jeden stopień poniżej tego, co wydaje się naturalne.",
+              "**Kamera za nisko.** Telefon na biurku patrzy na Ciebie od dołu, a Ty patrzysz w dół. Obiektyw na wysokości oczu, zawsze.",
+              "**Patrzenie na własną twarz.** Podgląd jest po to, żeby sprawdzić kadr przed nagraniem, nie w trakcie. Wzrok ma być przy obiektywie, czyli na tekście obok niego.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Kiedy prompter NIE jest potrzebny",
+        blocks: [
+          {
+            type: "p",
+            text: "Prompter rozwiązuje jeden problem: wygłoszenie przygotowanego tekstu z kontaktem wzrokowym. Poza nim potrafi zaszkodzić. Spontaniczna historia, „jak do tego doszło”, czytana ze skryptu brzmi płasko; wystarczą trzy punkty zapisane obok obiektywu. Wywiady i rozmowy na dwie osoby nie znoszą czytania, bo odpowiedź ma brzmieć jak odpowiedź. I jeśli zdanie, które chcesz powiedzieć, trwa dziesięć sekund i umiesz je powiedzieć z pamięci, skrypt jest zbędny.",
+          },
+        ],
+      },
+      {
+        heading: "Najczęstsze pytania",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**Czy teleprompter jest darmowy?** Tak. Przewijanie głosowe, nagrywanie w 4K, nieograniczona liczba skryptów i biblioteka ujęć są w darmowej wersji. Od czasu do czasu pojawia się reklama; niewielki jednorazowy zakup usuwa ją na stałe. Bez subskrypcji.",
+              "**Czy działa offline?** Tak, w 100%. Rozpoznawanie mowy odbywa się na urządzeniu, więc aplikacja działa także w trybie samolotowym.",
+              "**Czy tekst widać na nagraniu?** Nie. Skrypt jest nakładką na Twoim ekranie; zapisane wideo to czysty klip bez tekstu i bez znaku wodnego.",
+              "**Czy działa po polsku?** Aplikacja wykrywa język skryptu automatycznie i obsługuje każdy język, który rozpoznaje mowę na urządzeniu w iOS – w tym polski, jeśli Twój iPhone go obsługuje. Jeśli rozpoznawanie ma kłopot z nazwą własną, zapisz ją tak, jak brzmi, albo przełącz ten akapit na przewijanie automatyczne.",
+              "**Czy potrzebuję statywu?** Nie jest wymagany, ale coś musi trzymać telefon na wysokości oczu: statyw, uchwyt albo stos książek. Z ręki obraz drży, a kąt patrzenia jest za niski.",
+            ],
+          },
+          {
+            type: "p",
+            text: "W następnym wpisie: jak nagrać wideo FAQ – pięć najczęstszych pytań w jednym nagraniu.",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "foldie-instant-fold-camera-iphone-guide-instant-film-prints-three-film-looks-shake-to-develop-and-sharing-to-instagram",
+    title: "Foldie: Instant Fold Camera on iPhone: How to Shoot Instant-Film-Style Prints at a Christmas or New Year Party, the Three Film Looks, Shake to Develop, Printing Old Photos and Sharing Prints to Instagram",
+    description:
+      "Foldie turns an iPhone into an instant-film-style camera for a Christmas or New Year party: 10-shot packs, three film looks, shake to develop, Instagram sharing.",
+    datePublished: "2026-12-21",
+    readingMinutes: 5,
+    content: [
+      {
+        blocks: [
+          {
+            type: "p",
+            text: "The best party photos are the ones people crowded around while they appeared. [Foldie: Instant Fold Camera](/apps/duo-instant) brings that back on an iPhone: take a shot, a print rolls out on the screen and develops over about 40 seconds, like real instant film. This is the host's guide: what the app does, a 10-shot-pack game for a Christmas or New Year party, which film look to pick, printing old photos, and sharing prints to Instagram.",
+          },
+        ],
+      },
+      {
+        heading: "What Foldie actually does",
+        blocks: [
+          {
+            type: "p",
+            text: "Foldie is an **instant camera app for iPhone** that simulates the whole ritual rather than adding a frame. Pick a film look, shoot with the front or back camera, and the print develops over about 40 seconds; shake the phone to develop it faster. A film pack holds 10 shots and reloads with a tap, the flash has its charging whine, and every shot has mechanical sounds and haptics. Nothing comes out of the phone: the print is on screen, kept by saving it to Photos, pinning it to the cork-board wall or sharing it.",
+          },
+        ],
+      },
+      {
+        heading: "Who it is for",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**Party hosts.** A phone passed around with a print developing on it gathers a crowd; a camera roll does not.",
+              "**Families with children.** Rated 4+, with a wait, a shake, a whining flash and a mute button for when it stops being charming.",
+              "**People who miss the wait.** If you grew up watching a photo appear slowly, the 40 seconds is the point, not a delay.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "On iPhone Duo, and on every other iPhone",
+        blocks: [
+          {
+            type: "p",
+            text: "The listing calls the app made for iPhone Duo, and the behaviour is physical: shoot with the phone open, close it, and the print rolls out on the outer screen and develops there. Unfold it and the camera pops up out of the fold with a warm light leak; the viewfinder iris opens with the hinge. Half-folded on a table, the camera sits on the top half and prints onto the bottom. The landing page notes these fold features need iPhone Duo with iOS 27.1.",
+          },
+          {
+            type: "p",
+            text: "On any other iPhone with iOS 17 or later, the print ejects by itself after the shot; everything else is the same. The listing says iPhone only, 7.7 MB, English and 19 more languages.",
+          },
+        ],
+      },
+      {
+        heading: "A party game built on 10-shot packs",
+        blocks: [
+          {
+            type: "p",
+            text: "Reloading is a tap and costs nothing, so the 10-shot limit is self-imposed, which makes it a game:",
+          },
+          {
+            type: "list",
+            items: [
+              "**One pack per guest or pair.** A fresh pack, ten shots to tell the story of the evening, then pass the phone on.",
+              "**Shake to develop, together.** The wait is the social part; the shake is for the impatient.",
+              "**Caption while it is fresh.** Every print takes a handwritten caption; the joke being told is worth more in January than a perfect exposure.",
+              "**Pin everything to the wall.** All prints sit pinned to a cork-board wall: one screen to scroll through at the end of the night.",
+              "**Collect it into a carousel.** Pick up to 10 prints for an Instagram carousel, or up to 6 for a photo-dump story.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "The three film looks and when each works",
+        blocks: [
+          {
+            type: "p",
+            text: "Foldie has three film looks: Color, B&W and Faded. Which suits which moment is taste, not fact, but as starting points:",
+          },
+          {
+            type: "list",
+            items: [
+              "**Color** for the tree, fairy lights, the table and the food, where the warm and cold lights are the subject.",
+              "**B&W** for faces; it forgives mixed lighting.",
+              "**Faded** for the nostalgic shot: the family by the door, the New Year countdown, the photos that will be looked at in ten years.",
+            ],
+          },
+          {
+            type: "p",
+            text: "The look is set before the shot, so pick it per pack and let guests vary.",
+          },
+        ],
+      },
+      {
+        heading: "Flash, the charging whine and the mute button",
+        blocks: [
+          {
+            type: "p",
+            text: "The flash whines as it charges and the shutter has real mechanical sounds: right in a loud living room, wrong once the youngest guests are asleep. The mute button turns the sounds off; the landing page says the haptics stay. Flash for faces in a dim room; off for the tree and candles.",
+          },
+        ],
+      },
+      {
+        heading: "Printing photos you already have",
+        blocks: [
+          {
+            type: "p",
+            text: "Foldie can print any photo from your library, and in the holidays this is one of its better uses: last year's party, the grandparents from a phone that no longer exists, the first day of school. The app prints it frame and all, ready to caption, pin or share. The landing page notes the photo is chosen with Apple's photo picker, which shows the app only the one you pick, so it does not need access to the whole library. A few old favourites shared to the family group start more conversations than anything taken on the night.",
+          },
+        ],
+      },
+      {
+        heading: "Sharing prints to Instagram",
+        blocks: [
+          {
+            type: "p",
+            text: "Per the listing, a print can be shared as an Instagram-ready 4:5 post or a 9:16 story, and you can pick up to 10 prints for a carousel or up to 6 for a photo-dump story. You can also save the framed print to Photos and share it from there. Shared prints carry a small watermark on the free version; the one-time Ad-Free purchase removes it. Photos stay on your phone unless you share them; there is no account.",
+          },
+        ],
+      },
+      {
+        heading: "Honest limits",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**It is a simulation.** No paper comes out; the app's own disclaimer says it makes digital prints and is not affiliated with any instant film or camera maker.",
+              "**It is a camera, not an editor.** A film look before the shot, a caption after it; no sliders, crop or retouching.",
+              "**iPhone only.** iOS 17 or later per the listing; the landing page says there is no Android version.",
+              "**Free with ads, one purchase.** Free with an occasional ad; your first 3 photos are always ad-free. Foldie Ad-Free, $4.99 once, removes the ads and the small watermark on shared prints for good. No subscription; earlier buyers stay ad-free automatically.",
+              "**Privacy label.** Because of the ads, the App Store privacy section lists data that may be used to track you (location, identifiers, usage data) and data linked to you for third-party advertising and analytics. Not a Data Not Collected app.",
+              "**Battery and storage.** Flash and screen time cost battery like any camera app; saved prints take space in Photos.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**Is Foldie free?** Yes, with an occasional ad; the first 3 photos are always ad-free. Foldie Ad-Free, $4.99 once, removes the ads and the watermark on shared prints. No subscription, no account.",
+              "**Does it work on my iPhone?** Any iPhone with iOS 17 or later; the print ejects by itself after the shot. The fold behaviour needs iPhone Duo. No Android version.",
+              "**What does \"made for iPhone Duo\" mean?** Shoot open, close the phone and the print rolls out on the outer screen; unfold and the camera pops up out of the fold; half-folded on a table, the camera sits on the top half and prints onto the bottom. Needs iPhone Duo with iOS 27.1, per the landing page.",
+              "**Can I print photos I already have?** Yes. Any photo from your library is printed and framed like a fresh shot, ready for a caption, the wall or sharing.",
+              "**Does it add a watermark?** Shared prints carry a small watermark on the free version; the Ad-Free purchase removes it. The [app page](/apps/duo-instant) has the details.",
+            ],
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-photograph-the-northern-lights-with-an-android-phone-tripod-settings-kp-forecast-and-the-aurora-preset-night-cam-android",
+    title: "How to Photograph the Northern Lights With an Android Phone: Tripod, the Settings That Matter, Reading the Kp Forecast, and What the Aurora Preset Does (Night Cam for Android)",
+    description:
+      "Photograph the northern lights with an Android phone: a steady tripod, the settings that matter, reading the Kp forecast, and what Night Cam's Aurora preset does.",
+    datePublished: "2026-12-21",
+    readingMinutes: 6,
+    content: [
+      {
+        blocks: [
+          {
+            type: "p",
+            text: "Most phone guides to the aurora are written for iPhones, and the Android answer is usually \"open Pro mode and experiment\", poor advice at minus ten in the dark. This is **how to photograph the northern lights with an Android phone**: what decides the shot, checking whether tonight is worth it, the setup, what the Aurora preset in [Night Cam: Stars & Aurora](/apps/night-cam) does now that the app has its first Android release on Google Play, and the manual-mode alternative. The iPhone posts on [camera settings for the northern lights](/blog/iphone-camera-settings-northern-lights) and [the Kp index explained](/blog/aurora-forecast-kp-index-explained) are the siblings.",
+          },
+        ],
+      },
+      {
+        heading: "The three things that decide the shot",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**A dark sky.** Street lights, a bright moon and a town's glow all compete with a faint aurora; ten minutes of driving does more than any setting.",
+              "**A clear sky.** Cloud is the commonest reason an aurora night produces nothing; thin high cloud photographs as a grey wash.",
+              "**A steady phone.** Every aurora photo is a long exposure, and a cold hand moves. Something solid under the phone matters more than its price.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Step 1: check tonight before you put a coat on",
+        blocks: [
+          {
+            type: "p",
+            text: "The Google Play listing describes Night Cam's forecast as always free, and it is the part to open first. For where you are it shows the aurora chance, from NOAA's live aurora model and Kp forecast; cloud cover for the next 12 hours; moon phase and brightness; and one suggestion, the preset worth opening tonight. Optional aurora alerts come at most once a night.",
+          },
+          {
+            type: "p",
+            text: "Read it in this order: cloud first, because full cloud ends the conversation; then the aurora chance; then the moon, which washes out faint displays. What Kp you need depends on how far north you are, which the [Kp explainer](/blog/aurora-forecast-kp-index-explained) covers by region; the chance figure does that arithmetic for you. If tonight looks poor, the alerts let you stay indoors until it changes.",
+          },
+        ],
+      },
+      {
+        heading: "Step 2: set up the phone",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**Tripod, wall or hand-held: do what the preset says.** Each preset tells you how to hold the phone. For Aurora and Stars expect a tripod or a wall; a fence post or a jacket on a rock also works.",
+              "**Turn on red night-vision mode.** A white screen resets your eyes every time you look at it; the red mode keeps your night vision intact, so a faint aurora stays visible to you as well as the camera.",
+              "**Let the countdown and steadiness check work.** Before long shots the app runs a 3-second countdown, so your tap does not shake the phone, and a steadiness check. If it says you are moving, you are.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Step 3: Aurora, Stars or Aurora Live",
+        blocks: [
+          {
+            type: "p",
+            text: "The listing describes each preset in one line, and adds that exposure is metered from your actual sky, so a lit terrace and a dark field both come out right. For the aurora, three presets matter:",
+          },
+          {
+            type: "list",
+            items: [
+              "**Aurora (photo).** A short stack that keeps moving curtains crisp. One long exposure smears moving curtains into a flat glow; a short stack keeps the shapes. The default when the lights are out.",
+              "**Stars (photo).** 16 seconds of light stacked into one clean photo, far less grain than a single shot. For a faint band on the horizon with sharp stars above it, or a clear night with no aurora.",
+              "**Aurora Live (video).** Quarter-second frames that show the aurora moving in real time. For a bright, fast display; for a faint one the Aurora photo shows more.",
+              "**Also there:** Trails, Moon, City, Night video at 24 fps and Time-lapse (one frame a second, played back at 30 fps).",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Doing it in your own camera app's manual mode",
+        blocks: [
+          {
+            type: "p",
+            text: "Many Android phones have a Pro or Manual mode; the principles are the same on all of them:",
+          },
+          {
+            type: "list",
+            items: [
+              "**Long exposure.** Several seconds; shorter when the aurora moves fast, longer for a faint glow.",
+              "**ISO as low as the scene allows.** Raise it only until the aurora registers.",
+              "**Manual focus to infinity.** Autofocus hunts in the dark; set the far end and leave it.",
+              "**A 2-second timer**, so your finger is off the phone when the exposure starts.",
+              "**Flash off, main lens, no zoom.** The main camera gathers the most light; digital zoom enlarges noise.",
+            ],
+          },
+          {
+            type: "p",
+            text: "This works and is free. It does not stack frames or meter the sky for you, and you will fiddle with five settings while the display fades.",
+          },
+        ],
+      },
+      {
+        heading: "Common mistakes",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**The phone on the car roof with the engine running.** The vibration is invisible to you and ruins every long exposure.",
+              "**A bright screen between shots.** It undoes your night vision and you give up early. Red mode, or brightness at the minimum.",
+              "**Shooting through a window.** The room's reflection is brighter than the sky.",
+              "**Zooming.** Pinching in throws away light. Shoot wide, crop later.",
+              "**Giving up after one try.** The aurora changes minute to minute; give it fifteen minutes.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "What to expect from a budget Android phone",
+        blocks: [
+          {
+            type: "p",
+            text: "Honestly: a cheap phone's sensor is small, and a single frame in near darkness is mostly noise. Stacking helps exactly here, which is why the listing describes Stars as stacked light with far less grain than a single shot and Aurora as a short stack. Expect a usable photo of a bright aurora and a noisy but recognisable one of a faint aurora, not a wall print.",
+          },
+        ],
+      },
+      {
+        heading: "After the shot",
+        blocks: [
+          {
+            type: "p",
+            text: "Photos go only to your phone's gallery, per the listing, and from there to the share sheet like any other picture. No account; the listing states no ads, no analytics and no tracking, and the Data safety section says no data shared with third parties and none collected. Judge the colours the next day on a larger screen.",
+          },
+        ],
+      },
+      {
+        heading: "What it costs on Android",
+        blocks: [
+          {
+            type: "p",
+            text: "The forecast is always free, and so are your first 3 captures. Then Night Cam Pro is $4.99 once for everything, or a Night Pass is $0.99 for 48 hours and does not renew; no subscriptions. For one aurora trip, the pass is the honest recommendation. The listing shows the app updated on Dec 7, 2026, rated Everyone, with in-app purchases; its What's new note calls this the first Android release.",
+          },
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**Can an Android phone photograph the northern lights?** Yes, if the phone is still, the sky is dark and clear, and the exposure is long. A camera often records a faint aurora the eye cannot see.",
+              "**What Kp do I need?** It depends on how far north you are, so one number misleads; the [Kp index explainer](/blog/aurora-forecast-kp-index-explained) covers it by region, and Night Cam turns Kp and NOAA's aurora model into a chance for where you are.",
+              "**Does Night Cam work on Android?** Yes. The Google Play listing describes the first Android release, with the free forecast and all eight presets; the [app page](/apps/night-cam) describes them.",
+              "**Is it free?** The forecast is always free and the first 3 captures are free. Then Pro is $4.99 once, or a 48-hour Night Pass is $0.99 and does not renew. No subscriptions.",
+              "**Do I need a tripod?** For aurora and star photos you need something solid: a tripod, a wall or the ground. The preset tells you which it expects.",
+            ],
+          },
+        ],
+      },
+    ],
+  },
 ];
