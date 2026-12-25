@@ -3618,7 +3618,7 @@ navigation.addEventListener("navigateerror", () => {
           },
           {
             type: "p",
-            text: "That gap is what I work on. I am **Vilva Athiban P B**, a Lead AI Engineer at Omio. I single-handedly built the MCP-first backend of Omio.ai, I ship agentic AI in production, and I have taught more than **20,000 developers** across **50+ talks in 7 countries**. This post is the honest version of what I do, who it is for, and how to start — whether you want to *hire* me for an engagement or get your team *trained*.",
+            text: "That gap is what I work on. I am **Vilva Athiban P B**, a Staff AI Engineer at Omio. I single-handedly built the MCP-first backend of Omio.ai, I ship agentic AI in production, and I have taught more than **20,000 developers** across **50+ talks in 7 countries**. This post is the honest version of what I do, who it is for, and how to start — whether you want to *hire* me for an engagement or get your team *trained*.",
           },
         ],
       },

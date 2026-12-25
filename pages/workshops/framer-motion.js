@@ -41,7 +41,7 @@ export default function WebToolingWorkshop() {
       <Script async src="https://js.stripe.com/v3/pricing-table.js" />
       <Head>
         <title>
-          Workshops conducted by Vilva Athiban P B | Lead AI Engineer,
+          Workshops conducted by Vilva Athiban P B | Staff AI Engineer,
           Educator & Speaker
         </title>
         <link rel="icon" href="/favicon.ico" />
@@ -50,17 +50,17 @@ export default function WebToolingWorkshop() {
         <meta property="og:site" content="vilvaathiban.com" />
         <meta
           property="og:title"
-          content="Vilva Athiban · Lead AI Engineer · Shipping Agentic AI in production"
+          content="Vilva Athiban · Staff AI Engineer · Shipping Agentic AI in production"
         />
         <meta
           property="og:description"
-          content="Vilva Athiban is a Lead AI Engineer at Omio building Agentic AI in production — LLM orchestration, RAG, multi-agent systems and MCP. Speaker (50+ talks, 7 countries), educator and community builder helping JS devs break into AI."
+          content="Vilva Athiban is a Staff AI Engineer at Omio building Agentic AI in production — LLM orchestration, RAG, multi-agent systems and MCP. Speaker (50+ talks, 7 countries), educator and community builder helping JS devs break into AI."
         />
         <meta property="og:type" content="portfolio" />
 
         <meta
           name="description"
-          content="Vilva Athiban is a Lead AI Engineer at Omio building Agentic AI in production — LLM orchestration, RAG, multi-agent systems and MCP. Speaker (50+ talks, 7 countries), educator and community builder helping JS devs break into AI."
+          content="Vilva Athiban is a Staff AI Engineer at Omio building Agentic AI in production — LLM orchestration, RAG, multi-agent systems and MCP. Speaker (50+ talks, 7 countries), educator and community builder helping JS devs break into AI."
         />
         <meta
           name="keywords"

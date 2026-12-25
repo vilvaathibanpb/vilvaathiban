@@ -62,7 +62,7 @@ const LD = [
     provider: {
       "@type": "Person",
       name: "Vilva Athiban P B",
-      jobTitle: "Lead AI Engineer",
+      jobTitle: "Staff AI Engineer",
       url: "https://www.vilvaathiban.com/about",
       sameAs: [socials.linkedin, socials.twitter, socials.github],
     },
@@ -114,7 +114,7 @@ export default function HighRiskImplementationService() {
         />
         <meta
           name="description"
-          content="EU AI Act high-risk system implementation by Vilva Athiban, Lead AI Engineer. I build the Article 9–15 controls into your stack: risk-management system, data governance, Annex IV technical documentation, automatic logging and traceability, transparency, human-oversight interfaces, and accuracy, robustness and cybersecurity testing — plus all the evidence your conformity assessment and declaration of conformity rely on, ahead of the 2 August 2026 deadline."
+          content="EU AI Act high-risk system implementation by Vilva Athiban, Staff AI Engineer. I build the Article 9–15 controls into your stack: risk-management system, data governance, Annex IV technical documentation, automatic logging and traceability, transparency, human-oversight interfaces, and accuracy, robustness and cybersecurity testing — plus all the evidence your conformity assessment and declaration of conformity rely on, ahead of the 2 August 2026 deadline."
         />
         <meta
           name="keywords"

@@ -26,7 +26,7 @@ const LD = [
     author: {
       "@type": "Person",
       name: "Vilva Athiban P B",
-      jobTitle: "Lead AI Engineer",
+      jobTitle: "Staff AI Engineer",
       url: "https://www.vilvaathiban.com/about",
     },
     publisher: {
@@ -468,7 +468,7 @@ export default function PythonJsCheatsheet() {
 
           <Foot>
             <p>
-              Written by Vilva Athiban P B, Lead AI Engineer — from teaching
+              Written by Vilva Athiban P B, Staff AI Engineer — from teaching
               JavaScript developers Python for AI and data work. Press{" "}
               <Kbd as="span" $inline>/</Kbd> to search, <Kbd as="span" $inline>Esc</Kbd> to
               clear, and click any snippet to copy it.

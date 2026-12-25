@@ -34,7 +34,7 @@ export default function AboutPanel() {
         <div style={{ flex: 1, minWidth: 260 }}>
           <p style={p}>
             Hi, I'm <span style={hl}>Vilva Athiban</span> — a{" "}
-            <span style={hl}>Lead AI Engineer at Omio</span>, one of Europe's leading travel
+            <span style={hl}>Staff AI Engineer at Omio</span>, one of Europe's leading travel
             platforms, where I <span style={hl}>drove AI adoption across the organisation</span>{" "}
             and <span style={hl}>built its shared MCP services</span>. I single-handedly built
             the <span style={hl}>MCP-first backend of Omio.ai</span>, which thousands of people use every day.

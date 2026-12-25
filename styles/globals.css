@@ -29,3 +29,22 @@ a {
   background: #111827;
   color: #fafaf7;
 }
+
+/* Keeps in-page links clear of the sticky bar in components/Header */
+html:has([data-learn-bar]) {
+  scroll-padding-top: 58px;
+}
+
+[data-learn-bar] .short {
+  display: none;
+}
+
+@media (max-width: 760px) {
+  [data-learn-bar] .long {
+    display: none;
+  }
+  [data-learn-bar] .short {
+    display: inline;
+    font-size: clamp(12.5px, 3.7vw, 15px);
+  }
+}

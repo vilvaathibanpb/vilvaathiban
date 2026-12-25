@@ -55,7 +55,7 @@ const FAQS = [
   },
   {
     q: "Who are you and why trust you with this?",
-    a: "I'm Vilva Athiban P B, a Lead AI Engineer at Omio. I single-handedly built the MCP-first backend of Omio.ai, ship Agentic AI in production, and have taught 20,000+ developers with 50+ talks across 7 countries.",
+    a: "I'm Vilva Athiban P B, a Staff AI Engineer at Omio. I single-handedly built the MCP-first backend of Omio.ai, ship Agentic AI in production, and have taught 20,000+ developers with 50+ talks across 7 countries.",
   },
 ];
 
@@ -70,7 +70,7 @@ const LD = [
     provider: {
       "@type": "Person",
       name: "Vilva Athiban P B",
-      jobTitle: "Lead AI Engineer",
+      jobTitle: "Staff AI Engineer",
       url: "https://www.vilvaathiban.com/about",
       sameAs: [socials.linkedin, socials.twitter, socials.github],
     },
@@ -234,7 +234,7 @@ export default function McpArchitectureService() {
           <h2>Why me</h2>
           <p>
             I&apos;m{" "}
-            <Link href="/about">Vilva Athiban P B</Link>, a Lead AI Engineer at
+            <Link href="/about">Vilva Athiban P B</Link>, a Staff AI Engineer at
             Omio, where I <strong>built the shared MCP services</strong> the whole
             company uses and <strong>drove AI adoption across the
             organisation</strong> — and single-handedly built the MCP-first backend

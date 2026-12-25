@@ -128,7 +128,7 @@ export default function HUD() {
               VILVA ATHIBAN
             </div>
             <div style={{ fontSize: 12, color: "#a78bfa", marginTop: 2 }}>
-              Lead AI Engineer · Portfolio
+              Staff AI Engineer · Portfolio
             </div>
             <a
               href="/about"

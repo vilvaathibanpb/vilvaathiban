@@ -58,7 +58,7 @@ const LD = [
     provider: {
       "@type": "Person",
       name: "Vilva Athiban P B",
-      jobTitle: "Lead AI Engineer",
+      jobTitle: "Staff AI Engineer",
       url: "https://www.vilvaathiban.com/about",
       sameAs: [socials.linkedin, socials.twitter, socials.github],
     },
@@ -110,7 +110,7 @@ export default function TransparencyAndLiteracyService() {
         />
         <meta
           name="description"
-          content="EU AI Act transparency and AI-literacy service by Vilva Athiban, Lead AI Engineer. I build the Article 50 transparency mechanisms — telling users they're interacting with AI, machine-readable labelling and watermarking of AI-generated content, and deepfake disclosure — and deliver the Article 4 AI-literacy programme so your teams can use AI safely and appropriately, proportionate to their role."
+          content="EU AI Act transparency and AI-literacy service by Vilva Athiban, Staff AI Engineer. I build the Article 50 transparency mechanisms — telling users they're interacting with AI, machine-readable labelling and watermarking of AI-generated content, and deepfake disclosure — and deliver the Article 4 AI-literacy programme so your teams can use AI safely and appropriately, proportionate to their role."
         />
         <meta
           name="keywords"

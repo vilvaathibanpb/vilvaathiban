@@ -120,7 +120,7 @@ export default function ServicesPage() {
         />
         <meta
           name="description"
-          content="Services by Vilva Athiban, Lead AI Engineer at Omio: build a production MCP (Model Context Protocol) architecture for your company in one month, improve engineering and delivery efficiency in your tech organisation using AI, and engineer the technical controls your AI systems need for the EU AI Act — working under your legal and compliance team — before the August 2026 deadline."
+          content="Services by Vilva Athiban, Staff AI Engineer at Omio: build a production MCP (Model Context Protocol) architecture for your company in one month, improve engineering and delivery efficiency in your tech organisation using AI, and engineer the technical controls your AI systems need for the EU AI Act — working under your legal and compliance team — before the August 2026 deadline."
         />
         <meta
           name="keywords"
@@ -153,7 +153,7 @@ export default function ServicesPage() {
         <Section>
           <h2>Why work with me</h2>
           <p>
-            I&apos;m <Link href="/about">Vilva Athiban P B</Link>, a Lead AI
+            I&apos;m <Link href="/about">Vilva Athiban P B</Link>, a Staff AI
             Engineer at Omio, where I <strong>drove AI adoption across the
             organisation</strong> and <strong>built its shared MCP services</strong>
             — and single-handedly built the MCP-first backend of Omio.ai. I&apos;ve

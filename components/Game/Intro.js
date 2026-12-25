@@ -133,9 +133,9 @@ export default function Intro() {
       <div style={card}>
         <img src="/vilva.png" alt="Vilva Athiban P B" style={portrait} />
         <div style={headline}>VILVA ATHIBAN</div>
-        <div style={sub}>Lead AI Engineer · Shipping Agentic AI</div>
+        <div style={sub}>Staff AI Engineer · Shipping Agentic AI</div>
         <div style={tagline}>
-          Welcome, traveler. I'm Vilva — a Lead AI Engineer shipping agentic AI
+          Welcome, traveler. I'm Vilva — a Staff AI Engineer shipping agentic AI
           systems, an international speaker with 50+ talks across 7 countries,
           and an educator who has mentored thousands of developers through
           workshops, blogs, and videos. Walk the little robot around my cozy

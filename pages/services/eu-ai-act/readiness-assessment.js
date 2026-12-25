@@ -58,7 +58,7 @@ const LD = [
     provider: {
       "@type": "Person",
       name: "Vilva Athiban P B",
-      jobTitle: "Lead AI Engineer",
+      jobTitle: "Staff AI Engineer",
       url: "https://www.vilvaathiban.com/about",
       sameAs: [socials.linkedin, socials.twitter, socials.github],
     },
@@ -110,7 +110,7 @@ export default function ReadinessAssessmentService() {
         />
         <meta
           name="description"
-          content="An EU AI Act technical readiness assessment by Vilva Athiban, Lead AI Engineer. I inventory every AI system you build, deploy or use, and assemble a classification worksheet with the technical evidence your legal team needs to decide risk category and provider/deployer role. I run a gap analysis of the technical controls each in-scope system is missing and deliver a prioritised engineering roadmap ahead of the 2 August 2026 deadline. Legal makes the classification call; I make it fast and well-grounded."
+          content="An EU AI Act technical readiness assessment by Vilva Athiban, Staff AI Engineer. I inventory every AI system you build, deploy or use, and assemble a classification worksheet with the technical evidence your legal team needs to decide risk category and provider/deployer role. I run a gap analysis of the technical controls each in-scope system is missing and deliver a prioritised engineering roadmap ahead of the 2 August 2026 deadline. Legal makes the classification call; I make it fast and well-grounded."
         />
         <meta
           name="keywords"

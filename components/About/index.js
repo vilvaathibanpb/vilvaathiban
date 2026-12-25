@@ -99,7 +99,7 @@ const About = () => {
 
       <Section>
         <p>
-          I'm a Lead AI Engineer at Omio, one of Europe's leading travel platforms, where I <strong>drove AI adoption across the organisation</strong> and <strong>built the shared MCP services</strong> that teams — technical and non-technical — now use every day. I <strong>single-handedly built the MCP-first backend of Omio.ai</strong>, which thousands of people use every day. So my work has two sides: I build the AI infrastructure, and I coach the people and teams who adopt it.
+          I'm a Staff AI Engineer at Omio, one of Europe's leading travel platforms, where I <strong>drove AI adoption across the organisation</strong> and <strong>built the shared MCP services</strong> that teams — technical and non-technical — now use every day. I <strong>single-handedly built the MCP-first backend of Omio.ai</strong>, which thousands of people use every day. So my work has two sides: I build the AI infrastructure, and I coach the people and teams who adopt it.
         </p>
         <p>
           As an <strong>AI adoption manager and coach</strong>, I don't just ship tools and walk away — I help teams change how they actually work: which problems to point AI at, how to fold it into their delivery process, and how to build the habits that make it stick. On the infrastructure side, I architect the shared MCPs, plugins and skills that give everyone something safe and powerful to adopt in the first place.
@@ -132,7 +132,7 @@ const About = () => {
       <Section>
         <h2>Teaching &amp; speaking</h2>
         <p>
-          I've been teaching developers since 2017 across JavaScript, Python, and Agentic AI. My community has grown to 20,000+ across platforms, and I've delivered 50+ talks across 7 countries. I also design and run <Link href="/workshop">hands-on workshops</Link> for engineers, product managers, and non-technical stakeholders who want to move from AI curiosity to practical application.
+          I've been teaching developers since 2017 across JavaScript, Python, and Agentic AI, and I've taught 1,000+ people. My community has grown to 20,000+ across platforms, and I've delivered 50+ talks across 7 countries. I also design and run <Link href="/workshop">hands-on workshops</Link> for engineers, product managers, and non-technical stakeholders who want to move from AI curiosity to practical application.
         </p>
         <p>
           Beyond that, I write for <a href="https://blog.logrocket.com/author/vilvaathibanpb/" target="_blank" rel="noopener noreferrer">LogRocket</a>, <a href={socials.medium} target="_blank" rel="noopener noreferrer">Medium</a>, and <a href={socials.devto} target="_blank" rel="noopener noreferrer">dev.to</a>. Recent pieces have been about Agentic AI, MCP, and how tools like Claude Code use React under the hood.

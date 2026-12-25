@@ -120,11 +120,11 @@ export default function BlogIndex({ postList }) {
         />
         <meta
           property="og:description"
-          content="Long-form, practical articles on AI engineering, React and JavaScript by Vilva Athiban P B — Lead AI Engineer, speaker and educator."
+          content="Long-form, practical articles on AI engineering, React and JavaScript by Vilva Athiban P B — Staff AI Engineer, speaker and educator."
         />
         <meta
           name="description"
-          content="Long-form, practical articles on AI engineering, React and JavaScript by Vilva Athiban P B — Lead AI Engineer, speaker and educator."
+          content="Long-form, practical articles on AI engineering, React and JavaScript by Vilva Athiban P B — Staff AI Engineer, speaker and educator."
         />
         <JsonLd data={LD(postList)} />
       </Head>

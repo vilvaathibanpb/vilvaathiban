@@ -44,7 +44,7 @@ export default function Home() {
   return (
     <>
       <Head>
-        <title>Vilva Athiban P B | Lead AI Engineer, Educator & Speaker</title>
+        <title>Vilva Athiban P B | Staff AI Engineer, Educator & Speaker</title>
         <link rel="icon" href="/favicon.ico" />
         <meta name="theme-color" content="#05010f" />
         <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
@@ -52,16 +52,16 @@ export default function Home() {
         <meta property="og:site" content="vilvaathiban.com" />
         <meta
           property="og:title"
-          content="Vilva Athiban · Lead AI Engineer · Shipping Agentic AI in production"
+          content="Vilva Athiban · Staff AI Engineer · Shipping Agentic AI in production"
         />
         <meta
           property="og:description"
-          content="An interactive 3D portfolio. Vilva Athiban — Lead AI Engineer at Omio who drove AI adoption across the organisation and built its shared MCP services, and single-handedly built the MCP-first backend of Omio.ai. Builder and coach: he implements an MCP architecture (in-house MCPs, plugins & skills) in one month so every team uses AI to the fullest, and coaches teams to improve engineering & delivery efficiency with AI. Explore talks, blogs, videos, workshops and projects."
+          content="An interactive 3D portfolio. Vilva Athiban — Staff AI Engineer at Omio who drove AI adoption across the organisation and built its shared MCP services, and single-handedly built the MCP-first backend of Omio.ai. Builder and coach: he implements an MCP architecture (in-house MCPs, plugins & skills) in one month so every team uses AI to the fullest, and coaches teams to improve engineering & delivery efficiency with AI. Explore talks, blogs, videos, workshops and projects."
         />
         <meta property="og:type" content="portfolio" />
         <meta
           name="description"
-          content="An interactive 3D portfolio. Vilva Athiban — Lead AI Engineer at Omio who drove AI adoption across the organisation and built its shared MCP services, and single-handedly built the MCP-first backend of Omio.ai. Builder and coach: he implements an MCP architecture (in-house MCPs, plugins & skills) in one month so every team uses AI to the fullest, and coaches teams to improve engineering & delivery efficiency with AI. Explore talks, blogs, videos, workshops and projects."
+          content="An interactive 3D portfolio. Vilva Athiban — Staff AI Engineer at Omio who drove AI adoption across the organisation and built its shared MCP services, and single-handedly built the MCP-first backend of Omio.ai. Builder and coach: he implements an MCP architecture (in-house MCPs, plugins & skills) in one month so every team uses AI to the fullest, and coaches teams to improve engineering & delivery efficiency with AI. Explore talks, blogs, videos, workshops and projects."
         />
         <meta
           name="keywords"

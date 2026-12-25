@@ -55,7 +55,7 @@ const FAQS = [
   },
   {
     q: "Who are you?",
-    a: "I'm Vilva Athiban P B, a Lead AI Engineer at Omio. I ship Agentic AI in production, single-handedly built the MCP-first backend of Omio.ai, and have spent a decade in engineering leadership plus years teaching 20,000+ developers across 50+ talks in 7 countries.",
+    a: "I'm Vilva Athiban P B, a Staff AI Engineer at Omio. I ship Agentic AI in production, single-handedly built the MCP-first backend of Omio.ai, and have spent a decade in engineering leadership plus years teaching 20,000+ developers across 50+ talks in 7 countries.",
   },
 ];
 
@@ -70,7 +70,7 @@ const LD = [
     provider: {
       "@type": "Person",
       name: "Vilva Athiban P B",
-      jobTitle: "Lead AI Engineer",
+      jobTitle: "Staff AI Engineer",
       url: "https://www.vilvaathiban.com/about",
       sameAs: [socials.linkedin, socials.twitter, socials.github],
     },
@@ -121,7 +121,7 @@ export default function AiEngineeringEfficiencyService() {
         />
         <meta
           name="description"
-          content="Improve process and engineering efficiency in your tech organisation using AI. I streamline the software delivery lifecycle, remove bottlenecks and move DORA and developer-experience metrics — AI-augmented SDLC done right, without raising rework. By Vilva Athiban, Lead AI Engineer at Omio."
+          content="Improve process and engineering efficiency in your tech organisation using AI. I streamline the software delivery lifecycle, remove bottlenecks and move DORA and developer-experience metrics — AI-augmented SDLC done right, without raising rework. By Vilva Athiban, Staff AI Engineer at Omio."
         />
         <meta
           name="keywords"
@@ -212,7 +212,7 @@ export default function AiEngineeringEfficiencyService() {
           <h2>Why me</h2>
           <p>
             I&apos;m{" "}
-            <Link href="/about">Vilva Athiban P B</Link>, a Lead AI Engineer at
+            <Link href="/about">Vilva Athiban P B</Link>, a Staff AI Engineer at
             Omio, where I <strong>drove AI adoption across the organisation</strong>{" "}
             and built its shared MCP services. This work is coaching, not a slide
             deck — I improve delivery from the inside, changing how teams actually

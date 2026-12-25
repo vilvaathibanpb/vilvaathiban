@@ -106,12 +106,12 @@ const Secondary = styled.a`
 const Home = () => {
   return (
     <Container>
-      <Eyebrow>Lead AI Engineer · Educator · Speaker</Eyebrow>
+      <Eyebrow>Staff AI Engineer · Educator · Speaker</Eyebrow>
       <Headline>
         Building Agentic AI in production, and teaching developers how to ship it.
       </Headline>
       <Lede>
-        I'm Vilva Athiban — a Lead AI Engineer at Omio, one of Europe's largest travel platforms, where I architect and deliver Agentic AI systems that solve real business problems at scale.
+        I'm Vilva Athiban — a Staff AI Engineer at Omio, one of Europe's largest travel platforms, where I architect and deliver Agentic AI systems that solve real business problems at scale.
       </Lede>
       <Lede>
         My work spans LLM orchestration, Retrieval-Augmented Generation, multi-agent workflows, and Model Context Protocol integrations. Outside of Omio, I run hands-on workshops and speak at conferences to help engineers bridge the gap from traditional software into production AI.

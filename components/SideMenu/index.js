@@ -7,6 +7,7 @@ const Overlay = styled.div`
   height: 100vh;
   overflow-y: auto;
   position: fixed;
+  z-index: 60;
   top: 0;
   left: 0;
   display: flex;

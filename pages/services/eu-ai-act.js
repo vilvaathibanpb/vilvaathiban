@@ -49,7 +49,7 @@ const FAQS = [
   },
   {
     q: "Are you a law firm or a compliance consultancy?",
-    a: "No — and that's the point. I'm a Lead AI Engineer. Law firms and GRC consultancies tell you what the Act requires; I build the technical controls that actually satisfy it — logging and traceability, human-oversight interfaces, transparency and content-labelling, evals and monitoring, and the Annex IV technical documentation. I work alongside your legal and compliance function, turning their obligations into shipped, working systems.",
+    a: "No — and that's the point. I'm a Staff AI Engineer. Law firms and GRC consultancies tell you what the Act requires; I build the technical controls that actually satisfy it — logging and traceability, human-oversight interfaces, transparency and content-labelling, evals and monitoring, and the Annex IV technical documentation. I work alongside your legal and compliance function, turning their obligations into shipped, working systems.",
   },
   {
     q: "Does the Act even apply to us if we only use AI we bought?",
@@ -65,7 +65,7 @@ const FAQS = [
   },
   {
     q: "Why you, specifically?",
-    a: "I'm Vilva Athiban P B, a Lead AI Engineer at Omio. I build agentic AI and MCP systems in production, where logging, evals, access control, human oversight and monitoring are exactly the controls the Act asks for. I've also coached whole organisations on AI adoption — which is what the Article 4 literacy obligation needs. So you get the engineer who builds the controls and the coach who gets teams to actually use them.",
+    a: "I'm Vilva Athiban P B, a Staff AI Engineer at Omio. I build agentic AI and MCP systems in production, where logging, evals, access control, human oversight and monitoring are exactly the controls the Act asks for. I've also coached whole organisations on AI adoption — which is what the Article 4 literacy obligation needs. So you get the engineer who builds the controls and the coach who gets teams to actually use them.",
   },
 ];
 
@@ -80,7 +80,7 @@ const LD = [
     provider: {
       "@type": "Person",
       name: "Vilva Athiban P B",
-      jobTitle: "Lead AI Engineer",
+      jobTitle: "Staff AI Engineer",
       url: "https://www.vilvaathiban.com/about",
       sameAs: [socials.linkedin, socials.twitter, socials.github],
     },
@@ -143,7 +143,7 @@ export default function EuAiActService() {
         />
         <meta
           name="description"
-          content="EU AI Act compliance is a build problem, not just a legal one. I'm Vilva Athiban, a Lead AI Engineer who implements the technical controls the Act requires — AI system inventory and risk classification, Annex IV technical documentation, logging and traceability, human-oversight interfaces, Article 50 transparency and content labelling, plus evals and monitoring — so your high-risk AI systems are ready for the 2 August 2026 deadline. I work alongside your legal and compliance function."
+          content="EU AI Act compliance is a build problem, not just a legal one. I'm Vilva Athiban, a Staff AI Engineer who implements the technical controls the Act requires — AI system inventory and risk classification, Annex IV technical documentation, logging and traceability, human-oversight interfaces, Article 50 transparency and content labelling, plus evals and monitoring — so your high-risk AI systems are ready for the 2 August 2026 deadline. I work alongside your legal and compliance function."
         />
         <meta
           name="keywords"
@@ -289,7 +289,7 @@ export default function EuAiActService() {
           <h2>Why me</h2>
           <p>
             I&apos;m{" "}
-            <Link href="/about">Vilva Athiban P B</Link>, a Lead AI Engineer at
+            <Link href="/about">Vilva Athiban P B</Link>, a Staff AI Engineer at
             Omio. I build agentic AI and MCP systems in production, where{" "}
             <strong>logging, evals, access control, human oversight and
             monitoring</strong> are already core engineering concerns — the exact
