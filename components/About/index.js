@@ -99,7 +99,7 @@ const About = () => {
 
       <Section>
         <p>
-          I'm a Lead AI Engineer at Omio, one of Europe's leading travel platforms, where I <strong>drove AI adoption across the organisation</strong> and <strong>built the shared MCP services</strong> that teams — technical and non-technical — now use every day. I <strong>single-handedly built the MCP-first backend of Omio.ai</strong>. So my work has two sides: I build the AI infrastructure, and I coach the people and teams who adopt it.
+          I'm a Lead AI Engineer at Omio, one of Europe's leading travel platforms, where I <strong>drove AI adoption across the organisation</strong> and <strong>built the shared MCP services</strong> that teams — technical and non-technical — now use every day. I <strong>single-handedly built the MCP-first backend of Omio.ai</strong>, which thousands of people use every day. So my work has two sides: I build the AI infrastructure, and I coach the people and teams who adopt it.
         </p>
         <p>
           As an <strong>AI adoption manager and coach</strong>, I don't just ship tools and walk away — I help teams change how they actually work: which problems to point AI at, how to fold it into their delivery process, and how to build the habits that make it stick. On the infrastructure side, I architect the shared MCPs, plugins and skills that give everyone something safe and powerful to adopt in the first place.
@@ -142,7 +142,7 @@ const About = () => {
       <Section>
         <h2>Outside of work</h2>
         <p>
-          I'm originally from India, living in Berlin. I paint when I need a break from screens, travel whenever I can, and spend plenty of time on movies and meals with friends.
+          I'm originally from India, living in Berlin <svg viewBox="0 0 5 3" width="22" height="13" role="img" aria-label="Germany" style={{ display: "inline-block", verticalAlign: "-1px", borderRadius: 2 }}><path d="M0 0h5v1H0z" fill="#000" /><path d="M0 1h5v1H0z" fill="#d00" /><path d="M0 2h5v1H0z" fill="#ffce00" /></svg>. I paint when I need a break from screens, travel whenever I can, and spend plenty of time on movies and meals with friends.
         </p>
       </Section>
 

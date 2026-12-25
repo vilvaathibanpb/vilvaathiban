@@ -15,6 +15,20 @@ const Bar = styled.div`
   background: #fafaf7;
 `;
 
+const LearnBar = styled.a`
+  display: block;
+  padding: 12px 20px;
+  background: #141c27;
+  color: #ffffff;
+  text-align: center;
+  font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.4;
+  b { color: #f5b563; white-space: nowrap; }
+  &:hover b { text-decoration: underline; }
+`;
+
 const Brand = styled.div`
   .flex;
   .items-center;
@@ -199,6 +213,10 @@ const Header = () => {
   const router = useRouter();
   const [showMenu, toggleMenu] = useState(false);
   return (
+    <>
+    <LearnBar href="https://ai.vilvaathiban.com">
+      Become an AI engineer with my free lessons. <b>Start learning →</b>
+    </LearnBar>
     <Bar>
       <Link href="/about">
         <Brand>
@@ -246,6 +264,7 @@ const Header = () => {
       </Burger>
       <SideMenu path={router.pathname} closeMenu={toggleMenu} showMenu={showMenu} />
     </Bar>
+    </>
   );
 };
 

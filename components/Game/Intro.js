@@ -81,6 +81,27 @@ const button = {
   boxShadow: "0 6px 18px rgba(201, 79, 61, 0.35)",
 };
 
+const learn = {
+  ...button,
+  display: "inline-block",
+  textDecoration: "none",
+  letterSpacing: 0.3,
+  fontSize: "clamp(16px, 4.4vw, 18px)",
+  padding: "16px clamp(18px, 5vw, 34px)",
+  whiteSpace: "nowrap",
+};
+
+const village = {
+  ...button,
+  marginTop: 14,
+  background: "transparent",
+  color: "#a83c2c",
+  border: "2px solid #c94f3d",
+  padding: "11px 30px",
+  fontSize: 14,
+  boxShadow: "none",
+};
+
 const fallback = {
   marginTop: 20,
   fontSize: 13,
@@ -120,7 +141,12 @@ export default function Intro() {
           workshops, blogs, and videos. Walk the little robot around my cozy
           village and each signpost opens a chapter of the journey.
         </div>
-        <button style={button} onClick={start}>
+        <div>
+          <a href="https://ai.vilvaathiban.com" style={learn}>
+            Learn AI engineering free →
+          </a>
+        </div>
+        <button style={village} onClick={start}>
           ▶ ENTER THE VILLAGE
         </button>
         <div style={fallback}>

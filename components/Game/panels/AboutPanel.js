@@ -37,7 +37,7 @@ export default function AboutPanel() {
             <span style={hl}>Lead AI Engineer at Omio</span>, one of Europe's leading travel
             platforms, where I <span style={hl}>drove AI adoption across the organisation</span>{" "}
             and <span style={hl}>built its shared MCP services</span>. I single-handedly built
-            the <span style={hl}>MCP-first backend of Omio.ai</span>.
+            the <span style={hl}>MCP-first backend of Omio.ai</span>, which thousands of people use every day.
           </p>
           <p style={p}>
             I work as both <span style={hl}>builder and coach</span>: I architect the shared
